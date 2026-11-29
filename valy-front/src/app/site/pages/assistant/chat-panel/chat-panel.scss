@@ -140,6 +140,31 @@
   margin-top: 12px;
   padding-top: 8px;
   border-top: 1px solid var(--mat-sys-outline-variant);
+
+  > summary {
+    display: flex;
+    align-items: center;
+    gap: 2px;
+    width: fit-content;
+    cursor: pointer;
+    list-style: none;
+    user-select: none;
+
+    &::-webkit-details-marker {
+      display: none;
+    }
+  }
+
+  &[open] .sources-chevron {
+    transform: rotate(90deg);
+  }
+}
+
+.sources-chevron {
+  width: 18px;
+  height: 18px;
+  font-size: 18px;
+  transition: transform 150ms ease;
 }
 
 .sources-title,

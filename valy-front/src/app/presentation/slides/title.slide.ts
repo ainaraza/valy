@@ -3,9 +3,9 @@ import { ChangeDetectionStrategy, Component } from '@angular/core';
 @Component({
   selector: 'pres-title-slide',
   template: `
-    <p class="eyebrow">Placeholder deck</p>
+    <p class="eyebrow">Retrieval-Augmented Generation</p>
     <h1>Valy</h1>
-    <p class="subtitle">A one-line pitch goes here.</p>
+    <p class="subtitle">Interroger les documents de l'entreprise… et ses limites</p>
   `,
   styles: `
     :host {

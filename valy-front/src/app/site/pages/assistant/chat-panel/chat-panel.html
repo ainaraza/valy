@@ -40,8 +40,11 @@
         <div class="markdown" [innerHTML]="answer.answer | markdown"></div>
 
         @if (p.prompt()?.sources?.length) {
-          <div class="sources">
-            <span class="sources-title">Sources</span>
+          <details class="sources">
+            <summary class="sources-title">
+              <mat-icon class="sources-chevron">chevron_right</mat-icon>
+              Sources ({{ p.prompt()!.sources.length }})
+            </summary>
             @for (
               item of sortedSources(answer.answer, p.prompt()!.sources);
               track item.source.index
@@ -62,7 +65,7 @@
                 <p class="source-content">{{ item.source.content }}</p>
               </details>
             }
-          </div>
+          </details>
         }
       </div>
     } @else if (p.failure(); as failure) {

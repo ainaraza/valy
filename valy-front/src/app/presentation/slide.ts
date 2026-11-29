@@ -1,12 +1,15 @@
 import { ChangeDetectionStrategy, Component, input } from '@angular/core';
 
 /**
- * Optional layout helper for slides: a heading plus projected content.
- * Slides are free to skip it and use any markup they want.
+ * Optional layout helper for slides: a kicker (the part of the talk), a
+ * heading, then projected content. Slides are free to skip it.
  */
 @Component({
   selector: 'pres-slide',
   template: `
+    @if (kicker()) {
+      <p class="kicker">{{ kicker() }}</p>
+    }
     @if (heading()) {
       <h2 class="heading">{{ heading() }}</h2>
     }
@@ -16,18 +19,32 @@ import { ChangeDetectionStrategy, Component, input } from '@angular/core';
     :host {
       display: flex;
       flex-direction: column;
-      gap: 32px;
       font: var(--mat-sys-title-large);
     }
 
+    .kicker {
+      margin: 0 0 8px;
+      font: var(--mat-sys-label-large);
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: var(--mat-sys-on-surface-variant);
+    }
+
     .heading {
-      margin: 0;
-      font: var(--mat-sys-display-medium);
+      margin: 0 0 32px;
+      font: var(--mat-sys-display-small);
       color: var(--mat-sys-primary);
+    }
+
+    .body {
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
     }
   `,
   changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class Slide {
   readonly heading = input<string>();
+  readonly kicker = input<string>();
 }
