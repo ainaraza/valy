@@ -27,6 +27,44 @@ class RetrievedChunkData(BaseModel):
     score: float
 
 
+class KeywordTermData(BaseModel):
+    """A word of the question used by the keyword search.
+
+    ``lexeme`` is its indexed form (unaccented, stemmed in French);
+    ``document_frequency`` the number of chunks in scope containing it, and
+    ``weight`` its BM25 inverse document frequency: the rarer, the heavier.
+    """
+
+    word: str
+    lexeme: str
+    document_frequency: int
+    weight: float
+
+
+class HybridChunkRowData(BaseModel):
+    """A chunk of the ready documents scored against a question.
+
+    ``score`` is the cosine similarity and ``vector_rank`` its position by
+    it (1 = closest). ``keyword_score`` sums the weights of the question
+    words found in the chunk (``matched_terms``); ``keyword_rank`` is its
+    position by that score, ``None`` when no word matches.
+    """
+
+    chunk_id: UUID
+    document_id: UUID
+    filename: str
+    chunk_index: int
+    heading_path: str
+    content: str
+    token_count: int
+    score: float
+    vector_rank: int
+    keyword_score: float
+    keyword_rank: int | None
+    matched_terms: list[str]
+    embedding: list[float] | None = None
+
+
 class SourceData(RetrievedChunkData):
     """A chunk given to the LLM, numbered as it is cited in the answer."""
 
@@ -90,20 +128,9 @@ class ComputeSimilarityRequest(BaseModel):
 
     embedding: list[float] = Field(min_length=1, max_length=8192)
     document_ids: list[UUID] = Field(default_factory=list, max_length=100)
-
-
-class ScoredChunkData(BaseModel):
-    """A chunk scored against the question, with its own vector."""
-
-    chunk_id: UUID
-    document_id: UUID
-    filename: str
-    chunk_index: int
-    heading_path: str
-    content: str
-    token_count: int
-    score: float
-    embedding: list[float]
+    # Search text, for the keyword half of the hybrid search: without it,
+    # the chunks are scored by vector only.
+    text: str | None = Field(default=None, max_length=4000)
 
 
 class SimilarityPointData(BaseModel):
@@ -122,6 +149,10 @@ class SimilarityPointData(BaseModel):
     content: str
     token_count: int
     score: float
+    vector_rank: int
+    keyword_score: float
+    keyword_rank: int | None
+    matched_terms: list[str]
     distance: float
     x: float
     y: float
@@ -131,6 +162,8 @@ class SimilarityData(BaseModel):
     """Every chunk in scope, scored against the question, best first."""
 
     metric: str
+    mode: Literal["hybrid", "vector"]
+    keyword_terms: list[KeywordTermData]
     total_count: int
     shown_count: int
     top_k: int
@@ -140,10 +173,17 @@ class SimilarityData(BaseModel):
 
 
 class RankCandidate(BaseModel):
-    """A chunk to rank, with its similarity score."""
+    """A chunk to rank, with its similarity score.
+
+    The ranks and the keyword score come from the similarity step; without
+    them, the vector rank follows from ``score`` and no keyword matches.
+    """
 
     chunk_id: UUID
     score: float
+    vector_rank: int | None = Field(default=None, ge=1)
+    keyword_score: float = Field(default=0, ge=0)
+    keyword_rank: int | None = Field(default=None, ge=1)
 
 
 class RankChunksRequest(BaseModel):
@@ -165,11 +205,16 @@ class RankedChunkData(BaseModel):
     rank: int
     selected: bool
     reason: Literal["selected", "below_min_score", "beyond_top_k"]
+    fused_score: float
+    vector_rank: int
+    keyword_score: float
+    keyword_rank: int | None
 
 
 class RankingData(BaseModel):
     """The chunks in rank order, the selected ones first."""
 
+    mode: Literal["hybrid", "vector"]
     top_k: int
     min_score: float
     selected_count: int

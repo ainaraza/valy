@@ -7,9 +7,12 @@ describe the data a usecase or a service returns.
 import math
 from datetime import datetime
 from enum import Enum
+from typing import Literal
 from uuid import UUID
 
 from pydantic import BaseModel, ConfigDict, Field
+
+from schemas.chat_schema import KeywordTermData
 
 _VECTOR_PREVIEW_SIZE = 8
 
@@ -85,13 +88,27 @@ class DocumentData(BaseModel):
     created_at: datetime
 
 
+ChunkMethod = Literal["section", "paragraphs", "token_window"]
+
+
 class ChunkData(BaseModel):
-    """A piece of a document produced by the chunking, before embedding."""
+    """A piece of a document produced by the chunking, before embedding.
+
+    ``start_char`` and ``end_char`` locate the chunk in the Markdown, once
+    its line endings are normalised to ``\\n`` (``content`` is exactly that
+    slice). ``method`` tells how it was cut: a whole ``section``, packed
+    ``paragraphs``, or a ``token_window`` cut through a paragraph longer
+    than the budget. The three are missing from chunks made before they
+    existed.
+    """
 
     chunk_index: int
     heading_path: str
     content: str
     token_count: int
+    start_char: int | None = None
+    end_char: int | None = None
+    method: ChunkMethod | None = None
 
 
 # -- Artifacts: the output of a step, stored for the next one -------------
@@ -219,6 +236,86 @@ class EmbedStepResultData(BaseModel):
 class StoreStepResultData(BaseModel):
     document: DocumentData
     step: StoreStepData
+
+
+# -- Retrieval probe: why a chunk is, or is not, given to the LLM -----------
+
+
+class ProbeDocumentChunksBody(BaseModel):
+    """Body of the "probe the chunks of a document" route."""
+
+    question: str = Field(min_length=1, max_length=2000)
+
+
+class ProbeDocumentChunksRequest(BaseModel):
+    """Input of the "probe the chunks of a document" usecase."""
+
+    document_id: UUID
+    question: str = Field(min_length=1, max_length=2000)
+
+
+ProbeReason = Literal[
+    "selected",
+    "below_min_score",
+    "beyond_top_k",
+    "not_stored",
+    "document_not_ready",
+    "not_embedded",
+]
+
+
+class ProbedChunkData(BaseModel):
+    """A chunk of the probed document, and what the chat search does with it.
+
+    ``rank`` is the position in the final (fused) order among every chunk of
+    the ready documents; it is ``None`` when the chunk is not in the database
+    (the score then comes from the stored vectors, when there are some, and
+    there is no keyword score).
+    """
+
+    chunk_index: int
+    heading_path: str
+    token_count: int
+    score: float | None
+    rank: int | None
+    reason: ProbeReason
+    vector_rank: int | None = None
+    keyword_score: float | None = None
+    keyword_rank: int | None = None
+    matched_terms: list[str] = Field(default_factory=list)
+    fused_score: float | None = None
+
+
+class ProbeWinnerData(BaseModel):
+    """One of the closest chunks overall: what the chat search returns."""
+
+    document_id: UUID
+    filename: str
+    chunk_index: int
+    heading_path: str
+    preview: str
+    score: float
+    rank: int
+    selected: bool
+    vector_rank: int
+    keyword_rank: int | None
+    matched_terms: list[str]
+
+
+class ChunkProbeData(BaseModel):
+    """Every chunk of a document scored against a question, as the chat
+    search (normal mode) would score it."""
+
+    question: str
+    document_status: DocumentStatus
+    mode: Literal["hybrid", "vector"]
+    keyword_terms: list[KeywordTermData]
+    top_k: int
+    min_score: float
+    total_count: int
+    chunks: list[ProbedChunkData]
+    winners: list[ProbeWinnerData]
+    duration_ms: int
 
 
 class DocumentStepsData(BaseModel):

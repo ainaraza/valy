@@ -4,6 +4,8 @@ Every configurable value goes through here. See
 .claude/rules/configuration.md.
 """
 
+from typing import Literal
+
 from pydantic import SecretStr, field_validator
 from pydantic_settings import BaseSettings, SettingsConfigDict
 
@@ -48,8 +50,15 @@ class Settings(BaseSettings):
     chunk_overlap_tokens: int = 100
 
     # Retrieval.
-    retrieval_top_k: int = 5
+    retrieval_top_k: int = 20
     retrieval_min_score: float = 0.25
+    # "hybrid": vector similarity and keyword matching, fused by rank
+    # (Reciprocal Rank Fusion); "vector": vector similarity only.
+    retrieval_mode: Literal["hybrid", "vector"] = "hybrid"
+    # Hybrid: chunks taken from each ranking (vector, keyword) before fusing.
+    retrieval_candidates: int = 50
+    # Hybrid: constant of the fusion, 1 / (k + rank); higher flattens it.
+    retrieval_rrf_k: int = 60
 
     # Detailed mode: most chunks drawn on the similarity graph.
     similarity_max_points: int = 500

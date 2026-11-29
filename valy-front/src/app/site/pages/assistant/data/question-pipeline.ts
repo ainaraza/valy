@@ -110,7 +110,8 @@ export class QuestionPipeline {
       {
         key: 'similarity',
         title: 'Similarity with the chunks',
-        description: 'Cosine similarity between the question and every chunk of the documents.',
+        description:
+          'Cosine similarity with every chunk, and keyword matching (rare words weigh more).',
         status: this.status('similarity'),
         durationMs: similarity?.duration_ms,
         summary: similarity
@@ -124,7 +125,8 @@ export class QuestionPipeline {
       {
         key: 'rank',
         title: 'Rank and select the chunks',
-        description: 'Best scores first; keep the top K above the minimum score.',
+        description:
+          'Vector and keyword rankings fused (RRF); keep the top K, dropping low scores without keywords.',
         status: this.status('rank'),
         durationMs: ranking?.duration_ms,
         summary: ranking
@@ -260,7 +262,7 @@ export class QuestionPipeline {
       }
       case 'similarity': {
         const result = await firstValueFrom(
-          this.api.similarity(this.vector()!.values, this.documentIds),
+          this.api.similarity(this.vector()!.values, this.documentIds, this.searchText()),
         );
         this.clearAfter(key);
         this.similarity.set(result);
@@ -272,6 +274,9 @@ export class QuestionPipeline {
         const candidates = this.similarity()!.points.map((p) => ({
           chunk_id: p.chunk_id,
           score: p.score,
+          vector_rank: p.vector_rank,
+          keyword_score: p.keyword_score,
+          keyword_rank: p.keyword_rank,
         }));
         const result = await firstValueFrom(
           this.api.rank(candidates, this.topK(), this.minScore()),

@@ -1,13 +1,20 @@
 """Answer a question from the uploaded documents (RAG)."""
 
 import logging
+from uuid import UUID
 
 from core.config import settings
 from exceptions.common import DatabaseException
-from schemas.chat_schema import AnswerData, AskQuestionRequest, SourceData
+from schemas.chat_schema import (
+    AnswerData,
+    AskQuestionRequest,
+    RetrievedChunkData,
+    SourceData,
+)
 from services.embedding_service import EmbeddingService
 from services.llm_service import LlmService
 from services.vector_store_service import VectorStoreService
+from usecases.hybrid_ranking import fuse
 
 logger = logging.getLogger(__name__)
 
@@ -59,11 +66,8 @@ class AskQuestionUsecase:
 
         embedding = await self.embedding_service.embed_one(question)
         try:
-            chunks = await self.vector_store_service.search(
-                embedding,
-                top_k=settings.retrieval_top_k,
-                min_score=settings.retrieval_min_score,
-                document_ids=request.document_ids or None,
+            chunks = await self._retrieve(
+                question, embedding, request.document_ids or None
             )
         except DatabaseException as exc:
             # Degrade instead of failing: without the database, the question
@@ -92,3 +96,43 @@ class AskQuestionUsecase:
             },
         )
         return AnswerData(answer=generation.text, sources=sources)
+
+    async def _retrieve(
+        self,
+        question: str,
+        embedding: list[float],
+        document_ids: list[UUID] | None,
+    ) -> list[RetrievedChunkData]:
+        """Return the chunks given to the LLM, best first (see
+        :mod:`usecases.hybrid_ranking` for the rule)."""
+        mode = settings.retrieval_mode
+        terms = (
+            await self.vector_store_service.keyword_terms(question, document_ids)
+            if mode == "hybrid"
+            else []
+        )
+        _, rows = await self.vector_store_service.ranked_chunks(
+            embedding,
+            terms,
+            document_ids,
+            limit=max(settings.retrieval_candidates, settings.retrieval_top_k),
+        )
+        decisions = fuse(
+            rows,
+            top_k=settings.retrieval_top_k,
+            min_score=settings.retrieval_min_score,
+            mode=mode,
+            rrf_k=settings.retrieval_rrf_k,
+        )
+        by_id = {row.chunk_id: row for row in rows}
+        return [
+            RetrievedChunkData(
+                document_id=by_id[d.chunk_id].document_id,
+                filename=by_id[d.chunk_id].filename,
+                heading_path=by_id[d.chunk_id].heading_path,
+                content=by_id[d.chunk_id].content,
+                score=round(d.score, 4),
+            )
+            for d in decisions
+            if d.selected
+        ]

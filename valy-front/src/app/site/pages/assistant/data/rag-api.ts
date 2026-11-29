@@ -6,6 +6,7 @@ import { environment } from '../../../../../environments/environment';
 import { ApiResponse, toError } from '../../../core/api-error';
 import {
   Answer,
+  ChunkProbe,
   ChunkVector,
   DocumentStepKey,
   DocumentStepResult,
@@ -73,6 +74,15 @@ export class RagApi {
     );
   }
 
+  /** Score every chunk of a document against a question, as the chat search does. */
+  probeChunks(id: string, question: string): Observable<ChunkProbe> {
+    return this.unwrap(
+      this.http.post<ApiResponse<ChunkProbe>>(`${this.baseUrl}/documents/${id}/probe`, {
+        question,
+      }),
+    );
+  }
+
   reformulate(question: string): Observable<Reformulation> {
     return this.chatStep('reformulate', { question });
   }
@@ -81,11 +91,12 @@ export class RagApi {
     return this.chatStep('embed', { text });
   }
 
-  similarity(embedding: number[], documentIds: string[]): Observable<Similarity> {
-    return this.chatStep('similarity', { embedding, document_ids: documentIds });
+  /** `text` feeds the keyword half of the hybrid search. */
+  similarity(embedding: number[], documentIds: string[], text: string): Observable<Similarity> {
+    return this.chatStep('similarity', { embedding, document_ids: documentIds, text });
   }
 
-  rank(candidates: ScoredId[], topK: number, minScore: number): Observable<Ranking> {
+  rank(candidates: RankCandidate[], topK: number, minScore: number): Observable<Ranking> {
     return this.chatStep('rank', { candidates, top_k: topK, min_score: minScore });
   }
 
@@ -129,4 +140,11 @@ export class RagApi {
 export interface ScoredId {
   chunk_id: string;
   score: number;
+}
+
+/** A chunk to rank, with its ranks from the similarity step. */
+export interface RankCandidate extends ScoredId {
+  vector_rank: number;
+  keyword_score: number;
+  keyword_rank: number | null;
 }

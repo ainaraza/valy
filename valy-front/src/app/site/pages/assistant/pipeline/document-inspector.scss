@@ -45,3 +45,228 @@
   background: var(--mat-sys-tertiary-container);
   color: var(--mat-sys-on-tertiary-container);
 }
+
+// -- Chunk map ----------------------------------------------------------------
+
+.tone-0 {
+  --tone: var(--mat-sys-primary);
+}
+
+.tone-1 {
+  --tone: var(--mat-sys-tertiary);
+}
+
+.tone-2 {
+  --tone: var(--mat-sys-secondary);
+}
+
+.chunk-strip {
+  display: flex;
+  gap: 2px;
+  margin-bottom: 8px;
+
+  button {
+    flex-basis: 0;
+    min-width: 28px;
+    padding: 6px 2px;
+    border: 1px solid transparent;
+    border-radius: 4px;
+    background: color-mix(in srgb, var(--tone) 22%, transparent);
+    color: var(--mat-sys-on-surface);
+    font: var(--mat-sys-label-small);
+    white-space: nowrap;
+    overflow: hidden;
+    cursor: pointer;
+
+    &.active {
+      border-color: var(--tone);
+      background: color-mix(in srgb, var(--tone) 45%, transparent);
+    }
+  }
+}
+
+.selected-meta {
+  overflow-wrap: anywhere;
+}
+
+.chunk-map {
+  max-height: 560px;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+
+  .seg {
+    cursor: pointer;
+  }
+
+  .seg-chunk {
+    background: color-mix(in srgb, var(--tone) 14%, transparent);
+  }
+
+  .seg-overlap {
+    background: repeating-linear-gradient(
+      -45deg,
+      color-mix(in srgb, var(--mat-sys-tertiary) 30%, transparent) 0 4px,
+      transparent 4px 8px
+    );
+  }
+
+  .seg-gap {
+    background: var(--mat-sys-error-container);
+    color: var(--mat-sys-on-error-container);
+    cursor: default;
+  }
+
+  .seg-blank {
+    cursor: default;
+  }
+
+  .selected {
+    outline: 1px solid var(--tone, var(--mat-sys-primary));
+    background: color-mix(in srgb, var(--tone, var(--mat-sys-primary)) 32%, transparent);
+  }
+}
+
+.legend {
+  margin-top: 8px;
+}
+
+.swatch {
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  margin-right: 2px;
+  border-radius: 2px;
+  vertical-align: middle;
+  background: color-mix(in srgb, var(--tone, transparent) 30%, transparent);
+
+  &.seg-overlap {
+    background: repeating-linear-gradient(
+      -45deg,
+      color-mix(in srgb, var(--mat-sys-tertiary) 50%, transparent) 0 3px,
+      transparent 3px 6px
+    );
+  }
+
+  &.seg-gap {
+    background: var(--mat-sys-error-container);
+  }
+}
+
+// -- Retrieval probe ------------------------------------------------------------
+
+.probe-form {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 8px;
+
+  .grow {
+    flex: 1 1 320px;
+  }
+}
+
+.link {
+  padding: 0 2px;
+  border: none;
+  background: none;
+  color: var(--mat-sys-primary);
+  font: inherit;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.probe-table {
+  tbody tr {
+    cursor: pointer;
+  }
+
+  tr.active td {
+    background: var(--mat-sys-secondary-container);
+  }
+
+  tr.found td:first-child {
+    box-shadow: inset 4px 0 0 var(--mat-sys-tertiary);
+  }
+
+  tr.own td {
+    background: color-mix(in srgb, var(--mat-sys-primary) 12%, transparent);
+  }
+
+  .preview {
+    max-width: 420px;
+    font: var(--mat-sys-body-small);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+}
+
+.score-cell {
+  white-space: nowrap;
+}
+
+.score-bar {
+  display: inline-block;
+  width: 60px;
+  height: 6px;
+  margin-right: 6px;
+  border-radius: 3px;
+  background: var(--mat-sys-surface-container-high);
+  vertical-align: middle;
+  overflow: hidden;
+
+  span {
+    display: block;
+    height: 100%;
+    background: var(--mat-sys-primary);
+  }
+}
+
+.reason {
+  padding: 2px 8px;
+  border-radius: 10px;
+  font: var(--mat-sys-label-small);
+  white-space: nowrap;
+  background: var(--mat-sys-surface-container-high);
+}
+
+.reason-selected {
+  background: var(--mat-sys-primary-container);
+  color: var(--mat-sys-on-primary-container);
+}
+
+.reason-below_min_score,
+.reason-not_stored,
+.reason-not_embedded {
+  background: var(--mat-sys-error-container);
+  color: var(--mat-sys-on-error-container);
+}
+
+.reason-beyond_top_k,
+.reason-document_not_ready {
+  background: var(--mat-sys-tertiary-container);
+  color: var(--mat-sys-on-tertiary-container);
+}
+
+mark {
+  background: var(--mat-sys-tertiary-container);
+  color: var(--mat-sys-on-tertiary-container);
+}
+
+.keyword-terms {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px;
+}
+
+.term {
+  display: inline-block;
+  margin: 0 2px;
+  padding: 0 6px;
+  border-radius: 8px;
+  background: var(--mat-sys-tertiary-container);
+  color: var(--mat-sys-on-tertiary-container);
+  font: var(--mat-sys-label-small);
+}

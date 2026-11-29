@@ -61,11 +61,18 @@ export const SUPPORTED_EXTENSIONS = [
 
 // -- Detailed mode: document steps -----------------------------------------
 
+export type ChunkMethod = 'section' | 'paragraphs' | 'token_window';
+
 export interface Chunk {
   chunk_index: number;
   heading_path: string;
   content: string;
   token_count: number;
+  /** Position in the Markdown with `
+` line endings; null for chunks made before it existed. */
+  start_char: number | null;
+  end_char: number | null;
+  method: ChunkMethod | null;
 }
 
 export interface ConvertStep {
@@ -131,6 +138,58 @@ export interface DocumentSteps {
 
 export type DocumentStepKey = 'convert' | 'chunk' | 'embed' | 'store';
 
+// -- Detailed mode: retrieval probe of a document ---------------------------
+
+export type ProbeReason =
+  | 'selected'
+  | 'below_min_score'
+  | 'beyond_top_k'
+  | 'not_stored'
+  | 'document_not_ready'
+  | 'not_embedded';
+
+export interface ProbedChunk {
+  chunk_index: number;
+  heading_path: string;
+  token_count: number;
+  score: number | null;
+  /** Position in the final (fused) order among every chunk of the ready documents. */
+  rank: number | null;
+  reason: ProbeReason;
+  vector_rank: number | null;
+  keyword_score: number | null;
+  keyword_rank: number | null;
+  matched_terms: string[];
+  fused_score: number | null;
+}
+
+export interface ProbeWinner {
+  document_id: string;
+  filename: string;
+  chunk_index: number;
+  heading_path: string;
+  preview: string;
+  score: number;
+  rank: number;
+  selected: boolean;
+  vector_rank: number;
+  keyword_rank: number | null;
+  matched_terms: string[];
+}
+
+export interface ChunkProbe {
+  question: string;
+  document_status: DocumentStatus;
+  mode: RetrievalMode;
+  keyword_terms: KeywordTerm[];
+  top_k: number;
+  min_score: number;
+  total_count: number;
+  chunks: ProbedChunk[];
+  winners: ProbeWinner[];
+  duration_ms: number;
+}
+
 export interface DocumentStepResult<T> {
   document: RagDocument;
   step: T;
@@ -156,6 +215,16 @@ export interface QuestionVector {
   duration_ms: number;
 }
 
+export type RetrievalMode = 'hybrid' | 'vector';
+
+/** A word of the question used by the keyword search, and its weight (rarer = heavier). */
+export interface KeywordTerm {
+  word: string;
+  lexeme: string;
+  document_frequency: number;
+  weight: number;
+}
+
 export interface SimilarityPoint {
   chunk_id: string;
   document_id: string;
@@ -165,6 +234,12 @@ export interface SimilarityPoint {
   content: string;
   token_count: number;
   score: number;
+  /** Position by cosine, 1 = closest. */
+  vector_rank: number;
+  keyword_score: number;
+  /** Position by keyword score; null when no word matches. */
+  keyword_rank: number | null;
+  matched_terms: string[];
   distance: number;
   x: number;
   y: number;
@@ -172,6 +247,8 @@ export interface SimilarityPoint {
 
 export interface Similarity {
   metric: string;
+  mode: RetrievalMode;
+  keyword_terms: KeywordTerm[];
   total_count: number;
   shown_count: number;
   top_k: number;
@@ -188,9 +265,14 @@ export interface RankedChunk {
   rank: number;
   selected: boolean;
   reason: RankReason;
+  fused_score: number;
+  vector_rank: number;
+  keyword_score: number;
+  keyword_rank: number | null;
 }
 
 export interface Ranking {
+  mode: RetrievalMode;
   top_k: number;
   min_score: number;
   selected_count: number;

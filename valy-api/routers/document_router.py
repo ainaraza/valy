@@ -14,6 +14,8 @@ from schemas.document_schema import (
     DocumentStepRequest,
     GetChunkVectorRequest,
     GetDocumentRequest,
+    ProbeDocumentChunksBody,
+    ProbeDocumentChunksRequest,
     UploadDocumentRequest,
 )
 from services.chunking_service import ChunkingService
@@ -27,6 +29,7 @@ from usecases.get_chunk_vector_usecase import GetChunkVectorUsecase
 from usecases.get_document_steps_usecase import GetDocumentStepsUsecase
 from usecases.get_document_usecase import GetDocumentUsecase
 from usecases.list_documents_usecase import ListDocumentsUsecase
+from usecases.probe_document_chunks_usecase import ProbeDocumentChunksUsecase
 from usecases.process_document_usecase import ProcessDocumentUsecase
 from usecases.run_chunk_step_usecase import RunChunkStepUsecase
 from usecases.run_convert_step_usecase import RunConvertStepUsecase
@@ -175,3 +178,17 @@ async def get_chunk_vector(
     vector = await usecase.execute(request)
 
     return Response(data=vector.model_dump(mode="json"))
+
+
+@router.post("/{document_id}/probe")
+async def probe_document_chunks(
+    document_id: Annotated[UUID, Path()], body: ProbeDocumentChunksBody
+) -> Response:
+    request = ProbeDocumentChunksRequest(document_id=document_id, question=body.question)
+
+    usecase = ProbeDocumentChunksUsecase(
+        DocumentService(), StorageService(), EmbeddingService(), VectorStoreService()
+    )
+    probe = await usecase.execute(request)
+
+    return Response(data=probe.model_dump(mode="json"))

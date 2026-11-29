@@ -4,7 +4,8 @@ import uuid
 from datetime import datetime
 
 from pgvector.sqlalchemy import Vector
-from sqlalchemy import DateTime, ForeignKey, Integer, String, Text, func
+from sqlalchemy import Computed, DateTime, ForeignKey, Integer, String, Text, func
+from sqlalchemy.dialects.postgresql import TSVECTOR
 from sqlalchemy.orm import Mapped, mapped_column, relationship
 
 from core.config import settings
@@ -52,6 +53,17 @@ class ChunkModel(Base):
     token_count: Mapped[int] = mapped_column(Integer)
     embedding: Mapped[list[float]] = mapped_column(
         Vector(settings.embedding_dimensions)
+    )
+    # Full text index, computed by PostgreSQL (migration 0003): never written,
+    # and deferred so loading a chunk does not fetch it.
+    search_vector: Mapped[str] = mapped_column(
+        TSVECTOR,
+        Computed(
+            "to_tsvector('french'::regconfig, "
+            "f_unaccent(coalesce(heading_path, '') || ' ' || content))",
+            persisted=True,
+        ),
+        deferred=True,
     )
 
     document: Mapped[DocumentModel] = relationship(back_populates="chunks")

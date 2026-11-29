@@ -15,7 +15,8 @@ from services.vector_store_service import VectorStoreService
 
 
 class ComputeSimilarityUsecase:
-    """Score the chunks in scope and place them on the similarity graph."""
+    """Score the chunks in scope, by vector and (in hybrid mode, given the
+    search text) by keyword, and place them on the similarity graph."""
 
     def __init__(
         self,
@@ -36,10 +37,21 @@ class ComputeSimilarityUsecase:
                 },
             )
 
-        total, chunks = await self.vector_store_service.score_all(
+        document_ids = request.document_ids or None
+        text = (request.text or "").strip()
+        terms = (
+            await self.vector_store_service.keyword_terms(text, document_ids)
+            if settings.retrieval_mode == "hybrid" and text
+            else []
+        )
+        # The best by vector and the best by keyword: a chunk found by its
+        # words only is shown too.
+        total, chunks = await self.vector_store_service.ranked_chunks(
             request.embedding,
+            terms,
+            document_ids,
             limit=settings.similarity_max_points,
-            document_ids=request.document_ids or None,
+            with_embedding=True,
         )
         # The projection is CPU bound: keep it off the loop.
         positions = await asyncio.to_thread(
@@ -60,6 +72,8 @@ class ComputeSimilarityUsecase:
         ]
         return SimilarityData(
             metric="cosine",
+            mode=settings.retrieval_mode,
+            keyword_terms=terms,
             total_count=total,
             shown_count=len(points),
             top_k=settings.retrieval_top_k,

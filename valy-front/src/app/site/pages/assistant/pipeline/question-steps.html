@@ -65,9 +65,23 @@
         <p class="meta">
           {{ s.metric }} similarity with {{ s.total_count }} chunk(s)
           @if (s.shown_count < s.total_count) {
-            · the {{ s.shown_count }} best are shown
+            · the {{ s.shown_count }} best (by vector or by keyword) are shown
           }
         </p>
+        @if (s.mode === 'hybrid') {
+          <p class="meta keyword-terms">
+            Hybrid search · keywords:
+            @for (t of s.keyword_terms; track t.lexeme) {
+              <span class="term" [title]="'indexed as « ' + t.lexeme + ' » · in ' + t.document_frequency + ' chunk(s)'"
+                >{{ t.word }} <small>×{{ t.weight | number: '1.2-2' }} · {{ t.document_frequency }}</small></span
+              >
+            } @empty {
+              none (only stop words): vector only
+            }
+          </p>
+        } @else {
+          <p class="meta">Vector search only (RETRIEVAL_MODE=vector).</p>
+        }
         @if (s.points.length === 0) {
           <p>No chunk to compare with: upload and process a document first.</p>
         } @else {
@@ -94,7 +108,14 @@
                         › {{ point.heading_path }}
                       }
                     </span>
-                    <span class="item-meta">{{ percent(point.score) }}</span>
+                    <span class="item-meta"
+                      >{{ percent(point.score) }}
+                      @if (point.matched_terms.length) {
+                        <span class="kw" [title]="'Keywords: ' + point.matched_terms.join(', ')"
+                          >kw {{ point.matched_terms.length }}</span
+                        >
+                      }
+                    </span>
                     <span class="score-bar"
                       ><span [style.width.%]="barWidth(point.score)"></span
                     ></span>
@@ -117,7 +138,12 @@
     @case ('rank') {
       @if (p.ranking(); as ranking) {
         <p class="meta">
-          Top {{ ranking.top_k }} kept, with a score of at least {{ ranking.min_score }}:
+          @if (ranking.mode === 'hybrid') {
+            Vector and keyword rankings fused (RRF): top {{ ranking.top_k }} kept; a chunk under
+            the minimum score {{ ranking.min_score }} is dropped only if no keyword matches it.
+          } @else {
+            Top {{ ranking.top_k }} kept, with a score of at least {{ ranking.min_score }}.
+          }
           {{ ranking.selected_count }} chunk(s) selected.
         </p>
         <div class="table-scroll">
@@ -125,7 +151,9 @@
             <thead>
               <tr>
                 <th>Rank</th>
-                <th>Score</th>
+                <th>Cosine</th>
+                <th title="Position by cosine similarity">Vector #</th>
+                <th title="Position by keyword score, and the words found">Keywords</th>
                 <th>Chunk</th>
                 <th>Decision</th>
               </tr>
@@ -140,6 +168,17 @@
                 >
                   <td>{{ row.rank }}</td>
                   <td>{{ percent(row.score) }}</td>
+                  <td>{{ row.vector_rank }}</td>
+                  <td>
+                    @if (row.keyword_rank !== null) {
+                      #{{ row.keyword_rank }}
+                      @for (w of point?.matched_terms ?? []; track w) {
+                        <span class="term">{{ w }}</span>
+                      }
+                    } @else {
+                      —
+                    }
+                  </td>
                   <td>
                     {{ point?.filename }} #{{ point?.chunk_index }}
                     @if (point?.heading_path) {
@@ -148,6 +187,9 @@
                   </td>
                   <td>
                     <span class="chip" [class]="row.reason">{{ reasonLabels[row.reason] }}</span>
+                    @if (row.selected && row.vector_rank > ranking.top_k) {
+                      <span class="meta"> thanks to keywords</span>
+                    }
                   </td>
                 </tr>
               }

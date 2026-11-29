@@ -81,39 +81,348 @@
 
     @case ('chunk') {
       @if (pipeline.chunk(); as chunk) {
-        <div class="split">
-          <ol class="item-list" aria-label="Chunks">
-            @for (item of chunk.chunks; track item.chunk_index) {
-              <li>
-                <button
-                  type="button"
-                  [class.active]="chunkIndex() === item.chunk_index"
-                  (click)="chunkIndex.set(item.chunk_index)"
-                >
-                  <span class="item-index">#{{ item.chunk_index }}</span>
-                  <span class="item-title">{{ item.heading_path || '(no heading)' }}</span>
-                  <span class="item-meta">{{ item.token_count }} tok</span>
-                  <span class="token-bar">
-                    <span [style.width.%]="tokenRatio(item.token_count, chunk.chunk_size)"></span>
-                  </span>
-                </button>
-              </li>
-            }
-          </ol>
+        <div class="viewer-toolbar">
+          <mat-button-toggle-group
+            hideSingleSelectionIndicator
+            [value]="chunkView()"
+            (change)="chunkView.set($event.value)"
+            aria-label="Chunk view"
+          >
+            <mat-button-toggle value="list">List</mat-button-toggle>
+            <mat-button-toggle value="map">Map</mat-button-toggle>
+            <mat-button-toggle value="probe">Retrieval probe</mat-button-toggle>
+          </mat-button-toggle-group>
+        </div>
 
-          @if (chunk.chunks[chunkIndex()]; as selected) {
-            <div class="detail">
-              <h3>Chunk #{{ selected.chunk_index }}</h3>
-              <p class="meta">
-                {{ selected.token_count }} / {{ chunk.chunk_size }} tokens
-                @if (selected.heading_path) {
-                  · {{ selected.heading_path }}
+        @switch (chunkView()) {
+          @case ('list') {
+            <div class="split">
+              <ol class="item-list" aria-label="Chunks">
+                @for (item of chunk.chunks; track item.chunk_index) {
+                  <li>
+                    <button
+                      type="button"
+                      [class.active]="chunkIndex() === item.chunk_index"
+                      (click)="chunkIndex.set(item.chunk_index)"
+                    >
+                      <span class="item-index">#{{ item.chunk_index }}</span>
+                      <span class="item-title">{{ item.heading_path || '(no heading)' }}</span>
+                      <span class="item-meta">{{ item.token_count }} tok</span>
+                      <span class="token-bar">
+                        <span [style.width.%]="tokenRatio(item.token_count, chunk.chunk_size)"></span>
+                      </span>
+                    </button>
+                  </li>
                 }
-              </p>
-              <pre class="scroll raw">{{ selected.content }}</pre>
+              </ol>
+
+              @if (chunk.chunks[chunkIndex()]; as selected) {
+                <div class="detail">
+                  <h3>Chunk #{{ selected.chunk_index }}</h3>
+                  <p class="meta">
+                    {{ selected.token_count }} / {{ chunk.chunk_size }} tokens
+                    @if (selected.heading_path) {
+                      · {{ selected.heading_path }}
+                    }
+                    @if (selected.method) {
+                      · {{ methodLabels[selected.method] }}
+                    }
+                  </p>
+                  <pre class="scroll raw">{{ selected.content }}</pre>
+                </div>
+              }
             </div>
           }
-        </div>
+
+          @case ('map') {
+            @if (chunkMap(); as map) {
+              <p class="meta">
+                {{ map.stats.coverage | number: '1.1-1' }} % of the text is in a chunk ·
+                @if (map.stats.lostChars > 0) {
+                  <strong class="error"
+                    >{{ map.stats.lostChars | number }} characters in no chunk
+                    ({{ map.stats.gapCount }} gap(s))</strong
+                  >
+                } @else {
+                  nothing lost
+                }
+                · {{ map.stats.overlapChars | number }} characters repeated by overlaps. Click a
+                chunk, in the strip or in the text, to select it.
+              </p>
+
+              <div class="chunk-strip" aria-label="Chunks, sized by tokens">
+                @for (item of chunk.chunks; track item.chunk_index) {
+                  <button
+                    type="button"
+                    [class]="'tone-' + (item.chunk_index % 3)"
+                    [class.active]="chunkIndex() === item.chunk_index"
+                    [style.flex-grow]="item.token_count"
+                    [title]="stripTitle(item)"
+                    (click)="focusChunk(item.chunk_index)"
+                  >
+                    #{{ item.chunk_index }}{{ item.method === 'token_window' ? ' ✂' : '' }}
+                  </button>
+                }
+              </div>
+
+              @if (selectedChunk(); as sel) {
+                <p class="meta selected-meta">
+                  <strong>Chunk #{{ sel.chunk.chunk_index }}</strong> ·
+                  {{ sel.chunk.token_count }} / {{ chunk.chunk_size }} tokens · characters
+                  {{ sel.chunk.start_char }}–{{ sel.chunk.end_char }}
+                  @if (sel.chunk.method) {
+                    · {{ methodLabels[sel.chunk.method] }}
+                  }
+                  · {{ sel.chunk.heading_path || 'no heading' }}
+                  @if (sel.overlapPrevious) {
+                    · shares {{ sel.overlapPrevious }} chars with #{{ sel.chunk.chunk_index - 1 }}
+                  }
+                  @if (sel.overlapNext) {
+                    · shares {{ sel.overlapNext }} chars with #{{ sel.chunk.chunk_index + 1 }}
+                  }
+                </p>
+              }
+
+              <pre class="scroll raw chunk-map" aria-label="The Markdown, coloured by chunk">@for (seg of map.segments; track seg.start) {<span [class]="segmentClass(seg)" [class.selected]="seg.chunks.includes(chunkIndex())" [attr.data-chunk-start]="seg.firstOf" [title]="segmentTitle(seg)" (click)="selectSegment(seg)">{{ seg.text }}</span>}</pre>
+
+              <p class="meta legend">
+                <span class="swatch tone-0"></span><span class="swatch tone-1"></span
+                ><span class="swatch tone-2"></span> one chunk ·
+                <span class="swatch seg-overlap"></span> overlap (in two chunks) ·
+                <span class="swatch seg-gap"></span> in no chunk · ✂ cut on token count, in the
+                middle of a paragraph
+              </p>
+            } @else if (!pipeline.convert()) {
+              <p class="meta">The Markdown is not available: run the conversion first.</p>
+            } @else {
+              <p class="notice">
+                <mat-icon>info</mat-icon>
+                These chunks were made before their position was recorded: run the chunk step
+                again (then embed and store) to see the map.
+              </p>
+            }
+          }
+
+          @case ('probe') {
+            <p class="meta">
+              Score every chunk of this document against a question, exactly like the chat in
+              normal mode: the question is embedded as typed (no reformulation) and ranked against
+              every chunk of the ready documents, by vector and (hybrid mode) by keyword; the
+              chat keeps the top k of the fused ranking.
+            </p>
+            <form class="probe-form" (ngSubmit)="runProbe()">
+              <mat-form-field appearance="outline" subscriptSizing="dynamic" class="grow">
+                <mat-label>Question</mat-label>
+                <input
+                  matInput
+                  name="probeQuestion"
+                  [ngModel]="probeQuestion()"
+                  (ngModelChange)="probeQuestion.set($event)"
+                  placeholder="Quel est le salaire de Kevin Muller ?"
+                />
+              </mat-form-field>
+              <button
+                mat-flat-button
+                type="submit"
+                [disabled]="probeLoading() || !probeQuestion().trim()"
+              >
+                Score the chunks
+              </button>
+              <mat-form-field appearance="outline" subscriptSizing="dynamic">
+                <mat-label>Find text in the chunks</mat-label>
+                <input
+                  matInput
+                  name="findText"
+                  [ngModel]="findText()"
+                  (ngModelChange)="findText.set($event)"
+                  placeholder="Kevin Muller"
+                />
+              </mat-form-field>
+            </form>
+
+            @if (probeLoading()) {
+              <mat-progress-bar mode="indeterminate" />
+            }
+            @if (probeError()) {
+              <p class="error">{{ probeError() }}</p>
+            }
+            @if (findText().trim()) {
+              <p class="meta">
+                @if (foundIn().size) {
+                  "{{ findText().trim() }}" is in chunk(s)
+                  @for (i of foundIn(); track i; let last = $last) {
+                    <button type="button" class="link" (click)="chunkIndex.set(i)">#{{ i }}</button
+                    >{{ last ? '.' : ',' }}
+                  }
+                } @else {
+                  <strong class="error"
+                    >"{{ findText().trim() }}" is in no chunk of this document.</strong
+                  >
+                }
+              </p>
+            }
+
+            @if (probeResult(); as probe) {
+              @if (probe.document_status !== 'ready') {
+                <p class="notice">
+                  <mat-icon>warning</mat-icon>
+                  This document is "{{ probe.document_status }}", not "ready": the chat cannot
+                  return any of its chunks. The scores below come from its stored vectors and show
+                  where its chunks would land.
+                </p>
+              }
+              <p class="meta">
+                "{{ probe.question }}" · ranked against {{ probe.total_count }} stored chunk(s) ·
+                top k {{ probe.top_k }} · min score {{ percent(probe.min_score) }} ·
+                {{ probe.duration_ms }} ms
+              </p>
+              @if (probe.mode === 'hybrid') {
+          <p class="meta keyword-terms">
+            Hybrid search · keywords:
+            @for (t of probe.keyword_terms; track t.lexeme) {
+              <span class="term" [title]="'indexed as « ' + t.lexeme + ' » · in ' + t.document_frequency + ' chunk(s)'"
+                >{{ t.word }} <small>×{{ t.weight | number: '1.2-2' }} · {{ t.document_frequency }}</small></span
+              >
+            } @empty {
+              none (only stop words): vector only
+            }
+          </p>
+        } @else {
+          <p class="meta">Vector search only (RETRIEVAL_MODE=vector).</p>
+        }
+            }
+
+            <div class="table-scroll">
+              <table class="probe-table">
+                <thead>
+                  <tr>
+                    <th>
+                      <button type="button" class="link" (click)="probeSort.set('index')">#</button>
+                    </th>
+                    <th>Heading</th>
+                    <th>Tokens</th>
+                    <th>
+                      <button type="button" class="link" (click)="probeSort.set('score')">
+                        Score ▾
+                      </button>
+                    </th>
+                    <th title="Position by cosine similarity">Vector #</th>
+                    <th title="Position by keyword score, and the words found">Keywords</th>
+                    <th title="Position in the final order (fused)">Rank</th>
+                    <th>Result</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  @for (row of probeRows(); track row.chunk.chunk_index) {
+                    <tr
+                      [class.active]="chunkIndex() === row.chunk.chunk_index"
+                      [class.found]="foundIn().has(row.chunk.chunk_index)"
+                      (click)="chunkIndex.set(row.chunk.chunk_index)"
+                    >
+                      <td>#{{ row.chunk.chunk_index }}</td>
+                      <td>{{ row.chunk.heading_path || '(no heading)' }}</td>
+                      <td>{{ row.chunk.token_count }}</td>
+                      <td class="score-cell">
+                        @if (row.probe?.score != null) {
+                          <span class="score-bar">
+                            <span [style.width.%]="(row.probe?.score ?? 0) * 100"></span>
+                          </span>
+                        }
+                        {{ percent(row.probe?.score ?? null) }}
+                      </td>
+                      <td>{{ row.probe?.vector_rank ?? '—' }}</td>
+                      <td>
+                        @if (row.probe?.keyword_rank != null) {
+                          #{{ row.probe?.keyword_rank }}
+                          @for (w of row.probe?.matched_terms ?? []; track w) {
+                            <span class="term">{{ w }}</span>
+                          }
+                        } @else {
+                          —
+                        }
+                      </td>
+                      <td>{{ row.probe?.rank ?? '—' }}</td>
+                      <td>
+                        @if (row.probe; as p) {
+                          <span [class]="'reason reason-' + p.reason">{{
+                            reasonLabels[p.reason]
+                          }}</span>
+                          @if (
+                            p.reason === 'selected' &&
+                            p.vector_rank !== null &&
+                            p.vector_rank > (probeResult()?.top_k ?? 0)
+                          ) {
+                            <span class="meta"> thanks to keywords</span>
+                          }
+                        }
+                      </td>
+                    </tr>
+                  }
+                </tbody>
+              </table>
+            </div>
+
+            @if (selectedChunk(); as sel) {
+              <h3>Chunk #{{ sel.chunk.chunk_index }}</h3>
+              <p class="meta">
+                {{ sel.chunk.token_count }} tokens
+                @if (sel.chunk.method) {
+                  · {{ methodLabels[sel.chunk.method] }}
+                }
+                @if (probeOf(sel.chunk.chunk_index); as p) {
+                  · {{ reasonLabels[p.reason] }}
+                }
+              </p>
+              <pre class="scroll raw">@for (part of selectedParts(); track $index) {@if (part.match) {<mark>{{ part.text }}</mark>} @else {<span>{{ part.text }}</span>}}</pre>
+            }
+
+            @if (probeResult(); as probe) {
+              <h3>What the chat retrieves for this question</h3>
+              <p class="meta">
+                The {{ probe.top_k }} closest chunks overall; those under the minimum score are
+                dropped. Rows of this document are highlighted.
+              </p>
+              <div class="table-scroll">
+                <table class="probe-table">
+                  <thead>
+                    <tr>
+                      <th>Rank</th>
+                      <th>Chunk</th>
+                      <th>Cosine</th>
+                      <th>Vector #</th>
+                      <th>Keywords</th>
+                      <th>Kept</th>
+                      <th>Beginning of the text</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    @for (w of probe.winners; track w.rank) {
+                      <tr [class.own]="w.document_id === pipeline.documentId">
+                        <td>{{ w.rank }}</td>
+                        <td>{{ w.filename }} #{{ w.chunk_index }}</td>
+                        <td>{{ percent(w.score) }}</td>
+                        <td>{{ w.vector_rank }}</td>
+                        <td>
+                          @for (t of w.matched_terms; track t) {
+                            <span class="term">{{ t }}</span>
+                          } @empty {
+                            —
+                          }
+                        </td>
+                        <td>{{ w.selected ? 'yes' : 'no (below min)' }}</td>
+                        <td class="preview">{{ w.preview }}</td>
+                      </tr>
+                    } @empty {
+                      <tr>
+                        <td colspan="7">No chunk in the database: no document is ready.</td>
+                      </tr>
+                    }
+                  </tbody>
+                </table>
+              </div>
+            }
+          }
+        }
       }
     }
 

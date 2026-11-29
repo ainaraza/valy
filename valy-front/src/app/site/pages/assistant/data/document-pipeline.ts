@@ -3,6 +3,7 @@ import { firstValueFrom } from 'rxjs';
 
 import { RagApi } from './rag-api';
 import {
+  ChunkProbe,
   ChunkStep,
   ChunkVector,
   ConvertStep,
@@ -174,6 +175,11 @@ export class DocumentPipeline {
     const vector = await firstValueFrom(this.api.getChunkVector(this.documentId, chunkIndex));
     this.vectors.update((map) => new Map(map).set(chunkIndex, vector));
     return vector;
+  }
+
+  /** Score the chunks of this document against a question (retrieval debugging). */
+  probe(question: string): Promise<ChunkProbe> {
+    return firstValueFrom(this.api.probeChunks(this.documentId, question));
   }
 
   private status(key: DocumentStepKey): StepStatus {
