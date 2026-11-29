@@ -1,0 +1,75 @@
+ValyFictif SAS — Fiche collaborateur : Clara VIDAL (VF-029)
+Référence : VF-FIC-029 | Version : 1.2 | Date : 29/01/2026 | Propriétaire : Direction des Ressources Humaines
+Classification : Interne
+
+1. IDENTIFICATION PROFESSIONNELLE
+---------------------------------
+ID              : VF-029
+Nom / Prénom    : VIDAL Clara
+Poste           : Product Owner ValyFlow
+Service         : Ingénierie
+Site            : Lyon
+Grade           : G4
+Date d'entrée   : 04/05/2020
+Manager         : Aurélie Garnier (VF-017), Directrice Ingénierie
+Encadre         : Benoît Colin (VF-030), UX Designer, basé à Paris
+E-mail          : clara.vidal@valyfictif.example
+Poste tél.      : 1029
+
+2. PARCOURS
+-----------
+Clara a débuté comme consultante fonctionnelle dans le secteur de l'assurance (4 ans), puis a été Product
+Owner dans une fintech fictive (2 ans). Elle rejoint ValyFictif en mai 2020 comme Product Owner de
+ValyFlow. Elle a piloté le lancement de l'éditeur visuel no-code (ValyFlow 3.0, 2022), des connecteurs IA
+(ValyFlow 4.0, 2025) et de ValyFlow 4.2 (octobre 2026).
+
+3. RÔLE
+-------
+- Tenue et priorisation du backlog ValyFlow.
+- Rédaction des user stories et critères d'acceptation, en lien avec la QA (Julie Henry).
+- Animation du comité produit mensuel (Julien Morel, Aurélie Garnier, Stéphane Moulin, Olivier Dumas).
+- Recueil des besoins clients avec les KAM et les managers conseil.
+- Publication des notes de version sur ValyNet et à destination des clients.
+
+4. COMPÉTENCES
+--------------
+| Compétence                         | Niveau (1–5) |
+|------------------------------------|--------------|
+| Gestion de backlog / priorisation  |      5       |
+| Recueil de besoins métiers         |      5       |
+| Méthodes agiles (Scrum)            |      4       |
+| Analyse de données produit         |      3       |
+| Notions UX / design                |      3       |
+
+5. CERTIFICATIONS
+-----------------
+- Professional Scrum Product Owner I (2020).
+- Professional Scrum Product Owner II (2024).
+
+6. LANGUES
+----------
+Français (maternelle), anglais (courant, C1), catalan (courant).
+
+7. CLIENTS ET PROJETS SUIVIS
+----------------------------
+- Groupe Hexalis Fictif : ateliers de co-construction de la feuille de route (avec Valérie Giraud, KAM).
+- Mutuelle Arvenis Fictive : module de gestion des sinistres (pilote 2026).
+- Ville de Sainte-Fictive : exigences d'accessibilité (RGAA) pour les formulaires publics.
+
+8. FORMATIONS SUIVIES
+---------------------
+- 2025 : « Product discovery » (2 jours).
+- 2026 : « Data analytics pour Product Owners » (3 jours, mai 2026), financé sur le budget formation 2026
+  de 1 500 €.
+
+9. OBJECTIFS 2026
+-----------------
+1. Publier ValyFlow 4.2 (réalisé en octobre 2026) et 4.3 (prévu décembre 2026).
+2. Mesurer la satisfaction utilisateurs (NPS) trimestriellement ; cible NPS ≥ 35.
+3. Définir un premier lot de besoins « data » pour la feuille de route 2027.
+4. Accompagner Benoît Colin vers le grade G4.
+
+10. BACK-UP / REMPLAÇANT
+------------------------
+Décisions de priorisation urgentes : Aurélie Garnier (VF-017).
+Questions fonctionnelles et démonstrations : Jérôme Barbier (VF-046), ingénieur avant-vente.

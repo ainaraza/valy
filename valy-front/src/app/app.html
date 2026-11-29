@@ -1,0 +1,10 @@
+<app-presentation-drawer
+  [(open)]="presentationOpen"
+  [status]="deck.position().index + 1 + ' / ' + deck.position().total"
+>
+  <pres-presentation #deck [active]="presentationOpen()" />
+</app-presentation-drawer>
+
+<div class="site">
+  <router-outlet />
+</div>

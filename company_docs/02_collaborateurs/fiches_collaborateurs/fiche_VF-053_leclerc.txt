@@ -1,0 +1,65 @@
+ValyFictif SAS — Fiche collaborateur : Bastien LECLERC (VF-053)
+Référence : VF-FIC-053 | Version : 1.0 | Date : 05/10/2026 | Propriétaire : Direction des Ressources Humaines
+Classification : Interne
+
+1. IDENTIFICATION PROFESSIONNELLE
+---------------------------------
+ID              : VF-053
+Nom / Prénom    : LECLERC Bastien
+Poste           : Développeur Backend
+Service         : Ingénierie
+Site            : Lyon
+Grade           : G2
+Date d'entrée   : 05/10/2026
+Statut          : cadre — en période d'essai de 4 mois (jusqu'au 04/02/2027, renouvelable une fois)
+Manager         : Maxime Chevalier (VF-018), Lead Développeur Backend
+N+2             : Aurélie Garnier (VF-017), Directrice Ingénierie
+E-mail          : bastien.leclerc@valyfictif.example
+Poste tél.      : 1053
+
+2. PARCOURS
+-----------
+Diplômé d'un master en informatique (Lyon) en 2023, Bastien a travaillé trois ans comme développeur backend
+dans une ESN fictive, principalement sur des API Java pour le secteur de la distribution. Il a été recruté
+par l'intermédiaire de Léa Fontaine (chargée de recrutement) à la suite d'une cooptation par Inès Faure.
+La prime de cooptation (1 500 € brut) sera versée à la coopteuse après validation de sa période d'essai.
+
+3. COMPÉTENCES
+--------------
+- Java 17, Spring Boot ; découverte de Kotlin en cours.
+- PostgreSQL, tests automatisés (JUnit), Docker.
+- Bonnes notions d'API REST et d'intégration continue.
+
+4. LANGUES
+----------
+Français (maternelle), anglais (professionnel, B2).
+
+5. PARCOURS D'INTÉGRATION
+-------------------------
+| Étape                                         | Échéance        | Statut      |
+|-----------------------------------------------|-----------------|-------------|
+| Accueil, remise du matériel, comptes, MFA     | 05/10/2026      | Fait        |
+| Formation sécurité (ValyPass, ValyVPN, RSSI)  | 09/10/2026      | Fait        |
+| Présentation des outils (ValyRH, ValyNotes…)  | 09/10/2026      | Fait        |
+| Formation ValyFlow Engine (avec Maxime)       | 23/10/2026      | Fait        |
+| Première mise en production                   | 27/11/2026      | En cours    |
+| Point d'étape mi-période d'essai              | 04/12/2026      | Planifié    |
+| Bilan de fin de période d'essai               | fin janvier 2027| Planifié    |
+
+Parrain / tutrice : Inès Faure (VF-019).
+Télétravail : éligible à la politique de télétravail v2 uniquement après la fin de la période d'essai.
+
+6. FORMATIONS PRÉVUES
+---------------------
+- « Kotlin pour développeurs Java » (3 jours, janvier 2027), sur le budget formation 2027.
+
+7. OBJECTIFS (période d'essai et 2026)
+--------------------------------------
+1. Être autonome sur les correctifs du module Connect d'ici fin janvier 2027.
+2. Réaliser sa première mise en production avant fin novembre 2026.
+3. Participer aux revues de code de l'équipe backend.
+
+8. BACK-UP / REMPLAÇANT
+-----------------------
+Non applicable pendant la période d'essai. Ses sujets sont repris par Inès Faure (VF-019) en cas
+d'absence.

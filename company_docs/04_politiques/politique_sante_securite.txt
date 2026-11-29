@@ -1,0 +1,176 @@
+ValyFictif SAS — Politique santé et sécurité au travail
+Référence : VF-POL-06 | Version : 3.2 | Date : 20 mai 2026 | Propriétaire : Services généraux (Patrick Michel) et Direction des Ressources Humaines (Nadia Benali)
+Classification : Interne
+Consultation du CSE : 12 mai 2026
+
+================================================================
+1. ENGAGEMENT DE LA DIRECTION
+================================================================
+
+L'employeur est tenu d'une obligation de sécurité envers ses salariés (articles L4121-1 et suivants du Code du travail). ValyFictif s'engage à évaluer les risques, à mettre en œuvre les mesures de prévention appropriées et à associer les collaborateurs et le CSE à cette démarche. Chaque collaborateur, de son côté, prend soin de sa santé et de sa sécurité ainsi que de celles des autres personnes concernées par ses actes (article L4122-1).
+
+Les neuf principes généraux de prévention (article L4121-2) guident notre action : éviter les risques, évaluer ceux qui ne peuvent être évités, combattre les risques à la source, adapter le travail à l'homme, tenir compte de l'évolution de la technique, remplacer ce qui est dangereux, planifier la prévention, privilégier les protections collectives, donner les instructions appropriées.
+
+================================================================
+2. DOCUMENT UNIQUE D'ÉVALUATION DES RISQUES PROFESSIONNELS (DUERP)
+================================================================
+
+   Responsable de la mise à jour ..... Patrick Michel, Responsable Services généraux, avec la DRH
+   Fréquence ......................... au moins une fois par an, et à chaque changement important (aménagement, déménagement, nouvel outil, accident)
+   Dernière mise à jour .............. 15 mars 2026 (version 2026-1)
+   Prochaine mise à jour prévue ...... décembre 2026, intégrant le déménagement du bureau de Paris au 3 rue du Nouvel-Exemple, 75010 Paris, au 1er janvier 2027
+   Consultation ...................... DUERP consultable par tout salarié sur ValyNet > Santé & Sécurité, et sur demande auprès des Services généraux
+   Conservation ...................... 40 ans pour les versions successives (dépôt dématérialisé)
+   Programme associé ................. liste des actions de prévention présentée annuellement au CSE
+
+Synthèse des principaux risques identifiés :
+
++------------------------------------+------------+-----------------------------------------------+
+| Risque                             | Cotation   | Principales mesures de prévention             |
++------------------------------------+------------+-----------------------------------------------+
+| Travail sur écran / TMS            | Élevé      | Écrans doubles, sièges réglables, formation   |
+|                                    |            | ergonomie, bureaux assis-debout sur demande   |
++------------------------------------+------------+-----------------------------------------------+
+| Risques psychosociaux (charge,     | Élevé      | Baromètre semestriel, droit à la déconnexion, |
+| pression client, isolement)        |            | référents harcèlement, plateforme d'écoute    |
++------------------------------------+------------+-----------------------------------------------+
+| Déplacements routiers et en mission| Moyen      | Train privilégié, interdiction du téléphone   |
+|                                    |            | au volant, politique frais VF-POL-04          |
++------------------------------------+------------+-----------------------------------------------+
+| Chutes de plain-pied, escaliers    | Moyen      | Câbles canalisés, éclairage, rampes           |
++------------------------------------+------------+-----------------------------------------------+
+| Incendie / électrique              | Moyen      | Extincteurs, exercices d'évacuation, contrôle |
+|                                    |            | annuel des installations                      |
++------------------------------------+------------+-----------------------------------------------+
+| Télétravail (isolement, poste      | Moyen      | Mardi d'équipe, forfait équipement 300 €,     |
+| non ergonomique)                   |            | auto-diagnostic du poste à domicile           |
++------------------------------------+------------+-----------------------------------------------+
+| Travail chez les clients           | Faible à   | Plan de prévention avec l'entreprise          |
+| (consultants)                      | moyen      | utilisatrice, accueil sécurité sur site       |
++------------------------------------+------------+-----------------------------------------------+
+
+================================================================
+3. SAUVETEURS SECOURISTES DU TRAVAIL (SST) ET PREMIERS SECOURS
+================================================================
+
++----------+--------------------+-------------------------------------+---------+
+| Site     | SST                | Fonction                            | Poste   |
++----------+--------------------+-------------------------------------+---------+
+| Lyon     | Patrick Michel     | Responsable Services généraux       | 1051    |
+| Lyon     | Chloé Mercier      | Technicienne support IT             | 1015    |
+| Lyon     | Fatou Diallo       | Cheffe de projet                    | 1040    |
+| Paris    | Nathalie Bonnet    | Office manager Paris                | 2052    |
++----------+--------------------+-------------------------------------+---------+
+
+   - Les SST suivent une formation initiale de 14 heures et un recyclage (MAC SST) tous les 24 mois.
+   - Les noms et photos des SST sont affichés près de chaque trousse de secours et à l'accueil.
+   - Le bureau de Paris ne comptant qu'une SST, un second volontaire parisien sera formé au 1er trimestre 2027 ; candidatures auprès de Nathalie Bonnet.
+   - Trousses de secours : Lyon — accueil (rez-de-chaussée) et cuisine du 2e étage ; Paris — local de l'office manager.
+   - Défibrillateur (DAE) : Lyon — hall d'entrée de l'immeuble ; Paris — hall de l'immeuble, à côté des ascenseurs.
+
+================================================================
+4. ÉVACUATION ET POINTS DE RASSEMBLEMENT
+================================================================
+
+Consignes générales en cas d'alarme incendie :
+   1. Arrêtez immédiatement votre activité ; ne prenez que l'essentiel (pas de matériel encombrant).
+   2. Suivez le balisage vert vers la sortie de secours la plus proche. N'utilisez jamais les ascenseurs.
+   3. Fermez les portes derrière vous sans les verrouiller.
+   4. Aidez les visiteurs et les personnes à mobilité réduite (les guides-files les orientent vers l'espace d'attente sécurisé).
+   5. Rejoignez le point de rassemblement et signalez-vous au serre-file de votre zone.
+   6. Ne revenez dans les locaux qu'après autorisation du responsable d'évacuation ou des pompiers.
+
+Points de rassemblement :
+
+   SITE DE LYON — 27 rue des Exemples, 69002 Lyon
+      Point de rassemblement : Place des Exemples, devant la fontaine (à environ 80 m, côté opposé de la rue)
+      Responsable d'évacuation : Patrick Michel ; suppléante : Chloé Mercier
+      Guides-files et serre-files : un binôme par étage, liste sur ValyNet
+
+   BUREAU DE PARIS (ACTUEL) — 9 avenue de l'Exemple, 75011 Paris
+      Point de rassemblement : square de l'Exemple, entrée côté avenue (à gauche en sortant de l'immeuble)
+      Responsable d'évacuation : Nathalie Bonnet ; suppléant : Guillaume Brun
+
+   BUREAU DE PARIS (À PARTIR DU 1ER JANVIER 2027) — 3 rue du Nouvel-Exemple, 75010 Paris
+      Point de rassemblement : communiqué lors de la visite sécurité d'accueil prévue la première semaine de janvier 2027 et dans la mise à jour du DUERP.
+
+Exercices d'évacuation : au moins deux fois par an sur chaque site (Lyon : mars et octobre ; Paris : avril et novembre). Un exercice spécifique aura lieu dans le mois suivant l'installation dans les nouveaux locaux parisiens.
+
+================================================================
+5. NUMÉROS D'URGENCE
+================================================================
+
+   SAMU ......................................... 15
+   Police / Gendarmerie ......................... 17
+   Pompiers ..................................... 18
+   Numéro d'urgence européen .................... 112
+   Urgence pour personnes sourdes/malentendantes  114 (SMS)
+   Centre antipoison ............................ voir affichage dans chaque cuisine
+   SST de site .................................. voir tableau section 3
+   Standard Lyon ................................ 04 00 00 10 00
+   Standard Paris ............................... 01 00 00 20 00
+   Plateforme d'écoute psychologique (Prévoyance Fictiva), 24 h/24, gratuite et anonyme : numéro sur ValyNet > Santé
+
+Réflexe : en cas d'urgence vitale, appelez d'abord les secours (15 ou 112), puis prévenez un SST et l'accueil.
+
+================================================================
+6. ACCIDENT DU TRAVAIL OU DE TRAJET — PROCÉDURE
+================================================================
+
+Définition : est un accident du travail l'accident survenu par le fait ou à l'occasion du travail (article L411-1 du Code de la sécurité sociale), y compris en mission et en télétravail pendant les heures de travail. L'accident de trajet survient entre le domicile et le lieu de travail, ou entre le lieu de travail et le lieu de repas habituel.
+
+Procédure pas à pas :
+   1. Mettez-vous en sécurité et faites-vous soigner (SST, médecin, urgences). Faites constater les lésions par un médecin qui établit un certificat médical initial.
+   2. Informez votre employeur (votre manager ET les RH à rh@valyfictif.example) dans les 24 heures, sauf force majeure (obligation du salarié, article R441-2 du Code de la sécurité sociale). Précisez : date, heure, lieu, circonstances, témoins éventuels.
+   3. Si un arrêt de travail est prescrit, transmettez le justificatif dans les 48 heures (même règle que pour un arrêt maladie).
+   4. Les RH (Thomas Girard, Chargé RH & Paie) déclarent l'accident à la CPAM dans les 48 heures (hors dimanches et jours fériés) suivant l'information de l'employeur, et vous remettent la feuille d'accident (formulaire S6201) permettant la prise en charge des soins sans avance de frais.
+   5. Les réserves éventuelles de l'employeur sont motivées et transmises à la CPAM dans un délai de 10 jours francs.
+   6. Le Responsable Services généraux réalise une analyse des causes (méthode de l'arbre des causes) et met à jour le DUERP si nécessaire. Le CSE est informé.
+   7. Les accidents bénins sans arrêt ni soins médicaux sont inscrits au registre des accidents bénins (accueil Lyon et Paris).
+
+================================================================
+7. ERGONOMIE DU POSTE DE TRAVAIL
+================================================================
+
+   - Haut de l'écran à hauteur des yeux, à une distance d'environ un bras (50 à 70 cm).
+   - Coudes à 90°, avant-bras reposant sur le bureau, pieds à plat (repose-pieds sur demande).
+   - Écran perpendiculaire aux fenêtres pour éviter les reflets.
+   - Règle « 20-20-20 » : toutes les 20 minutes, regarder à 20 pieds (6 mètres) pendant 20 secondes.
+   - Pause active de 5 minutes par heure de travail sur écran recommandée.
+   - Une visite ergonomique individuelle peut être demandée via ValyDesk (catégorie « Ergonomie ») ; le matériel spécifique (siège, souris verticale, bureau assis-debout) est fourni sur recommandation de la médecine du travail.
+
+================================================================
+8. TÉLÉTRAVAIL — SANTÉ ET SÉCURITÉ
+================================================================
+
+Conformément à la politique télétravail v2 (en vigueur depuis le 1er septembre 2026 : jusqu'à 3 jours par semaine, mardi d'équipe obligatoire sur site, indemnité 50 €/mois, forfait équipement unique 300 €) :
+   - Le télétravailleur atteste disposer d'un espace de travail adapté et d'une installation électrique conforme ; une auto-évaluation du poste est disponible sur ValyNet.
+   - Le forfait équipement de 300 € est prioritairement destiné à l'ergonomie (siège, écran, support d'ordinateur).
+   - Le droit à la déconnexion s'applique : aucune réponse n'est attendue en dehors des horaires habituels, sauf astreinte formalisée. Les plages fixes restent 10h–12h et 14h–16h.
+   - Un accident survenant au domicile pendant les heures de télétravail est présumé accident du travail : même procédure qu'en section 6.
+   - Le manager organise au moins un point individuel par mois pour prévenir l'isolement.
+
+================================================================
+9. AUTRES DISPOSITIONS
+================================================================
+
+   - Visite d'information et de prévention : dans les 3 mois suivant l'embauche, puis périodicité fixée par la médecine du travail (au maximum 5 ans).
+   - Consommation d'alcool : interdite dans les locaux, sauf événements autorisés par la Direction (pots, séminaires), avec boissons non alcoolisées systématiquement proposées.
+   - Tabac et vapotage : interdits dans les locaux (décret n° 2006-1386).
+   - Droit de retrait (article L4131-1) : tout salarié peut se retirer d'une situation présentant un danger grave et imminent, après en avoir alerté son manager ou le CSE.
+
+================================================================
+10. FAQ
+================================================================
+
+Q : Qui sont les SST à Lyon ?
+R : Patrick Michel, Chloé Mercier et Fatou Diallo.
+
+Q : Je me suis tordu la cheville dans l'escalier du bureau de Lyon. Que dois-je faire ?
+R : Faites-vous soigner, prévenez votre manager et les RH dans les 24 heures ; les RH déclarent l'accident à la CPAM dans les 48 heures.
+
+Q : Où est le point de rassemblement du bureau de Paris ?
+R : Actuellement au square de l'Exemple, entrée côté avenue. Pour les nouveaux locaux (à partir du 1er janvier 2027), il sera communiqué lors de la visite sécurité d'accueil.
+
+Q : Je télétravaille et je me brûle en me préparant un café pendant mes heures de travail. Est-ce un accident du travail ?
+R : Il est présumé tel s'il survient pendant les heures de télétravail ; déclarez-le selon la procédure habituelle.

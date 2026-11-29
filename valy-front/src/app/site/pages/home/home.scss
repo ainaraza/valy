@@ -1,0 +1,37 @@
+:host {
+  display: block;
+}
+
+.hero {
+  padding: clamp(64px, 12vh, 140px) clamp(16px, 4vw, 48px);
+  text-align: center;
+  background: var(--mat-sys-primary-container);
+  color: var(--mat-sys-on-primary-container);
+
+  h1 {
+    margin: 0;
+    font: var(--mat-sys-display-large);
+  }
+}
+
+.tagline {
+  margin: 16px auto 32px;
+  max-width: 640px;
+  font: var(--mat-sys-title-large);
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+}
+
+.features {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 24px;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 64px clamp(16px, 4vw, 48px);
+}

@@ -1,0 +1,46 @@
+ValyFictif SAS — Mémo : nouvelle politique de télétravail (v2) au 1er septembre 2026
+Référence : VF-COM-MEMO-2026-14 | Version : 1.0 | Date : 2026-08-20 | Propriétaire : Direction des Ressources Humaines (Nadia Benali)
+Classification : Interne
+
+À : l'ensemble des collaborateurs de ValyFictif (Lyon, Paris, Full remote)
+De : Nadia Benali, Directrice des Ressources Humaines
+Objet : entrée en vigueur de la politique de télétravail v2 le 1er septembre 2026
+
+Bonjour à toutes et à tous,
+
+Suite à l'enquête interne du printemps (taux de réponse : 81 %) et après consultation du CSE le 2 juillet 2026,
+j'ai le plaisir de vous annoncer qu'une nouvelle politique de télétravail entrera en vigueur le
+1er septembre 2026. Elle remplace la politique de 2024 (v1), qui est abrogée à cette date.
+
+CE QUI CHANGE
+
+  Élément                         | Politique v1 (2024, abrogée) | Politique v2 (dès le 01/09/2026)
+  --------------------------------+------------------------------+---------------------------------
+  Jours de télétravail maximum    | 2 jours / semaine            | 3 jours / semaine
+  Indemnité mensuelle             | 30 € / mois                  | 50 € / mois
+  Forfait équipement              | —                            | 300 € (versement unique)
+  Jour de présence obligatoire    | —                            | le mardi ("mardi d'équipe")
+  Éligibilité                     | après la période d'essai     | après la période d'essai
+
+EN PRATIQUE
+- Les jours de télétravail sont déclarés dans ValyRH et validés par votre manager direct (N+1).
+- Le mardi est notre "mardi d'équipe" : tout le monde est présent sur site (Lyon ou Paris) pour les rituels,
+  réunions d'équipe et moments d'échange. Les collaborateurs Full remote viennent sur site selon le rythme
+  convenu avec leur manager.
+- L'indemnité de 50 €/mois est versée automatiquement avec la paie à partir de septembre 2026.
+- Le forfait équipement de 300 € (siège, écran, casque…) est remboursé sur justificatifs via ValyNotes,
+  une seule fois, avant le 31 décembre 2026 pour les collaborateurs déjà éligibles.
+- Les règles de sécurité restent inchangées : connexion via ValyVPN obligatoire hors des locaux, MFA,
+  verrouillage du poste, pas de travail sur des données clients dans des lieux publics.
+- Les plages fixes (10h–12h et 14h–16h) s'appliquent également en télétravail.
+
+Les collaborateurs en période d'essai (notamment nos arrivées de la rentrée) pourront en bénéficier dès la
+validation de celle-ci.
+
+La politique complète est disponible sur ValyNet (rubrique RH > Politiques). Pour toute question :
+rh@valyfictif.example ou votre manager.
+
+Belle fin d'été à toutes et à tous,
+
+Nadia Benali
+Directrice des Ressources Humaines

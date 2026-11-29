@@ -1,0 +1,72 @@
+ValyFictif SAS — Fiche collaborateur : Julien MOREL (VF-002)
+Référence : VF-FIC-002 | Version : 2.1 | Date : 20/01/2026 | Propriétaire : Direction des Ressources Humaines
+Classification : Interne
+
+1. IDENTIFICATION PROFESSIONNELLE
+---------------------------------
+ID               : VF-002
+Nom / Prénom     : MOREL Julien
+Poste            : Directeur Général Délégué & CTO
+Service          : Direction Générale
+Site             : Lyon (siège)
+Grade            : G7
+Date d'entrée    : 12/03/2014 (cofondateur)
+Manager          : Camille Durand (VF-001)
+E-mail           : julien.morel@valyfictif.example
+Poste tél.       : 1002
+
+2. PARCOURS
+-----------
+Ingénieur en informatique (école d'ingénieurs grenobloise), Julien Morel a passé huit ans comme architecte
+logiciel dans un éditeur de progiciels de gestion, puis trois ans comme directeur technique d'une start-up
+de dématérialisation. Il cofonde ValyFictif en 2014 avec Camille Durand et conçoit lui-même la première
+version du moteur de workflows qui deviendra ValyFlow (ValyFlow 1.0, 2017).
+
+Étapes clés :
+  - 2014–2017 : développeur principal puis architecte de ValyFlow.
+  - 2018 : nommé Directeur Général Délégué.
+  - 2019 : pilote la migration de ValyFlow vers le SaaS (ValyFlow 2.0).
+  - 2024 : sponsor du lancement de l'assistant interne ValyAssist.
+
+3. PÉRIMÈTRE
+------------
+Rattachements directs :
+  - Pierre Gauthier (VF-013), DSI & RSSI — 3 collaborateurs dans son équipe ;
+  - Aurélie Garnier (VF-017), Directrice Ingénierie — 14 collaborateurs dans son équipe.
+Soit un périmètre total de 19 personnes (DSI 4 + Ingénierie 15, y compris les deux directeurs).
+
+Responsabilités : vision technique et architecture de ValyFlow, sécurité et conformité du SI (avec le
+RSSI), arbitrages de la feuille de route produit avec la PO Clara Vidal, délégation générale de la PDG.
+
+4. COMPÉTENCES
+--------------
+- Architecture distribuée, moteurs de workflows, API REST, PostgreSQL, Kubernetes.
+- Sécurité applicative (sensibilisation avancée, référentiel OWASP).
+- Management d'équipes techniques, recrutement d'ingénieurs.
+
+5. LANGUES
+----------
+Français (maternelle), anglais (bilingue, C2), allemand (scolaire, A2).
+
+6. CERTIFICATIONS / FORMATIONS
+------------------------------
+- Certification architecte cloud (éditeur fictif NuageCert), renouvelée en 2025.
+- Formation « Gouvernance de l'IA en entreprise », mars 2026 (budget formation 2026).
+
+7. PROJETS
+----------
+- ValyFlow 4.x : supervision de la feuille de route, revue mensuelle avec Clara Vidal et Aurélie Garnier.
+- Préparation technique du futur pôle Data (réflexion en cours, sujet confidentiel).
+- Infrastructure réseau des nouveaux locaux parisiens (avec Pierre Gauthier et Nathalie Bonnet).
+
+8. OBJECTIFS 2026
+-----------------
+1. Disponibilité de ValyFlow ≥ 99,9 % sur l'année.
+2. Publier ValyFlow 4.3 avant fin décembre 2026.
+3. Zéro incident de sécurité majeur ; 100 % des comptes avec MFA (atteint en juin 2026).
+4. Recruter 2 ingénieurs backend (1 recrutement réalisé : Bastien Leclerc, entré le 5 octobre 2026).
+
+9. BACK-UP / REMPLAÇANT
+-----------------------
+Sujets techniques : Aurélie Garnier (VF-017). Sujets SI et sécurité : Pierre Gauthier (VF-013).
+Délégation de signature générale : Camille Durand (VF-001).

@@ -1,0 +1,110 @@
+ValyFictif SAS — Politique de formation et de développement des compétences
+Référence : VF-RH-09 | Version : 3.0 | Date : 2026-01-01 | Propriétaire : Direction des Ressources Humaines (Nadia Benali)
+Classification : Interne
+
+Historique : v2.1 (2024-01-02) — budget individuel de 1 200 € ; v3.0 (2026-01-01) — budget individuel relevé à 1 500 €, création du catalogue interne « Valy Academy ».
+
+----------------------------------------------------------------------
+ARTICLE 1 — OBJECTIFS
+----------------------------------------------------------------------
+
+La formation est un levier essentiel de la valeur « Exigence » : maintenir un haut niveau d'expertise sur nos technologies (ValyFlow, cloud, sécurité, data), développer les compétences de conseil et de management, et accompagner les projets d'évolution de chacun. Le plan de développement des compétences est construit chaque année à partir des besoins exprimés lors des entretiens annuels (janvier) et des orientations stratégiques présentées au CSE.
+
+----------------------------------------------------------------------
+ARTICLE 2 — BUDGET INDIVIDUEL DE FORMATION
+----------------------------------------------------------------------
+
+2.1 Montant
+Chaque collaborateur dispose d'un budget individuel de formation de 1 500 € par année civile. Ce montant a été relevé de 1 200 € à 1 500 € au 1er janvier 2026.
+
+2.2 Règles
+  - Le budget couvre les frais pédagogiques (inscription, certification, licence e-learning). Les frais de déplacement et d'hébergement liés à la formation sont pris en charge en plus, selon la politique de frais (hôtel Paris 160 €/nuit max, autres villes 110 €/nuit, repas 25 €).
+  - Le budget non consommé au 31 décembre n'est pas reporté sur l'année suivante.
+  - Les collaborateurs arrivés en cours d'année disposent du budget au prorata de leur temps de présence (ex. : arrivée le 1er octobre → 375 €).
+  - Le budget n'est pas mutualisable entre collaborateurs, mais un manager peut solliciter un budget d'équipe complémentaire auprès de la DRH pour une formation collective.
+  - Les formations obligatoires (sécurité, RGPD, SST, habilitations) et les formations décidées par l'entreprise pour l'adaptation au poste ne sont pas imputées sur le budget individuel.
+
+2.3 Dépassement
+Une formation dont le coût dépasse 1 500 € peut être financée :
+  - par mobilisation du CPF du salarié (co-construction) ;
+  - par un financement complémentaire de l'entreprise, sur accord de la DRH, éventuellement assorti d'une clause de dédit-formation pour les formations dont le coût excède 5 000 € ;
+  - par l'OPCO Atlas pour les dispositifs éligibles (Pro-A, alternance).
+
+----------------------------------------------------------------------
+ARTICLE 3 — PROCESSUS DE DEMANDE (VALYRH)
+----------------------------------------------------------------------
+
+  Étape 1 — Le collaborateur identifie la formation (catalogue Valy Academy, organisme externe) et en discute avec son manager.
+  Étape 2 — Il dépose la demande dans ValyRH (module « Formation »), au moins 30 jours calendaires avant le début de la formation, avec le programme, le devis et les dates.
+  Étape 3 — Validation du manager (N+1) sous 7 jours ouvrés, au regard du lien avec le poste ou le projet professionnel et de la charge de l'équipe. Si le N+1 est absent, la demande est routée au N+2.
+  Étape 4 — Validation de l'équipe RH (Thomas Girard) : vérification du budget disponible et de l'organisme (certification Qualiopi exigée pour les organismes externes).
+  Étape 5 — Validation de la DRH (Nadia Benali) requise si : coût > 1 500 €, formation diplômante ou certifiante de plus de 5 jours, ou formation hors temps de travail.
+  Étape 6 — Inscription par l'équipe RH ; convocation transmise au collaborateur.
+  Étape 7 — Après la formation : attestation déposée dans ValyRH et évaluation à chaud (questionnaire de satisfaction) sous 15 jours.
+
+Une demande déposée moins de 30 jours avant le début de la formation peut être refusée pour ce seul motif.
+
+----------------------------------------------------------------------
+ARTICLE 4 — COMPTE PERSONNEL DE FORMATION (CPF)
+----------------------------------------------------------------------
+
+4.1 Le CPF appartient au salarié. Il peut être utilisé librement en dehors du temps de travail, sans accord de l'employeur.
+4.2 Si la formation financée par le CPF se déroule en tout ou partie pendant le temps de travail, le salarié doit demander l'autorisation d'absence à l'employeur au moins 60 jours avant le début (formation < 6 mois) ou 120 jours (formation ≥ 6 mois). L'absence de réponse sous 30 jours vaut acceptation.
+4.3 ValyFictif peut abonder le CPF d'un salarié pour compléter le financement d'une formation en lien avec son projet professionnel (abondement imputé sur le budget individuel).
+
+----------------------------------------------------------------------
+ARTICLE 5 — TEMPS DE FORMATION
+----------------------------------------------------------------------
+
+Les formations du plan se déroulent en principe pendant le temps de travail et sont rémunérées comme tel. Pour les cadres au forfait jours, une journée de formation compte comme un jour travaillé. Une formation peut se dérouler hors temps de travail avec l'accord écrit du salarié, dans la limite de 30 heures par an (ou 2 % du forfait jours).
+
+----------------------------------------------------------------------
+ARTICLE 6 — CATALOGUE : EXEMPLES DE FORMATIONS
+----------------------------------------------------------------------
+
+  +---------------------------------------------------+------------------+--------+-----------+---------------------+
+  | Formation                                         | Organisme        | Durée  | Coût (€)  | Public              |
+  +---------------------------------------------------+------------------+--------+-----------+---------------------+
+  | ValyFlow — administration avancée (interne)       | Valy Academy     | 2 j    | 0         | Conseil, support    |
+  | Sensibilisation cybersécurité (obligatoire)       | Valy Academy     | 2 h    | 0         | Tous                |
+  | RGPD et protection des données (obligatoire)      | Valy Academy     | 30 min | 0         | Tous                |
+  | Kubernetes — certification CKA                    | organisme externe| 4 j    | 1 450     | DevOps, backend     |
+  | AWS Solutions Architect Associate                 | organisme externe| 3 j    | 1 390     | Ingénierie          |
+  | Python pour la data engineering                   | organisme externe| 3 j    | 1 200     | Data, backend       |
+  | Manager une équipe : les fondamentaux             | organisme externe| 3 j    | 1 650*    | Nouveaux managers   |
+  | Gestion de projet Agile — Scrum Master (PSM I)    | organisme externe| 2 j    | 1 100     | Chefs de projet, PO |
+  | Négociation commerciale grands comptes            | organisme externe| 2 j    | 1 300     | Commercial          |
+  | Prise de parole en public                         | organisme externe| 2 j    | 950       | Tous                |
+  | Anglais professionnel (e-learning + coaching)     | organisme externe| 30 h   | 1 500     | Tous                |
+  | Sauveteur secouriste du travail (SST)             | organisme externe| 2 j    | 0**       | Volontaires         |
+  +---------------------------------------------------+------------------+--------+-----------+---------------------+
+  *  Financement complémentaire entreprise pour les managers nouvellement promus en G5 (hors budget individuel).
+  ** Formation obligatoire prise en charge par l'entreprise, non imputée sur le budget individuel.
+
+----------------------------------------------------------------------
+ARTICLE 7 — EXEMPLES
+----------------------------------------------------------------------
+
+Exemple 1 — Sarah Boyer (Ingénieure DevOps) souhaite passer la certification CKA (1 450 €) à partir du 15 mars 2026. Elle doit déposer sa demande au plus tard le 13 février 2026. Le coût étant inférieur à 1 500 €, la validation de son manager (Aurélie Garnier) et de l'équipe RH suffit. Il lui reste 50 € sur son budget 2026.
+
+Exemple 2 — Théo Renaud (Consultant junior) souhaite suivre une formation de 2 200 € en 2026. Son budget individuel couvre 1 500 € ; les 700 € restants peuvent être financés par son CPF ou par un complément de l'entreprise sur accord de la DRH.
+
+Exemple 3 — Bastien Leclerc, arrivé le 5 octobre 2026, dispose pour 2026 d'un budget proratisé d'environ 1 500 € × 3/12 = 375 € (mois d'octobre inclus), puis de 1 500 € en 2027.
+
+----------------------------------------------------------------------
+ARTICLE 8 — FAQ
+----------------------------------------------------------------------
+
+Q : Mon budget 2025 non utilisé est-il reporté en 2026 ?
+R : Non. Le budget est annuel et non reportable.
+
+Q : Quel était le budget avant 2026 ?
+R : 1 200 € par an. Il est de 1 500 € depuis le 1er janvier 2026.
+
+Q : Combien de temps à l'avance dois-je faire ma demande ?
+R : Au moins 30 jours avant le début de la formation, dans ValyRH.
+
+Q : Qui valide ma demande ?
+R : Votre manager (N+1, ou le N+2 en son absence), puis l'équipe RH ; la DRH en plus si le coût dépasse 1 500 €.
+
+Contact : Thomas Girard (inscriptions) — rh@valyfictif.example.

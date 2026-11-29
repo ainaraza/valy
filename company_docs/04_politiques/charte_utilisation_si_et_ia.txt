@@ -1,0 +1,152 @@
+ValyFictif SAS — Charte d'utilisation du système d'information et de l'intelligence artificielle
+Référence : VF-POL-07 | Version : 2.0 | Date : 1er septembre 2026 | Propriétaire : DSI — Pierre Gauthier, avec le Juridique & Conformité (Élodie Marchand)
+Classification : Interne
+Annexée au règlement intérieur — CSE informé et consulté le 7 juillet 2026
+
+================================================================
+PRÉAMBULE
+================================================================
+
+Cette charte définit les conditions d'utilisation des ressources informatiques et des outils d'intelligence artificielle mis à disposition par ValyFictif. Elle s'applique à tous les utilisateurs disposant d'un compte (salariés, alternants, stagiaires, prestataires). Elle complète la Politique de sécurité des SI (VF-POL-02) et la Politique de protection des données (VF-POL-03). Chaque utilisateur en accuse réception lors de son arrivée via ValyRH.
+
+================================================================
+ARTICLE 1 — PRINCIPES GÉNÉRAUX
+================================================================
+
+1.1 Les ressources du SI (postes, smartphones, messagerie, Teams, ValyNet, ValyFlow, accès Internet, licences) sont fournies pour un usage professionnel.
+1.2 Chaque utilisateur est responsable de l'usage fait avec ses identifiants.
+1.3 L'utilisateur respecte la loi : propriété intellectuelle (pas de logiciels piratés ni de contenus contrefaits), droit à l'image, interdiction des contenus illicites, haineux, pornographiques ou discriminatoires.
+
+================================================================
+ARTICLE 2 — MESSAGERIE ÉLECTRONIQUE ET TEAMS
+================================================================
+
+2.1 L'adresse professionnelle (prenom.nom@valyfictif.example) est réservée à l'usage professionnel. Elle ne doit pas être utilisée pour s'inscrire à des services personnels (réseaux sociaux, e-commerce).
+2.2 Les e-mails sont présumés professionnels. Un message personnel doit être identifié comme tel par la mention « PERSONNEL » ou « PRIVÉ » dans l'objet, ou rangé dans un dossier intitulé « Personnel ». L'entreprise ne l'ouvrira pas, sauf en présence du salarié ou après l'avoir dûment appelé, ou sur décision de justice.
+2.3 Le transfert automatique des e-mails professionnels vers une messagerie personnelle est interdit (il est d'ailleurs bloqué techniquement).
+2.4 Vérifiez les destinataires avant tout envoi externe, en particulier avec l'autocomplétion. Utilisez le champ « Cci » pour les envois groupés externes.
+2.5 Les pièces jointes Confidentielles ne sont pas envoyées en clair : utilisez un lien SharePoint nominatif (voir VF-POL-02, section 6).
+2.6 Teams est le canal de messagerie instantanée officiel. WhatsApp, Telegram ou Signal personnels ne doivent pas être utilisés pour échanger des informations Interne, Confidentiel ou Restreint.
+2.7 Droit à la déconnexion : pas d'envoi d'e-mails ou de messages attendant une réponse entre 20 h et 8 h, le week-end et pendant les congés. Utilisez l'envoi différé.
+
+================================================================
+ARTICLE 3 — INTERNET
+================================================================
+
+3.1 L'accès à Internet est filtré. Sont bloquées les catégories : contenus illicites, jeux d'argent, pair-à-pair, sites malveillants connus, services de transfert de fichiers grand public, services d'IA générative publics non approuvés (accès en lecture possible pour la veille, mais téléversement de fichiers bloqué).
+3.2 Le téléchargement de logiciels depuis Internet est interdit ; utilisez le catalogue ValyDesk.
+3.3 La consultation de sites de presse, réseaux sociaux ou services publics est tolérée dans le cadre de l'usage personnel raisonnable (article 4).
+
+================================================================
+ARTICLE 4 — USAGE PERSONNEL RAISONNABLE
+================================================================
+
+Un usage personnel des outils est toléré s'il reste :
+   - ponctuel et raisonnable en durée (pauses, déjeuner) ;
+   - sans incidence sur la productivité ni sur la sécurité ;
+   - sans coût supplémentaire pour l'entreprise ;
+   - conforme à la loi et à la présente charte.
+
+Exemples tolérés : consulter son compte bancaire, prendre un rendez-vous médical, lire la presse.
+Exemples interdits : streaming vidéo prolongé, minage de cryptomonnaies, activité commerciale personnelle, stockage de photos personnelles volumineuses sur OneDrive, jeux en ligne.
+
+Les fichiers personnels doivent être placés dans un dossier nommé « Personnel ». En cas de départ, l'utilisateur les récupère avant son dernier jour : les comptes sont désactivés le dernier jour à 18 h 00.
+
+================================================================
+ARTICLE 5 — CONTRÔLES ET SURVEILLANCE
+================================================================
+
+5.1 Conformément à l'article L1222-4 du Code du travail, aucune information concernant personnellement un salarié ne peut être collectée par un dispositif qui n'a pas été porté préalablement à sa connaissance. Les dispositifs suivants ont fait l'objet d'une information du CSE et des salariés :
+   - journalisation des connexions au SI, à ValyVPN et à Internet (conservation 12 mois) ;
+   - filtrage web et antivirus/EDR sur les postes ;
+   - protection contre la fuite de données (DLP) sur la messagerie et OneDrive : détection des numéros de carte bancaire, IBAN, numéros de sécurité sociale et documents classés « Confidentiel » ou « Restreint » ;
+   - journalisation des requêtes adressées à ValyAssist (historique conservé 90 jours).
+5.2 Ces dispositifs ont pour finalité la sécurité du SI et la protection des données ; ils ne sont pas utilisés pour mesurer la productivité individuelle. Aucun logiciel de capture d'écran, d'enregistrement de frappe (keylogger) ou d'activation de la webcam à distance n'est utilisé.
+5.3 La consultation nominative des journaux n'est possible qu'en cas d'incident de sécurité ou de suspicion sérieuse de manquement, par la DSI sur demande écrite du RSSI ou de la DRH, avec traçabilité. Les administrateurs sont tenus au secret professionnel.
+5.4 Chaque utilisateur peut exercer ses droits d'accès auprès de la DPO (dpo@valyfictif.example).
+
+================================================================
+ARTICLE 6 — INTELLIGENCE ARTIFICIELLE GÉNÉRATIVE
+================================================================
+
+6.1 Outil autorisé : ValyAssist
+   ValyAssist est l'assistant d'IA générative interne de ValyFictif, accessible depuis ValyNet et dans Teams. Il repose sur un modèle hébergé dans une instance dédiée dans l'Union européenne ; les données saisies ne sont pas utilisées pour entraîner le modèle et ne quittent pas le périmètre contractuel de l'entreprise. Il est le SEUL outil d'IA générative autorisé pour traiter des données clients ou des informations classées Confidentiel.
+
+6.2 Outils d'IA générative publics (ChatGPT grand public, Gemini, Claude.ai grand public, Mistral Le Chat, générateurs d'images, extensions de navigateur IA, etc.)
+   Il est INTERDIT d'y saisir, coller ou téléverser :
+   - toute donnée client (contrats, cahiers des charges, données métier, données issues de ValyFlow, nom de client associé à une information non publique) ;
+   - toute information classée Interne, Confidentiel ou Restreint ;
+   - toute donnée personnelle (collaborateurs, candidats, prospects) ;
+   - du code source de ValyFlow ou des secrets (clés d'API, mots de passe, jetons).
+   Leur usage reste toléré uniquement pour des contenus Publics ou purement génériques (ex. reformuler une phrase sans contexte interne, expliquer un concept technique public).
+
+6.3 Informations Restreintes
+   Les informations classées Restreint (PV du Conseil d'administration, projets de réorganisation, salaires individuels, données de santé, enquêtes internes) ne doivent être saisies dans AUCUN outil d'IA, y compris ValyAssist, sauf accord écrit du RSSI pour un cas d'usage défini.
+
+6.4 Règles d'usage responsables
+   - Relire et vérifier systématiquement les productions de l'IA : elle peut se tromper (« hallucinations »).
+   - L'utilisateur reste responsable du contenu qu'il diffuse ou livre à un client.
+   - Signaler au client l'usage de l'IA dans un livrable lorsque le contrat le prévoit.
+   - Ne pas utiliser l'IA pour prendre seule une décision concernant une personne (recrutement, évaluation, sanction).
+   - Assistants de code : seul l'assistant de code intégré à ValyAssist est autorisé sur le dépôt ValyFlow.
+   - Toute saisie accidentelle de données interdites dans un outil public est un incident de sécurité à signaler au RSSI dans l'heure (securite@valyfictif.example).
+
+6.5 Exemples de requêtes (prompts)
+
++----+------------------------------------------------------------+----------------+-----------------------------------+
+| #  | Requête                                                    | Outil          | Verdict                           |
++----+------------------------------------------------------------+----------------+-----------------------------------+
+| 1  | « Explique-moi la différence entre OAuth2 et OpenID        | Outil public   | AUTORISÉ (contenu générique)      |
+|    | Connect. »                                                 |                |                                   |
++----+------------------------------------------------------------+----------------+-----------------------------------+
+| 2  | « Résume ce contrat de Banque Corvel Fictive [contrat      | Outil public   | INTERDIT (donnée client           |
+|    | collé]. »                                                  |                | confidentielle)                   |
++----+------------------------------------------------------------+----------------+-----------------------------------+
+| 3  | « Résume ce contrat de Banque Corvel Fictive [contrat      | ValyAssist     | AUTORISÉ                          |
+|    | collé]. »                                                  |                |                                   |
++----+------------------------------------------------------------+----------------+-----------------------------------+
+| 4  | « Corrige ce bug dans ce module de ValyFlow [code collé]. »| Outil public   | INTERDIT (code source)            |
++----+------------------------------------------------------------+----------------+-----------------------------------+
+| 5  | « Rédige une offre d'emploi de développeur backend à       | Outil public   | AUTORISÉ si aucune information    |
+|    | Lyon. »                                                    |                | interne non publique (salaire,    |
+|    |                                                            |                | projets) n'est ajoutée            |
++----+------------------------------------------------------------+----------------+-----------------------------------+
+| 6  | « Analyse ce fichier Excel des salaires de l'équipe et     | ValyAssist     | INTERDIT (Restreint) sauf accord  |
+|    | propose des augmentations. »                               |                | écrit du RSSI                     |
++----+------------------------------------------------------------+----------------+-----------------------------------+
+| 7  | « Traduis en anglais la note interne sur la politique de   | Outil public   | INTERDIT (Interne) ; utiliser     |
+|    | télétravail. »                                             |                | ValyAssist                        |
++----+------------------------------------------------------------+----------------+-----------------------------------+
+| 8  | « Prépare un compte rendu de la réunion de pilotage avec   | ValyAssist     | AUTORISÉ                          |
+|    | Pharmalpes Fictif à partir de mes notes. »                 |                |                                   |
++----+------------------------------------------------------------+----------------+-----------------------------------+
+| 9  | « Classe ces 40 CV et dis-moi qui recruter. »              | Tout outil     | INTERDIT (décision automatisée    |
+|    |                                                            |                | sur des personnes)                |
++----+------------------------------------------------------------+----------------+-----------------------------------+
+
+================================================================
+ARTICLE 7 — SANCTIONS
+================================================================
+
+Le non-respect de la charte peut entraîner la limitation ou la suspension des accès et des sanctions disciplinaires conformément au règlement intérieur, proportionnées à la gravité des faits. La saisie volontaire de données clients dans un outil d'IA public constitue un manquement grave.
+
+================================================================
+ARTICLE 8 — FAQ
+================================================================
+
+Q : Puis-je coller un contrat client dans ChatGPT pour en faire un résumé ?
+R : Non, c'est interdit. Utilisez ValyAssist, seul outil autorisé pour les données clients et confidentielles.
+
+Q : J'ai collé par erreur un extrait de données client dans un outil d'IA public. Que faire ?
+R : C'est un incident de sécurité : signalez-le au RSSI (securite@valyfictif.example) dans l'heure. N'essayez pas de supprimer vous-même l'historique sans instruction.
+
+Q : L'entreprise lit-elle mes messages Teams ?
+R : Non, il n'y a pas de lecture systématique. Les journaux techniques sont conservés 12 mois et ne sont consultés nominativement qu'en cas d'incident ou de suspicion sérieuse, avec traçabilité.
+
+Q : Puis-je utiliser ValyAssist pour analyser le procès-verbal du dernier Conseil d'administration ?
+R : Non. Les PV du Conseil sont classés Restreint : aucun outil d'IA n'est autorisé, sauf accord écrit du RSSI.
+
+Q : Puis-je utiliser ma messagerie professionnelle pour commander sur un site de e-commerce ?
+R : Non, l'adresse professionnelle ne doit pas servir à des inscriptions personnelles.
+
+Contacts : DSI / RSSI — Pierre Gauthier (securite@valyfictif.example) ; support — ValyDesk, support@valyfictif.example, poste 1500 ; DPO — Élodie Marchand (dpo@valyfictif.example).

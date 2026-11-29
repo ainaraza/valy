@@ -1,0 +1,165 @@
+ValyFictif SAS — Processus d'entretiens annuels, de performance et de promotion
+Référence : VF-RH-06 | Version : 1.4 | Date : 2025-11-20 | Propriétaire : Direction des Ressources Humaines (Nadia Benali)
+Classification : Interne
+
+======================================================================
+1. OBJET
+======================================================================
+
+Ce document décrit le cycle annuel de gestion de la performance chez ValyFictif : entretien annuel, point mi-année, fixation des objectifs, échelle d'évaluation, comité de promotion et lien avec l'entretien professionnel. Il s'applique à tous les salariés ayant au moins 3 mois de présence au 31 décembre de l'année évaluée. Les collaborateurs arrivés plus tard bénéficient d'un entretien de fin de période d'essai qui en tient lieu.
+
+======================================================================
+2. CALENDRIER ANNUEL
+======================================================================
+
+  +---------------------+-------------------------------------------------------------+---------------------------+
+  | Période             | Étape                                                       | Acteurs                   |
+  +---------------------+-------------------------------------------------------------+---------------------------+
+  | Début décembre      | Ouverture de la campagne dans ValyRH, envoi des formulaires | Équipe RH (Thomas Girard) |
+  | Décembre            | Auto-évaluation du collaborateur                            | Collaborateur             |
+  | 5 – 31 janvier      | Entretiens annuels (bilan N, objectifs N+1)                 | Manager + collaborateur   |
+  | Fin janvier         | Clôture des formulaires, calibration par direction          | Directeurs + DRH          |
+  | Février             | Comité de promotion et arbitrage des augmentations          | Comité de promotion       |
+  | Mars                | Versement du variable de l'année N                          | Paie                      |
+  | 1er avril           | Effet des augmentations et promotions                       | Paie                      |
+  | Juillet             | Point mi-année (revue des objectifs)                        | Manager + collaborateur   |
+  | Tous les 2 ans      | Entretien professionnel (en même temps que l'annuel)        | Manager + RH              |
+  +---------------------+-------------------------------------------------------------+---------------------------+
+
+L'entretien annuel est mené par le manager direct (N+1). En cas d'absence prolongée du N+1, il est conduit par le N+2.
+
+======================================================================
+3. ÉCHELLE D'ÉVALUATION (1 À 5)
+======================================================================
+
+Chaque objectif, chaque compétence et la performance globale sont évalués sur une échelle de 1 à 5 :
+
+  5 — Exceptionnel
+      Résultats très au-delà des attentes sur l'ensemble des objectifs ; impact reconnu au-delà de l'équipe ; comportement exemplaire au regard des valeurs TEBA. Niveau rare (en principe moins de 10 % des évaluations).
+  4 — Dépasse les attentes
+      Objectifs atteints et plusieurs nettement dépassés ; prise d'initiative régulière ; autonomie supérieure à celle attendue pour le grade.
+  3 — Atteint les attentes
+      Objectifs atteints dans leur ensemble ; travail de qualité ; niveau solide et attendu pour le grade. C'est le niveau de référence.
+  2 — Partiellement atteint
+      Certains objectifs non atteints ou compétences à développer ; un plan de développement est formalisé avec le manager.
+  1 — Insuffisant
+      Objectifs majoritairement non atteints ; écarts significatifs ; un plan d'accompagnement avec points mensuels est mis en place avec l'appui de la DRH.
+
+Les valeurs TEBA (Transparence, Exigence, Bienveillance, Audace) font l'objet d'une évaluation qualitative distincte, commentée mais non notée.
+
+======================================================================
+4. FIXATION DES OBJECTIFS (MÉTHODE SMART)
+======================================================================
+
+Chaque collaborateur se voit fixer 3 à 5 objectifs individuels pour l'année. Chaque objectif doit être :
+  S — Spécifique : formulé clairement, sans ambiguïté ;
+  M — Mesurable : associé à un indicateur chiffré ou vérifiable ;
+  A — Atteignable : réaliste au regard des moyens et du grade ;
+  R — Relevant (pertinent) : aligné avec les priorités de l'équipe et de l'entreprise ;
+  T — Temporellement défini : assorti d'une échéance.
+
+Exemples :
+  - Mauvais : « Améliorer la qualité du code. »
+  - Bon : « Porter la couverture de tests du module de facturation ValyFlow de 55 % à 75 % d'ici le 30 septembre. »
+  - Bon (conseil) : « Obtenir un taux de satisfaction client ≥ 8/10 sur chacune des missions livrées au cours de l'année. »
+  - Bon (commercial) : « Signer 3 nouveaux clients dans le secteur public avant le 31 décembre. »
+
+Les objectifs servent au calcul de la part individuelle (60 %) de la rémunération variable (voir VF-RH-05).
+
+======================================================================
+5. POINT MI-ANNÉE (JUILLET)
+======================================================================
+
+Le point mi-année, d'une durée de 30 à 45 minutes, permet de :
+  - faire le point sur l'avancement des objectifs ;
+  - ajuster les objectifs devenus caducs (changement de mission, de priorités) ;
+  - recueillir les besoins de formation pour le second semestre ;
+  - aborder la charge de travail et l'équilibre vie professionnelle / vie personnelle.
+Il ne donne pas lieu à notation. Le compte rendu est saisi dans ValyRH.
+
+======================================================================
+6. COMITÉ DE PROMOTION (FÉVRIER)
+======================================================================
+
+6.1 Composition
+  - Camille Durand, Présidente (présidente du comité) ;
+  - Julien Morel, Directeur Général Délégué & CTO ;
+  - Nadia Benali, DRH (rapporteure) ;
+  - Marc Lefèvre, DAF (pour le cadrage budgétaire) ;
+  - les directeurs des collaborateurs concernés (Ingénierie, Conseil, Commercial, etc.).
+
+6.2 Critères de promotion (passage au grade supérieur)
+Un collaborateur peut être proposé à la promotion par son manager s'il remplit les conditions suivantes :
+  a) note globale de 4 ou 5 lors de l'entretien annuel de l'année écoulée ;
+  b) au moins 18 mois d'ancienneté dans son grade actuel (sauf cas exceptionnel motivé) ;
+  c) démonstration, sur au moins 6 mois, de responsabilités relevant du grade visé (référentiel de compétences par métier disponible sur ValyNet) ;
+  d) absence de note inférieure à 3 sur les deux dernières années ;
+  e) pour un passage en G5 (Lead / Manager) : expérience d'encadrement ou de leadership technique attestée, et entretien avec le directeur de la direction concernée.
+
+6.3 Déroulement
+Le manager présente un dossier (une page) par collaborateur proposé. Le comité statue à la majorité ; en cas d'égalité, la voix de la présidente est prépondérante. Les décisions sont communiquées par le manager avant le 15 mars, avec effet au 1er avril.
+
+6.4 Recours
+Un collaborateur non retenu peut demander un entretien d'explication à son N+2 et à la DRH. Il peut être de nouveau proposé l'année suivante.
+
+======================================================================
+7. ENTRETIEN PROFESSIONNEL
+======================================================================
+
+Distinct de l'évaluation, l'entretien professionnel est consacré aux perspectives d'évolution, notamment en termes de qualifications et d'emploi. Il a lieu tous les 2 ans, ainsi qu'au retour de certaines absences (congé maternité, congé parental, arrêt longue maladie, etc.). Tous les 6 ans, un état des lieux récapitulatif est réalisé. Il fait le lien avec la politique de formation (VF-RH-09) et le CPF.
+
+======================================================================
+8. MODÈLE DE FORMULAIRE D'ENTRETIEN ANNUEL
+======================================================================
+
+  Collaborateur : ____________________   ID : VF-___   Grade : G_
+  Manager (N+1) : ____________________   Date de l'entretien : __/__/____
+
+  PARTIE 1 — BILAN DE L'ANNÉE ÉCOULÉE
+    Objectif 1 : ______________________  Indicateur : ________  Résultat : ________  Note (1-5) : __
+    Objectif 2 : ______________________  Indicateur : ________  Résultat : ________  Note (1-5) : __
+    Objectif 3 : ______________________  Indicateur : ________  Résultat : ________  Note (1-5) : __
+    Faits marquants / réalisations : ______________________________________________
+
+  PARTIE 2 — COMPÉTENCES
+    Compétences techniques / métier ......................... Note (1-5) : __
+    Communication et collaboration .......................... Note (1-5) : __
+    Autonomie et organisation ............................... Note (1-5) : __
+    Orientation client ...................................... Note (1-5) : __
+
+  PARTIE 3 — VALEURS TEBA (commentaire qualitatif)
+    Transparence : ______  Exigence : ______  Bienveillance : ______  Audace : ______
+
+  PARTIE 4 — CHARGE DE TRAVAIL ET ÉQUILIBRE (obligatoire pour les cadres au forfait jours)
+    Charge de travail : ______  Organisation / télétravail : ______  Déconnexion : ______
+
+  PARTIE 5 — NOTE GLOBALE (1-5) : __
+
+  PARTIE 6 — OBJECTIFS DE L'ANNÉE À VENIR (SMART)
+    1. ________________________________________  Échéance : ______
+    2. ________________________________________  Échéance : ______
+    3. ________________________________________  Échéance : ______
+
+  PARTIE 7 — DÉVELOPPEMENT ET FORMATION
+    Besoins de formation : ________________________________________
+    Souhaits d'évolution : ________________________________________
+    Proposition de promotion : oui / non
+
+  Commentaires du collaborateur : ______________________________________
+  Signatures (électroniques dans ValyRH) : Collaborateur ______  Manager ______
+
+======================================================================
+9. FAQ
+======================================================================
+
+Q : Une note de 3 est-elle une mauvaise note ?
+R : Non. 3 signifie « atteint les attentes » : c'est le niveau attendu et la note la plus fréquente.
+
+Q : Mon manager a changé en cours d'année. Qui mène mon entretien ?
+R : Le manager en poste au moment de l'entretien, après avoir recueilli l'avis de l'ancien manager.
+
+Q : Puis-je être promu si je suis arrivé il y a un an ?
+R : En principe non : 18 mois d'ancienneté dans le grade sont requis, sauf cas exceptionnel motivé devant le comité.
+
+Q : Quand suis-je informé de ma promotion ?
+R : Avant le 15 mars, avec effet au 1er avril.

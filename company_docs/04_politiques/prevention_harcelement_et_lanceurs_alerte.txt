@@ -1,0 +1,133 @@
+ValyFictif SAS — Prévention du harcèlement et dispositif de recueil des alertes (lanceurs d'alerte)
+Référence : VF-POL-05 | Version : 2.1 | Date : 10 mars 2026 | Propriétaire : Direction des Ressources Humaines (Nadia Benali) et Juridique & Conformité (Élodie Marchand)
+Classification : Interne
+Consultation du CSE : avis favorable du 3 mars 2026
+
+################################################################
+PARTIE A — PRÉVENTION ET TRAITEMENT DU HARCÈLEMENT ET DES AGISSEMENTS SEXISTES
+################################################################
+
+A.1 ENGAGEMENT
+
+ValyFictif ne tolère aucune forme de harcèlement moral, de harcèlement sexuel ni d'agissement sexiste, que ce soit entre collègues, de la part d'un manager, d'un client, d'un fournisseur ou envers eux, au bureau, en déplacement, en télétravail, lors d'événements d'entreprise ou sur les outils numériques (Teams, e-mail, réseaux sociaux). Cette exigence découle de nos valeurs, en particulier la Bienveillance, et de l'obligation de sécurité de l'employeur (article L4121-1 du Code du travail).
+
+A.2 DÉFINITIONS
+
+Harcèlement moral (art. L1152-1 du Code du travail ; art. 222-33-2 du Code pénal) :
+   agissements répétés ayant pour objet ou pour effet une dégradation des conditions de travail susceptible de porter atteinte aux droits et à la dignité du salarié, d'altérer sa santé physique ou mentale ou de compromettre son avenir professionnel.
+   Exemples : dénigrement systématique en réunion, mise à l'écart volontaire, surcharge ou privation délibérée de travail, messages humiliants répétés.
+
+Harcèlement sexuel (art. L1153-1 du Code du travail ; art. 222-33 du Code pénal) :
+   propos ou comportements à connotation sexuelle ou sexiste répétés qui portent atteinte à la dignité en raison de leur caractère dégradant ou humiliant, ou créent une situation intimidante, hostile ou offensante. Est assimilée au harcèlement sexuel toute forme de pression grave, même non répétée, exercée dans le but réel ou apparent d'obtenir un acte de nature sexuelle.
+   Exemples : remarques répétées sur le physique, envoi d'images à caractère sexuel, « faveur » demandée en échange d'une promotion.
+
+Agissement sexiste (art. L1142-2-1 du Code du travail) :
+   tout agissement lié au sexe d'une personne, ayant pour objet ou pour effet de porter atteinte à sa dignité ou de créer un environnement intimidant, hostile, dégradant, humiliant ou offensant. Un seul fait peut suffire.
+   Exemples : blagues sexistes, propos sur la « place » des femmes dans la tech, interruption systématique d'une collègue.
+
+Ce qui n'est pas du harcèlement : l'exercice normal du pouvoir de direction (fixer des objectifs, faire un feedback argumenté, refuser un congé pour nécessité de service), un désaccord ponctuel ou un conflit isolé. Ces situations peuvent néanmoins être signalées aux RH.
+
+A.3 RÉFÉRENTS HARCÈLEMENT
+
+   Référente harcèlement côté employeur (art. L1153-5-1) .... Nadia Benali, Directrice des Ressources Humaines (Lyon) — poste 1004
+   Référente harcèlement désignée par le CSE (art. L2314-1) .. Isabelle Roux, secrétaire du CSE (Lyon) — poste 1009
+
+Les référentes informent, orientent et accompagnent les salariés. Elles sont tenues à une obligation de confidentialité. Elles ont suivi une formation spécifique de 2 jours en 2025.
+
+A.4 CANAUX DE SIGNALEMENT
+
+Une victime ou un témoin peut, au choix et sans ordre imposé :
+   - en parler à l'une des deux référentes harcèlement ;
+   - contacter la DRH (rh@valyfictif.example) ou son manager (sauf si celui-ci est mis en cause) ;
+   - saisir un élu du CSE (Isabelle Roux, Damien Caron, Manon Guerin ; suppléant : Kevin Muller) ;
+   - utiliser le canal d'alerte éthique : ethique@valyfictif.example ;
+   - contacter la médecine du travail (service interentreprises, coordonnées sur ValyNet > Santé) ;
+   - en externe : l'inspection du travail, le Défenseur des droits, ou le 3919 (violences faites aux femmes).
+
+A.5 PROCÉDURE D'ENQUÊTE — PAS À PAS
+
+   J0         Réception du signalement (oral ou écrit). Accusé de réception écrit à l'auteur sous 48 heures ouvrées.
+   J0 à J+2   Mesures conservatoires si nécessaire : séparation des personnes (changement de bureau, d'équipe ou de mission), télétravail temporaire, et, si les faits sont graves, mise à pied conservatoire de la personne mise en cause.
+   J+5 max    Ouverture de l'enquête interne par une commission paritaire composée d'un représentant de la direction (en principe la DRH, ou un membre du Juridique si la DRH est concernée) et d'un élu du CSE (en principe la référente CSE).
+   J+5 à J+30 Auditions séparées : auteur du signalement, personne mise en cause, témoins. Chaque audition fait l'objet d'un compte rendu relu et signé. La personne entendue peut se faire accompagner par un salarié de l'entreprise.
+   J+30 env.  Rapport d'enquête remis à la Direction Générale, avec conclusions (faits établis / non établis / insuffisamment établis). Le délai peut être prolongé une fois de 15 jours en cas d'audition complexe, avec information des parties.
+   Après      Information des parties sur les suites données (sans divulgation du détail des auditions). Engagement éventuel d'une procédure disciplinaire dans le délai de 2 mois prévu à l'article L1332-4 du Code du travail. Mesures d'accompagnement (soutien psychologique via la plateforme d'écoute de la Prévoyance Fictiva, 24 h/24).
+
+Le dossier d'enquête est conservé de façon sécurisée (classification Restreint) 5 ans après la clôture.
+
+A.6 SANCTIONS ET PROTECTION
+
+Tout auteur de harcèlement ou d'agissement sexiste s'expose à une sanction disciplinaire pouvant aller jusqu'au licenciement pour faute grave. Aucun salarié ne peut être sanctionné, licencié ou discriminé pour avoir subi, refusé de subir, relaté ou témoigné de bonne foi de tels agissements (art. L1152-2 et L1153-2). Une dénonciation sciemment mensongère peut en revanche être sanctionnée.
+
+################################################################
+PARTIE B — DISPOSITIF D'ALERTE (LOI SAPIN II MODIFIÉE PAR LA LOI WASERMAN)
+################################################################
+
+B.1 CADRE
+
+Le dispositif est établi conformément à la loi n° 2016-1691 du 9 décembre 2016 (« Sapin II »), modifiée par la loi n° 2022-401 du 21 mars 2022 (« loi Waserman »), et à son décret d'application n° 2022-1284 du 3 octobre 2022. ValyFictif comptant plus de 50 salariés, la mise en place d'une procédure interne de recueil et de traitement des signalements est obligatoire.
+
+B.2 QUI PEUT ALERTER ?
+
+Tout lanceur d'alerte, c'est-à-dire une personne physique qui signale, sans contrepartie financière directe et de bonne foi, des informations portant sur un crime, un délit, une menace ou un préjudice pour l'intérêt général, une violation ou tentative de dissimulation d'une violation du droit (national, européen, international). Peuvent notamment utiliser le dispositif : salariés actuels et anciens, candidats, alternants, stagiaires, prestataires et leurs salariés, actionnaires, membres du Conseil d'administration.
+
+Exemples de faits pouvant être signalés : corruption ou trafic d'influence, fraude comptable, conflit d'intérêts non déclaré, violation grave du RGPD, atteinte à la santé ou à la sécurité, harcèlement, discrimination, atteinte à l'environnement.
+
+B.3 RÉFÉRENTE ET CANAL INTERNE
+
+   Référente lanceur d'alerte ... Élodie Marchand, Responsable Juridique & DPO
+   Canal écrit .................. ethique@valyfictif.example (boîte à accès exclusif de la référente ; aucune consultation par la DSI)
+   Canal oral ................... entretien téléphonique ou visioconférence, ou rencontre physique dans un délai de 20 jours ouvrés sur demande
+   Courrier ..................... « Confidentiel — Référente alerte », 9 avenue de l'Exemple, 75011 Paris (à compter du 1er janvier 2027 : 3 rue du Nouvel-Exemple, 75010 Paris)
+
+Si la référente est elle-même mise en cause, l'alerte est adressée directement à la Présidente, Camille Durand, ou à l'administratrice indépendante, Hélène Corbin.
+
+Les alertes anonymes sont recevables. Leur traitement peut toutefois être limité si les faits ne sont pas suffisamment détaillés.
+
+B.4 DÉLAIS DE TRAITEMENT
+
+   Accusé de réception écrit à l'auteur ............. sous 7 jours ouvrés à compter de la réception
+   Analyse de recevabilité .......................... sous 15 jours ouvrés
+   Retour d'information sur les mesures envisagées .. au plus tard 3 mois après l'accusé de réception (ou, à défaut d'accusé, 3 mois à compter de l'expiration du délai de 7 jours)
+   Clôture .......................................... information écrite de l'auteur
+
+B.5 PROCÉDURE PAS À PAS
+
+   1. L'auteur transmet son signalement avec les faits, dates, personnes concernées et tout document utile.
+   2. La référente accuse réception sous 7 jours ouvrés.
+   3. Elle vérifie la recevabilité (entrée dans le champ de la loi). Si irrecevable, l'auteur en est informé de façon motivée.
+   4. Si recevable : enquête confidentielle, avec, si besoin, l'appui d'un avocat ou d'un cabinet externe soumis au secret. Les personnes visées sont informées dans un délai raisonnable, sauf risque de destruction de preuves.
+   5. Retour à l'auteur dans un délai de 3 mois maximum.
+   6. Décision de la Direction Générale sur les suites (mesures correctives, procédure disciplinaire, saisine des autorités).
+   7. Clôture : données détruites ou anonymisées dans les 2 mois si l'alerte n'est pas suivie d'effet.
+
+B.6 CANAUX EXTERNES
+
+Le lanceur d'alerte peut aussi, directement ou après signalement interne, s'adresser à une autorité externe : Défenseur des droits (qui oriente vers l'autorité compétente), CNIL (données personnelles), Agence française anticorruption (AFA), Autorité de la concurrence, autorité judiciaire. La divulgation publique n'est protégée que dans les conditions de l'article 8 de la loi Sapin II (absence de suite à un signalement externe, danger grave et imminent, ou risque de représailles).
+
+B.7 PROTECTIONS
+
+   - Confidentialité stricte de l'identité de l'auteur, des personnes visées et des informations recueillies. L'identité de l'auteur ne peut être divulguée qu'avec son consentement (sauf à l'autorité judiciaire).
+   - Interdiction de toute mesure de représailles (licenciement, rétrogradation, refus de promotion, changement de lieu de travail, évaluation négative injustifiée, intimidation…). Toute mesure de cette nature est nulle.
+   - Irresponsabilité civile et pénale dans les conditions prévues par la loi (art. 10-1 de la loi Sapin II et art. 122-9 du Code pénal).
+   - Les « facilitateurs » (personnes ou associations, dont les élus du CSE, qui aident le lanceur d'alerte) et les proches du lanceur d'alerte bénéficient des mêmes protections.
+   - Toute personne qui fait obstacle à un signalement s'expose à 1 an d'emprisonnement et 15 000 € d'amende.
+
+################################################################
+FAQ
+################################################################
+
+Q : Qui est la référente harcèlement désignée par le CSE ?
+R : Isabelle Roux, secrétaire du CSE.
+
+Q : Mon manager me rabaisse régulièrement devant l'équipe. Dois-je d'abord en parler à lui ?
+R : Non. Vous pouvez directement contacter Nadia Benali, Isabelle Roux, un élu du CSE ou écrire à ethique@valyfictif.example.
+
+Q : J'ai envoyé une alerte il y a 10 jours ouvrés sans accusé de réception.
+R : Le délai de 7 jours ouvrés est dépassé. Relancez la référente ; à défaut, vous pouvez saisir directement une autorité externe (par exemple le Défenseur des droits).
+
+Q : Puis-je faire une alerte anonyme ?
+R : Oui, elle est recevable, mais le traitement est plus difficile si les faits ne sont pas suffisamment précis.
+
+Q : Quel est le délai maximal pour obtenir un retour sur mon alerte ?
+R : 3 mois à compter de l'accusé de réception.

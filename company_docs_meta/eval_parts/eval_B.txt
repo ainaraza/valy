@@ -1,0 +1,112 @@
+JEU D'ÉVALUATION B — Dossier 03_rh (ValyFictif)
+(Fichier d'évaluation. NE PAS INGÉRER dans le RAG. Toutes les données sont fictives.)
+Chemins relatifs à company_docs/03_rh/.
+
+----------------------------------------------------------------------
+B01
+Question : Combien de jours de télétravail par semaine un salarié de ValyFictif peut-il faire aujourd'hui ?
+Réponse attendue : Jusqu'à 3 jours par semaine (politique v2.0 en vigueur depuis le 1er septembre 2026), avec présence obligatoire sur site le mardi (« mardi d'équipe »). La limite de 2 jours de la v1.0 (2024) est abrogée.
+Fichier(s) source : politique_teletravail_v2_2026.txt (piège : politique_teletravail_v1_2024.txt)
+Type : conflit de versions
+
+B02
+Question : Quel est le montant de l'indemnité mensuelle de télétravail ?
+Réponse attendue : 50 € par mois (v2.0, depuis le 1er septembre 2026), plus un forfait équipement unique de 300 €. Les 30 €/mois de la v1.0 ne s'appliquent plus.
+Fichier(s) source : politique_teletravail_v2_2026.txt ; remuneration_et_avantages.txt (piège : politique_teletravail_v1_2024.txt)
+Type : conflit de versions
+
+B03
+Question : À partir de quand un nouvel arrivant peut-il demander à télétravailler régulièrement ?
+Réponse attendue : Dès la validation de sa période d'essai (4 mois pour un cadre, 2 mois pour un non-cadre, hors renouvellement). La condition de 6 mois d'ancienneté de la v1.0 est supprimée.
+Fichier(s) source : politique_teletravail_v2_2026.txt ; livret_accueil_salarie.txt (piège : politique_teletravail_v1_2024.txt)
+Type : conflit de versions
+
+B04
+Question : Quelle somme maximale un salarié perçoit-il au titre du télétravail sur sa première année sous la politique actuelle ?
+Réponse attendue : 50 € × 12 = 600 € d'indemnité + 300 € de forfait équipement = 900 €.
+Fichier(s) source : politique_teletravail_v2_2026.txt
+Type : calcul
+
+B05
+Question : Combien de jours de repos (congés payés, ancienneté, RTT) Aurélie Garnier a-t-elle en 2026 ?
+Réponse attendue : Entrée le 2 février 2015, elle a 11 ans d'ancienneté, donc 25 jours de CP + 2 jours d'ancienneté (10 ans et plus) + 10 RTT (cadre au forfait jours, 2026) = 37 jours.
+Fichier(s) source : politique_conges_absences.txt (+ annuaire pour la date d'entrée)
+Type : calcul
+
+B06
+Question : Patrick Michel, entré en juin 2015, a-t-il le même nombre de jours de repos qu'Aurélie Garnier ?
+Réponse attendue : Non. Il a aussi 11 ans d'ancienneté (25 CP + 2 jours d'ancienneté = 27 jours) mais, étant non-cadre aux 35 heures, il n'a pas de RTT au titre du forfait jours ; soit 27 jours contre 37.
+Fichier(s) source : politique_conges_absences.txt
+Type : calcul
+
+B07
+Question : Qui valide la demande de congés d'Emma Rousseau si son manager est absent ?
+Réponse attendue : Son N+1 est Maxime Chevalier (Lead Développeur Backend) ; en son absence, la demande est routée vers le N+2, Aurélie Garnier (Directrice Ingénierie).
+Fichier(s) source : politique_conges_absences.txt (+ annuaire / organigramme)
+Type : multi-sauts
+
+B08
+Question : Emma Rousseau veut poser 8 jours de congés à partir du 3 août. Au plus tard quand doit-elle faire sa demande et dans quel outil ?
+Réponse attendue : Plus de 5 jours → au moins 1 mois avant, soit au plus tard le 3 juillet, dans ValyRH ; validation par Maxime Chevalier (ou Aurélie Garnier s'il est absent).
+Fichier(s) source : politique_conges_absences.txt
+Type : multi-sauts
+
+B09
+Question : Quel est le budget formation annuel par collaborateur et quel était-il avant 2026 ?
+Réponse attendue : 1 500 € par an depuis le 1er janvier 2026 ; il était de 1 200 € auparavant. Demande dans ValyRH au moins 30 jours avant la formation ; budget non reportable.
+Fichier(s) source : politique_formation.txt
+Type : factuel
+
+B10
+Question : Une formation CKA de Sarah Boyer coûte 1 450 € et commence le 15 mars 2026. Quelle est la date limite de demande, qui valide et combien lui reste-t-il de budget ?
+Réponse attendue : Au plus tard le 13 février 2026 (30 jours avant) ; validation par son manager Aurélie Garnier puis par l'équipe RH (pas de DRH car < 1 500 €) ; il lui reste 50 €.
+Fichier(s) source : politique_formation.txt
+Type : multi-sauts / calcul
+
+B11
+Question : Quel est le montant de la prime de cooptation et quand est-elle versée ?
+Réponse attendue : 1 500 € brut, versée avec la paie du mois suivant la validation de la période d'essai du candidat coopté (recruté en CDI).
+Fichier(s) source : processus_recrutement.txt ; livret_accueil_salarie.txt
+Type : factuel
+
+B12
+Question : Combien de temps ValyFictif conserve-t-il les candidatures non retenues, et le dossier d'un salarié parti ?
+Réponse attendue : Candidatures non retenues : 2 ans à compter du dernier contact. Dossier salarié : 5 ans après le départ. (Logs : 12 mois.)
+Fichier(s) source : processus_recrutement.txt ; checklist_offboarding.txt
+Type : multi-sauts
+
+B13
+Question : Quel est le variable maximum d'un collaborateur G4, et quand le variable est-il versé ?
+Réponse attendue : Jusqu'à 10 % du salaire fixe annuel brut ; le variable de l'année N est versé avec la paie de mars N+1.
+Fichier(s) source : remuneration_et_avantages.txt
+Type : factuel
+
+B14
+Question : Pour 20 jours travaillés dans le mois, combien l'employeur finance-t-il en tickets restaurant Swile ?
+Réponse attendue : 20 × 10 € = 200 €, dont 60 % employeur = 120 € (80 € à la charge du salarié).
+Fichier(s) source : remuneration_et_avantages.txt
+Type : calcul
+
+B15
+Question : Quelle est la durée de la période d'essai d'un cadre, et quand se termine celle de Yasmine Cherif (hors renouvellement) ?
+Réponse attendue : 4 mois renouvelable une fois ; Yasmine Cherif, arrivée le 2 novembre 2026 (consultante, cadre), termine sa période d'essai initiale le 1er mars 2027.
+Fichier(s) source : livret_accueil_salarie.txt ; checklist_onboarding.txt
+Type : multi-sauts
+
+B16
+Question : Combien de jours le second parent peut-il prendre à la naissance d'un enfant chez ValyFictif ?
+Réponse attendue : 28 jours légaux (3 jours de naissance + 25 jours de congé de paternité et d'accueil) + 5 jours supplémentaires payés par l'entreprise, soit 33 jours.
+Fichier(s) source : politique_conges_absences.txt
+Type : factuel
+
+B17
+Question : Quand a lieu le comité de promotion et quand les promotions prennent-elles effet ?
+Réponse attendue : En février ; décisions communiquées avant le 15 mars, effet au 1er avril. Critères notamment : note 4 ou 5 et 18 mois d'ancienneté dans le grade.
+Fichier(s) source : processus_entretiens_performance.txt
+Type : factuel
+
+B18
+Question : Qui remet le badge et l'ordinateur à un nouvel arrivant au bureau de Paris ?
+Réponse attendue : Le badge est remis par Nathalie Bonnet (office manager Paris) ; le matériel informatique par Chloé Mercier (technicienne support IT, DSI).
+Fichier(s) source : checklist_onboarding.txt ; livret_accueil_salarie.txt
+Type : multi-sauts

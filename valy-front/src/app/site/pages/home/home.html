@@ -1,0 +1,22 @@
+<section class="hero">
+  <h1>Valy</h1>
+  <p class="tagline">A placeholder tagline that explains what Valy does.</p>
+  <div class="actions">
+    <a mat-flat-button routerLink="/about">Learn more</a>
+    <a mat-stroked-button href="#features">See features</a>
+  </div>
+</section>
+
+<section id="features" class="features" aria-label="Features">
+  @for (feature of features; track feature.title) {
+    <mat-card appearance="outlined">
+      <mat-card-header>
+        <mat-icon mat-card-avatar>{{ feature.icon }}</mat-icon>
+        <mat-card-title>{{ feature.title }}</mat-card-title>
+      </mat-card-header>
+      <mat-card-content>
+        <p>{{ feature.text }}</p>
+      </mat-card-content>
+    </mat-card>
+  }
+</section>

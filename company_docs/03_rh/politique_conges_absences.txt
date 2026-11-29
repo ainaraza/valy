@@ -1,0 +1,194 @@
+ValyFictif SAS — Politique congés et absences
+Référence : VF-RH-02 | Version : 2.3 | Date : 2026-01-05 | Propriétaire : Direction des Ressources Humaines (Nadia Benali)
+Classification : Interne
+
+Champ d'application : tous les salariés de ValyFictif SAS (CDI, CDD, alternants), sur tous les sites (Lyon, Paris) et en télétravail complet.
+Textes de référence : Code du travail ; Convention collective nationale Syntec (IDCC 1486) ; accord d'entreprise sur le forfait jours.
+Rédaction : Thomas Girard (Chargé RH & Paie) — Validation : Nadia Benali (DRH).
+
+----------------------------------------------------------------------
+ARTICLE 1 — OBJET
+----------------------------------------------------------------------
+
+La présente politique décrit les règles applicables à l'acquisition et à la prise des congés payés, des congés d'ancienneté, des jours de repos (RTT) des cadres au forfait jours, ainsi que la gestion des absences pour maladie et des congés pour événements familiaux. Elle précise la procédure de demande dans le SIRH ValyRH et le circuit de validation.
+
+----------------------------------------------------------------------
+ARTICLE 2 — CONGÉS PAYÉS
+----------------------------------------------------------------------
+
+2.1 Droits
+Chaque salarié à temps plein acquiert 25 jours ouvrés de congés payés par période de référence complète, soit environ 2,08 jours ouvrés par mois de travail effectif. Les salariés à temps partiel acquièrent le même nombre de jours ; le décompte s'effectue sur leurs jours habituellement travaillés.
+
+2.2 Période de référence
+La période d'acquisition court du 1er juin de l'année N au 31 mai de l'année N+1. Les congés acquis peuvent être pris à partir du 1er juin suivant (prise anticipée possible avec l'accord du manager, dans la limite des jours déjà acquis).
+
+2.3 Congé principal
+Le congé principal d'au moins 10 jours ouvrés consécutifs doit être pris entre le 1er mai et le 31 octobre. Les jours de fractionnement sont attribués conformément au Code du travail lorsque le congé principal est fractionné hors de cette période à l'initiative du salarié : par dérogation conventionnelle, le salarié qui demande ce fractionnement renonce aux jours de fractionnement (renonciation recueillie dans ValyRH).
+
+2.4 Report
+Les congés non pris au 31 mai de l'année N+1 sont perdus, sauf :
+  - impossibilité de les prendre du fait d'un arrêt maladie, d'un congé maternité / d'adoption / second parent : report de droit (15 mois maximum pour les congés acquis pendant un arrêt maladie) ;
+  - accord exceptionnel écrit de la DRH (dans la limite de 5 jours, à prendre avant le 30 septembre).
+
+2.5 Fermeture d'entreprise
+ValyFictif ne pratique pas de fermeture estivale. En revanche, le pont de l'Ascension peut être imposé comme jour de congé collectif ; il est alors annoncé avant le 1er mars.
+
+----------------------------------------------------------------------
+ARTICLE 3 — CONGÉS D'ANCIENNETÉ
+----------------------------------------------------------------------
+
+En complément des 25 jours ouvrés, des jours de congés d'ancienneté sont accordés :
+
+  +---------------------------------+-------------------------------+
+  | Ancienneté dans l'entreprise    | Jours supplémentaires / an    |
+  +---------------------------------+-------------------------------+
+  | Moins de 5 ans                  | 0                             |
+  | 5 ans révolus à moins de 10 ans | +1 jour ouvré                 |
+  | 10 ans révolus et plus          | +2 jours ouvrés               |
+  +---------------------------------+-------------------------------+
+
+Les jours d'ancienneté ne se cumulent pas : un salarié de 10 ans d'ancienneté ou plus bénéficie de 2 jours au total (et non 1 + 2).
+L'ancienneté est appréciée au 31 mai, fin de la période de référence ; les jours correspondants sont crédités dans ValyRH le 1er juin.
+
+----------------------------------------------------------------------
+ARTICLE 4 — JOURS DE REPOS (RTT) DES CADRES AU FORFAIT JOURS
+----------------------------------------------------------------------
+
+4.1 Les cadres au forfait annuel de 218 jours bénéficient de jours de repos dits « RTT ». Pour l'année civile 2026, ce nombre est fixé à 10 jours.
+4.2 Le nombre de RTT est recalculé chaque année au 1er janvier en fonction du nombre de jours fériés tombant un jour ouvré. Il est communiqué par note RH en décembre de l'année précédente.
+4.3 Les RTT sont crédités au 1er janvier et doivent être pris avant le 31 décembre de l'année civile. Ils ne sont ni reportables ni monétisables, sauf renonciation à des jours de repos dans le cadre de l'article L.3121-59 du Code du travail (accord écrit, majoration de 10 %).
+4.4 Les collaborateurs non-cadres (35 heures) ne bénéficient pas de RTT ; les éventuelles heures supplémentaires sont récupérées ou payées conformément à la loi.
+4.5 Un salarié entré en cours d'année bénéficie d'un nombre de RTT calculé au prorata de son temps de présence (arrondi au demi-jour supérieur).
+
+----------------------------------------------------------------------
+ARTICLE 5 — PROCÉDURE DE DEMANDE DANS VALYRH
+----------------------------------------------------------------------
+
+5.1 Délais de prévenance
+  - Absence de 5 jours ouvrés ou moins : demande au moins 15 jours calendaires avant le premier jour d'absence.
+  - Absence de plus de 5 jours ouvrés : demande au moins 1 mois avant le premier jour d'absence.
+Des demandes plus tardives peuvent être acceptées à titre exceptionnel par le valideur.
+
+5.2 Étapes
+  1. Le salarié saisit sa demande dans ValyRH (menu « Mes absences » > « Nouvelle demande »), en précisant le type (CP, ancienneté, RTT, événement familial, etc.).
+  2. La demande est adressée automatiquement au manager direct (N+1), qui la valide ou la refuse de manière motivée.
+  3. Si le N+1 est absent (congés, arrêt, déplacement déclaré dans ValyRH), la demande est automatiquement routée vers le N+2, c'est-à-dire le manager du N+1, qui la valide à sa place.
+  4. Si aucune réponse n'est apportée dans un délai de 5 jours ouvrés, ValyRH envoie une relance au valideur et une copie au N+2.
+  5. Le salarié reçoit une notification de la décision ; le compteur est mis à jour en temps réel.
+
+5.3 Motifs de refus
+Le refus doit être motivé par des nécessités de service (continuité client, période de mise en production, absence simultanée de plusieurs membres de l'équipe). Un même congé principal ne peut être refusé plus de deux années consécutives.
+
+5.4 Annulation ou modification
+Le salarié peut annuler une demande validée jusqu'à la veille du départ. L'employeur ne peut modifier les dates validées moins d'un mois avant le départ, sauf circonstances exceptionnelles.
+
+----------------------------------------------------------------------
+ARTICLE 6 — ABSENCE POUR MALADIE
+----------------------------------------------------------------------
+
+6.1 Information et justificatif
+Le salarié prévient son manager (ou à défaut l'équipe RH) le jour même, dès que possible. L'avis d'arrêt de travail doit être transmis sous 48 heures : volet 3 déposé dans ValyRH (rubrique « Justificatifs ») ou envoyé à rh@valyfictif.example. Les volets 1 et 2 sont adressés à la CPAM.
+
+6.2 Maintien de salaire
+  - Salariés justifiant d'au moins 1 an d'ancienneté : maintien du salaire à 100 % pendant 90 jours (consécutifs ou non sur une période de 12 mois glissants), sous déduction des indemnités journalières de la Sécurité sociale (subrogation : ValyFictif perçoit directement les IJSS). Au-delà, relais par Prévoyance Fictiva selon le contrat en vigueur.
+  - Salariés de moins d'1 an d'ancienneté : indemnités journalières de la Sécurité sociale uniquement, après le délai de carence légal.
+
+6.3 Contre-visite
+L'employeur peut organiser une contre-visite médicale. Le salarié doit communiquer toute adresse différente de son domicile pendant l'arrêt.
+
+6.4 Reprise
+Une visite de reprise auprès de la médecine du travail est organisée après un arrêt d'au moins 60 jours (maladie non professionnelle), après un accident du travail d'au moins 30 jours ou après un congé maternité. Un rendez-vous de liaison peut être proposé pendant un arrêt de plus de 30 jours.
+
+6.5 Enfant malade
+Chaque salarié dispose de 3 jours par an d'absence rémunérée pour enfant malade de moins de 16 ans (sur présentation d'un certificat médical), au-delà des droits légaux non rémunérés.
+
+----------------------------------------------------------------------
+ARTICLE 7 — CONGÉS POUR ÉVÉNEMENTS FAMILIAUX
+----------------------------------------------------------------------
+
+Ces congés sont rémunérés, n'entraînent pas de réduction des congés payés et doivent être pris au moment de l'événement (dans un délai raisonnable de 15 jours). Un justificatif est déposé dans ValyRH.
+
+  +---------------------------------------------------+------------------------+
+  | Événement                                         | Durée (jours ouvrés)   |
+  +---------------------------------------------------+------------------------+
+  | Mariage ou PACS du salarié                        | 4                      |
+  | Mariage d'un enfant                               | 1                      |
+  | Naissance ou arrivée d'un enfant adopté           | 3                      |
+  | Décès d'un enfant (moins de 25 ans)               | 14 (+ 8 congé deuil)   |
+  | Décès d'un enfant (25 ans ou plus)                | 12                     |
+  | Décès du conjoint, partenaire de PACS, concubin   | 3                      |
+  | Décès d'un parent, beau-parent, frère ou sœur     | 3                      |
+  | Annonce de la survenue d'un handicap,              |                        |
+  |   d'une pathologie chronique ou d'un cancer        |                        |
+  |   chez un enfant                                   | 5                      |
+  | Déménagement (une fois par an)                    | 1 (usage ValyFictif)   |
+  +---------------------------------------------------+------------------------+
+
+----------------------------------------------------------------------
+ARTICLE 8 — PARENTALITÉ
+----------------------------------------------------------------------
+
+8.1 Congé de maternité : durée légale (16 semaines pour les deux premiers enfants). Maintien du salaire à 100 % sous déduction des IJSS dès 1 an d'ancienneté, conformément à la convention Syntec.
+
+8.2 Congé de paternité et d'accueil de l'enfant (« congé second parent »)
+Le second parent (père, conjointe, partenaire de PACS ou concubin de la mère) bénéficie de :
+  - 28 jours légaux : 3 jours de congé de naissance (rémunérés par l'employeur) + 25 jours calendaires de congé de paternité et d'accueil de l'enfant (dont 4 jours obligatoires immédiatement après le congé de naissance) ;
+  - 5 jours supplémentaires payés intégralement par ValyFictif, à prendre dans les 6 mois suivant la naissance, en une ou plusieurs fois.
+Pendant le congé de paternité légal, ValyFictif maintient le salaire net (subrogation des IJSS) quelle que soit l'ancienneté.
+Délai de prévenance : informer l'équipe RH au moins 1 mois avant la date présumée de l'accouchement et déposer les dates dans ValyRH.
+
+8.3 Congé parental d'éducation, congé de présence parentale, congé de proche aidant : selon les dispositions légales ; contacter Thomas Girard.
+
+----------------------------------------------------------------------
+ARTICLE 9 — AUTRES ABSENCES
+----------------------------------------------------------------------
+
+  - Journée solidaire : 1 jour rémunéré par an pour une action dans une association partenaire (demande ValyRH, type « Journée solidaire »).
+  - Rentrée scolaire : 2 heures le jour de la rentrée pour les parents d'enfants scolarisés jusqu'en 6e.
+  - Don de jours : un salarié peut donner des jours de repos (au-delà des 20 premiers jours de CP) à un collègue parent d'un enfant gravement malade ou proche aidant.
+  - Absences pour mandats (CSE, juré d'assises, etc.) : selon la loi ; déclaration dans ValyRH.
+
+----------------------------------------------------------------------
+ARTICLE 10 — EXEMPLES DE CALCUL
+----------------------------------------------------------------------
+
+Les exemples ci-dessous utilisent des collaborateurs réels de l'annuaire, au 1er juin 2026 (période 2026–2027) et sur l'année civile 2026 pour les RTT.
+
+  +-------------------+------------+--------------+------+-------+------+-----------------+
+  | Collaborateur     | Entrée     | Ancienneté   | CP   | Anc.  | RTT  | Total jours     |
+  |                   |            | au 31/05/26  |      |       | 2026 | de repos        |
+  +-------------------+------------+--------------+------+-------+------+-----------------+
+  | Emma Rousseau     | 2025-03-03 | 1 an         | 25   | 0     | 10   | 35              |
+  | Inès Faure        | 2021-09-06 | 4 ans        | 25   | 0     | 10   | 35              |
+  | Clara Vidal       | 2020-05-04 | 6 ans        | 25   | 1     | 10   | 36              |
+  | Pierre Gauthier   | 2016-10-03 | 9 ans        | 25   | 1     | 10   | 36              |
+  | Aurélie Garnier   | 2015-02-02 | 11 ans       | 25   | 2     | 10   | 37              |
+  | Patrick Michel*   | 2015-06-01 | 11 ans       | 25   | 2     | 0    | 27              |
+  +-------------------+------------+--------------+------+-------+------+-----------------+
+  * Patrick Michel est soumis au régime des 35 heures (non-cadre) et ne bénéficie donc pas de RTT au titre du forfait jours.
+
+Remarque : Pierre Gauthier atteint 10 ans d'ancienneté le 3 octobre 2026 ; ses 2 jours d'ancienneté seront crédités au 1er juin 2027 (ancienneté appréciée au 31 mai 2027).
+
+Exemple de circuit de validation :
+Emma Rousseau (Développeuse Backend junior) demande 8 jours de congés en août. Elle doit déposer sa demande au moins 1 mois avant (plus de 5 jours). Son N+1 est Maxime Chevalier (Lead Développeur Backend). Si Maxime Chevalier est absent, la demande est routée vers son N+2, Aurélie Garnier (Directrice Ingénierie).
+
+----------------------------------------------------------------------
+ARTICLE 11 — FAQ
+----------------------------------------------------------------------
+
+Q : Mes RTT non pris au 31 décembre sont-ils reportés ?
+R : Non, sauf accord exceptionnel de la DRH en cas d'arrêt maladie de longue durée en fin d'année.
+
+Q : Puis-je poser une demi-journée ?
+R : Oui, pour les CP, RTT et jours d'ancienneté, par demi-journée (matin ou après-midi).
+
+Q : Mon manager n'a pas répondu à ma demande, que se passe-t-il ?
+R : ValyRH le relance au bout de 5 jours ouvrés avec copie à votre N+2. Si votre manager est déclaré absent, la demande est directement validée par le N+2.
+
+Q : Je tombe malade pendant mes congés : sont-ils perdus ?
+R : Non. Transmettez votre arrêt sous 48 heures ; les jours de congés couverts par l'arrêt sont recrédités et peuvent être reportés.
+
+Q : Les jours fériés sont-ils décomptés des congés ?
+R : Non. Un jour férié chômé tombant pendant les congés n'est pas décompté.
+
+Contact : Thomas Girard (Chargé RH & Paie) — rh@valyfictif.example — poste 1005.

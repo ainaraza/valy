@@ -1,0 +1,385 @@
+ValyFictif SAS — Livret d'accueil du collaborateur
+Référence : VF-RH-01 | Version : 3.1 | Date : 2026-10-01 | Propriétaire : Direction des Ressources Humaines (Nadia Benali)
+Classification : Interne
+
+Document remis à chaque nouvel arrivant le premier jour. Il est également disponible sur l'intranet ValyNet, rubrique « Vivre chez ValyFictif ».
+Ce livret est un document de synthèse : en cas de divergence, les politiques dédiées (congés, télétravail, rémunération, formation, etc.) et le règlement intérieur prévalent.
+
+======================================================================
+SOMMAIRE
+======================================================================
+ 1. Le mot de la présidente
+ 2. ValyFictif en bref
+ 3. Nos valeurs : TEBA
+ 4. Organisation et interlocuteurs
+ 5. Temps de travail, horaires et forfait jours
+ 6. Période d'essai
+ 7. Accès aux locaux et badges
+ 8. Outils et environnement numérique
+ 9. Vie d'entreprise
+10. Le CSE (Comité social et économique)
+11. Avantages : vue d'ensemble
+12. Règles de conduite
+13. Tenue vestimentaire (dress code)
+14. Santé, sécurité et premiers secours
+15. Foire aux questions (FAQ)
+16. Contacts utiles
+
+======================================================================
+1. LE MOT DE LA PRÉSIDENTE
+======================================================================
+
+Bienvenue chez ValyFictif !
+
+Lorsque Julien Morel et moi avons fondé ValyFictif à Lyon le 12 mars 2014, nous avions une conviction simple : les entreprises perdent un temps considérable dans des processus mal outillés, et un bon logiciel, accompagné d'un conseil honnête, peut changer le quotidien de leurs équipes. Douze ans plus tard, cette conviction a donné naissance à ValyFlow, notre plateforme SaaS d'orchestration de workflows métiers, et à une équipe de plus de cinquante personnes réparties entre Lyon, Paris et plusieurs villes en télétravail complet.
+
+Vous rejoignez une entreprise qui grandit — notre chiffre d'affaires a atteint 9,8 M€ en 2025 — mais qui tient à rester une entreprise à taille humaine. Ici, chacun connaît le prénom de ses collègues, chacun peut interpeller la direction, et chacun est attendu sur la qualité de son travail autant que sur la façon dont il travaille avec les autres.
+
+Nos quatre valeurs — Transparence, Exigence, Bienveillance, Audace — ne sont pas un slogan affiché dans l'entrée. Elles guident nos recrutements, nos entretiens annuels, nos décisions de promotion et la manière dont nous traitons nos clients. Je vous invite à les lire attentivement et à nous dire, dès vos premières semaines, quand vous avez le sentiment que nous nous en écartons. Votre regard neuf est précieux.
+
+Ce livret rassemble l'essentiel de ce qu'il faut savoir pour bien démarrer. Il ne remplace pas les échanges avec votre manager, votre parrain ou marraine, et l'équipe RH : n'hésitez jamais à poser des questions.
+
+Je vous souhaite une très belle aventure parmi nous.
+
+Camille Durand
+Présidente-Directrice Générale
+
+======================================================================
+2. VALYFICTIF EN BREF
+======================================================================
+
+Raison sociale        : ValyFictif SAS
+Date de création      : 12 mars 2014, à Lyon
+Fondateurs            : Camille Durand (PDG) et Julien Morel (Directeur Général Délégué & CTO)
+Activité              : édition de logiciel B2B et conseil IT
+Produit phare         : ValyFlow, plateforme SaaS d'orchestration de workflows métiers
+Siège social          : 27 rue des Exemples, 69002 Lyon
+Bureau de Paris       : 9 avenue de l'Exemple, 75011 Paris
+                        (déménagement au 3 rue du Nouvel-Exemple, 75010 Paris à compter du 1er janvier 2027)
+Effectif              : 54 collaborateurs au 1er novembre 2026 (Lyon 30, Paris 21, télétravail complet 3)
+Convention collective : Syntec (IDCC 1486)
+Standard Lyon         : 04 00 00 10 00
+Standard Paris        : 01 00 00 20 00
+
+Nos clients sont principalement des entreprises de taille intermédiaire et de grands groupes dans l'industrie, la pharmacie, la banque, l'assurance, la logistique et le secteur public. L'activité se répartit entre l'abonnement à ValyFlow et les missions de conseil et d'intégration menées par la Direction Conseil & Delivery.
+
+======================================================================
+3. NOS VALEURS : TEBA
+======================================================================
+
+TRANSPARENCE
+  Nous partageons l'information utile : résultats trimestriels présentés à tous lors des « Valy Live », grilles de salaires publiées en interne, décisions expliquées. Nous disons les choses, y compris quand elles ne vont pas bien, avec respect.
+
+EXIGENCE
+  Nous livrons ce que nous promettons. Nous préférons un engagement modeste et tenu à une promesse brillante et non tenue. La qualité du code, des livrables et de la relation client est l'affaire de tous.
+
+BIENVEILLANCE
+  Nous partons du principe que nos collègues sont de bonne foi. Nous donnons du feedback pour aider, jamais pour humilier. Nous respectons le droit à la déconnexion et la vie personnelle de chacun.
+
+AUDACE
+  Nous encourageons les initiatives, les expérimentations et le droit à l'erreur. Une idée peut venir de n'importe qui : chaque trimestre, la « Valy Idea Box » récompense les meilleures propositions d'amélioration.
+
+Les valeurs font partie de la grille d'évaluation lors de l'entretien annuel (voir le document « Processus d'entretiens et de performance », VF-RH-06).
+
+======================================================================
+4. ORGANISATION ET INTERLOCUTEURS
+======================================================================
+
+La société est organisée en directions. Les principaux responsables sont :
+
+  Direction Générale ........... Camille Durand (PDG), Julien Morel (DG Délégué & CTO)
+  Ressources Humaines .......... Nadia Benali (DRH)
+  Finance ...................... Marc Lefèvre (DAF)
+  Juridique & Conformité ....... Élodie Marchand (Responsable Juridique & DPO)
+  DSI .......................... Pierre Gauthier (DSI & RSSI)
+  Ingénierie ................... Aurélie Garnier (Directrice Ingénierie)
+  Conseil & Delivery ........... Olivier Dumas (Directeur Conseil)
+  Commercial ................... Stéphane Moulin (Directeur Commercial)
+  Marketing .................... Céline Arnaud (Responsable Marketing)
+  Services généraux ............ Patrick Michel (Responsable, Lyon) ; Nathalie Bonnet (Office manager, Paris)
+
+L'équipe RH :
+  - Nadia Benali, Directrice des Ressources Humaines : politique RH, relations sociales, situations sensibles.
+  - Thomas Girard, Chargé RH & Paie : paie, mutuelle, prévoyance, absences, attestations.
+  - Léa Fontaine, Chargée de recrutement (Paris) : recrutement, cooptation, intégration.
+  - Hugo Petit, Alternant RH : appui administratif, organisation des journées d'intégration.
+
+Votre premier interlocuteur reste toujours votre manager direct (N+1). L'organigramme complet et à jour est consultable dans ValyRH (menu « Annuaire »).
+
+======================================================================
+5. TEMPS DE TRAVAIL, HORAIRES ET FORFAIT JOURS
+======================================================================
+
+5.1 Deux régimes de temps de travail
+
+  Collaborateurs non-cadres (ETAM) : 35 heures par semaine, réparties en principe du lundi au vendredi.
+  Collaborateurs cadres autonomes : forfait annuel de 218 jours travaillés (journée de solidarité incluse), conformément à l'accord Syntec. Les cadres au forfait jours bénéficient de jours de repos (RTT) : 10 jours pour l'année 2026. Le nombre exact est recalculé chaque année en fonction du calendrier (jours fériés tombant un jour ouvré).
+
+Votre régime figure dans votre contrat de travail. En cas de doute, contactez Thomas Girard.
+
+5.2 Plages fixes et plages variables
+
+Les horaires sont libres à l'intérieur de l'amplitude d'ouverture des locaux, sous réserve de respecter les plages fixes de présence (sur site ou en télétravail) :
+
+  +-------------------------+--------------------------------------+
+  | Plage                   | Horaire                              |
+  +-------------------------+--------------------------------------+
+  | Plage variable matin    | 7h30 – 10h00                         |
+  | PLAGE FIXE matin        | 10h00 – 12h00                        |
+  | Pause déjeuner          | entre 12h00 et 14h00 (45 min min.)   |
+  | PLAGE FIXE après-midi   | 14h00 – 16h00                        |
+  | Plage variable soir     | 16h00 – 20h00                        |
+  +-------------------------+--------------------------------------+
+
+Pendant les plages fixes, chacun doit être joignable (Teams, téléphone). Les réunions d'équipe sont, autant que possible, organisées pendant ces plages.
+
+5.3 Suivi de la charge de travail (forfait jours)
+
+Les cadres au forfait jours déclarent chaque mois leurs jours travaillés et leurs jours de repos dans ValyRH. Le manager vérifie la charge de travail lors des points individuels, et un échange spécifique sur la charge, l'articulation vie professionnelle / vie personnelle et la rémunération a lieu lors de l'entretien annuel. Les repos quotidien (11 heures consécutives) et hebdomadaire (35 heures consécutives) doivent être respectés.
+
+5.4 Droit à la déconnexion
+
+Aucun collaborateur n'est tenu de lire ou de répondre aux messages professionnels entre 20h00 et 7h30, le week-end, ni pendant ses congés. Les envois différés sont encouragés. Les astreintes éventuelles (équipe DevOps notamment) font l'objet d'une compensation spécifique prévue par note de service.
+
+5.5 Télétravail
+
+Le télétravail est organisé par la politique de télétravail en vigueur depuis le 1er septembre 2026 (référence VF-RH-04, version 2.0) : jusqu'à 3 jours par semaine, présence sur site obligatoire le mardi (« mardi d'équipe »), indemnité mensuelle et forfait équipement. Il est accessible après la validation de la période d'essai. Reportez-vous au document complet pour les modalités.
+
+======================================================================
+6. PÉRIODE D'ESSAI
+======================================================================
+
+  Cadres      : 4 mois, renouvelable une fois (soit 8 mois maximum)
+  Non-cadres  : 2 mois, renouvelable une fois (soit 4 mois maximum)
+
+Le renouvellement n'est possible que s'il est prévu au contrat et doit être accepté par écrit par le collaborateur avant la fin de la période initiale.
+
+Pendant la période d'essai, trois rendez-vous structurent votre intégration :
+  - Rapport d'étonnement à 1 mois (avec votre manager, formulaire ValyRH) ;
+  - Point mi-parcours avec votre manager et un membre de l'équipe RH ;
+  - Entretien de fin de période d'essai, au plus tard 15 jours avant son terme, formalisé dans ValyRH.
+
+La confirmation de fin de période d'essai vous est notifiée par e-mail par l'équipe RH. Elle ouvre notamment l'accès au télétravail régulier.
+
+======================================================================
+7. ACCÈS AUX LOCAUX ET BADGES
+======================================================================
+
+7.1 Horaires d'ouverture
+
+  Lyon (siège) — 27 rue des Exemples, 69002 Lyon : du lundi au vendredi, 7h00 – 21h00.
+  Paris — 9 avenue de l'Exemple, 75011 Paris : du lundi au vendredi, 7h30 – 20h30.
+  À compter du 1er janvier 2027, l'équipe parisienne s'installera au 3 rue du Nouvel-Exemple, 75010 Paris. Un mémo spécifique précise les modalités du déménagement.
+
+Toute présence en dehors de ces horaires ou le week-end doit être autorisée au préalable par le responsable des services généraux (Patrick Michel) et signalée à la DSI.
+
+7.2 Badge d'accès
+
+Le badge nominatif vous est remis le premier jour par Patrick Michel (Lyon) ou Nathalie Bonnet (Paris). Il permet l'accès aux locaux, aux imprimantes sécurisées et au parking vélos.
+
+Règles :
+  - Le badge est strictement personnel ; il ne doit jamais être prêté.
+  - Les visiteurs sont accueillis à l'accueil, inscrits sur le registre et accompagnés en permanence.
+  - Ne laissez jamais une porte sécurisée ouverte derrière vous pour une personne que vous ne connaissez pas (« tailgating »).
+  - En cas de perte ou de vol, prévenez immédiatement les services généraux et la sécurité (securite@valyfictif.example) afin que le badge soit désactivé. Le premier remplacement est gratuit ; les suivants sont facturés 15 €.
+  - Le badge est restitué le dernier jour de présence.
+
+7.3 Salle serveurs et zones restreintes
+
+L'accès à la salle technique de Lyon est réservé à la DSI. Les bureaux RH et Finance sont fermés à clé en dehors des heures de présence.
+
+======================================================================
+8. OUTILS ET ENVIRONNEMENT NUMÉRIQUE
+======================================================================
+
+Le jour de votre arrivée, la DSI vous remet votre ordinateur portable et vos identifiants. Les principaux outils sont :
+
+  ValyRH ...... SIRH : congés, absences, entretiens annuels, formation, documents de paie, annuaire
+  ValyNotes ... notes de frais (à déposer sous 30 jours, remboursement avec la paie du mois suivant)
+  ValyDesk .... ticketing IT (demandes et incidents)
+  ValyPass .... gestionnaire de mots de passe (obligatoire)
+  ValyNet ..... intranet : actualités, politiques, procédures, réservation de salles
+  Teams ....... messagerie instantanée, visioconférence, canaux d'équipe
+  ValyVPN ..... VPN obligatoire pour toute connexion hors des locaux
+  ValyAssist .. assistant d'IA générative interne, seul outil d'IA autorisé pour les données clients ou confidentielles
+
+Règles de sécurité essentielles (détaillées dans la charte informatique) :
+  - Mot de passe d'au moins 14 caractères, stocké dans ValyPass ; pas de changement forcé périodique, sauf en cas de compromission.
+  - Authentification multifacteur (MFA) obligatoire sur tous les comptes.
+  - Connexion par ValyVPN dès que vous travaillez hors des locaux.
+  - Verrouillage du poste à chaque fois que vous le quittez (Windows + L).
+  - Interdiction d'utiliser des outils d'IA générative publics avec des données clients ou confidentielles.
+  - Tout incident de sécurité (perte de matériel, e-mail suspect, fuite de données) est signalé au RSSI, Pierre Gauthier, dans un délai d'une heure : securite@valyfictif.example.
+
+Support informatique : ticket ValyDesk, e-mail support@valyfictif.example ou poste 1500.
+
+======================================================================
+9. VIE D'ENTREPRISE
+======================================================================
+
+Rituels :
+  - « Valy Live » : réunion plénière trimestrielle (en présentiel à Lyon et retransmise à Paris) où la direction présente les résultats, les projets et répond aux questions anonymes.
+  - « Mardi d'équipe » : jour de présence commune sur site, souvent l'occasion de déjeuners d'équipe.
+  - Petit-déjeuner d'accueil des nouveaux arrivants, le premier lundi de chaque mois, sur chaque site.
+  - Séminaire annuel d'entreprise (au printemps) réunissant l'ensemble des collaborateurs, y compris les collaborateurs en télétravail complet.
+  - Soirée de fin d'année en décembre.
+
+Initiatives collaborateurs :
+  - Valy Idea Box (propositions d'amélioration, récompensées chaque trimestre) ;
+  - Club running (Lyon, berges du Rhône, le jeudi midi) ;
+  - Communauté « Green Valy » (actions RSE, tri, mobilité douce) ;
+  - Journées solidaires : chaque collaborateur peut consacrer 1 jour par an, rémunéré, à une association partenaire.
+
+Communication interne : les actualités sont publiées sur ValyNet ; le canal Teams « #general » est réservé aux annonces, le canal « #cafe » aux échanges informels.
+
+======================================================================
+10. LE CSE (COMITÉ SOCIAL ET ÉCONOMIQUE)
+======================================================================
+
+Le CSE a été élu en mars 2025 pour un mandat de 4 ans. Il représente les salariés auprès de la direction, est consulté sur les décisions importantes (organisation, conditions de travail, politique sociale) et gère les activités sociales et culturelles.
+
+  Secrétaire           : Isabelle Roux
+  Membres titulaires   : Damien Caron, Manon Guerin
+  Membre suppléant     : Kevin Muller
+  Référente harcèlement désignée par le CSE : Isabelle Roux
+
+Activités sociales et culturelles : billetterie à tarif réduit, chèques-cadeaux de fin d'année, participation aux activités sportives et culturelles. L'offre est accessible sur l'espace CSE de ValyNet.
+
+Les élus tiennent une permanence mensuelle sur chaque site (dates affichées sur ValyNet) et peuvent être contactés en toute confidentialité.
+
+======================================================================
+11. AVANTAGES : VUE D'ENSEMBLE
+======================================================================
+
+Ce chapitre résume les principaux avantages. Les règles complètes figurent dans le document « Rémunération et avantages » (VF-RH-05) et dans les politiques dédiées.
+
+  +------------------------------+---------------------------------------------------------------+
+  | Avantage                     | En résumé                                                     |
+  +------------------------------+---------------------------------------------------------------+
+  | Tickets restaurant (Swile)   | 10 €/jour travaillé, part employeur 60 %                      |
+  | Mutuelle                     | Mutuelle Fictiva, prise en charge employeur 60 %              |
+  | Prévoyance                   | Prévoyance Fictiva                                            |
+  | Transport                    | 50 % de l'abonnement Navigo (Paris) ou TCL (Lyon)             |
+  | Vélo                         | Forfait mobilités durables (voir VF-RH-05)                    |
+  | Télétravail                  | Indemnité 50 €/mois + forfait équipement 300 € (VF-RH-04)     |
+  | Rémunération variable        | Selon grade : 5 %, 10 % ou 20 % maximum                       |
+  | Épargne salariale            | Intéressement (accord 2024–2026) et participation légale      |
+  | BSPCE                        | Pool réservé aux salariés (8 % du capital)                    |
+  | Formation                    | 1 500 € par collaborateur et par an (VF-RH-09)                |
+  | Congés                       | 25 jours ouvrés + congés d'ancienneté + RTT (VF-RH-02)        |
+  | Congé second parent          | 28 jours légaux + 5 jours payés par l'entreprise              |
+  | Cooptation                   | Prime de 1 500 € brut (VF-RH-10)                              |
+  +------------------------------+---------------------------------------------------------------+
+
+======================================================================
+12. RÈGLES DE CONDUITE
+======================================================================
+
+12.1 Principes généraux
+Chaque collaborateur s'engage à agir avec loyauté, intégrité et respect, envers ses collègues comme envers les clients, partenaires et fournisseurs.
+
+12.2 Confidentialité
+Les informations relatives aux clients, aux projets, aux données financières et aux collaborateurs sont confidentielles. Respectez la classification des documents (Public, Interne, Confidentiel, Restreint). Ne discutez pas de projets clients dans les transports ou lieux publics.
+
+12.3 Harcèlement, discriminations, agissements sexistes
+ValyFictif applique une tolérance zéro. Toute situation peut être signalée :
+  - à votre manager ou à la DRH ;
+  - à la référente harcèlement côté employeur, Nadia Benali ;
+  - à la référente harcèlement du CSE, Isabelle Roux ;
+  - via le dispositif d'alerte : ethique@valyfictif.example (référente lanceur d'alerte : Élodie Marchand).
+Les signalements sont traités de manière confidentielle et aucune mesure de représailles ne sera tolérée.
+
+12.4 Cadeaux et invitations
+Les cadeaux et invitations reçus de clients ou fournisseurs d'une valeur supérieure à 50 € TTC doivent être déclarés au registre des cadeaux sur ValyNet sous 5 jours ouvrés ; au-delà de 150 € TTC, ils sont interdits sans accord écrit préalable du Juridique. Pour les règles complètes, voir le code de conduite.
+
+12.5 Réseaux sociaux
+Vous êtes libre de mentionner votre employeur sur vos profils professionnels. En revanche, ne publiez aucune information confidentielle, aucun nom de client sans accord préalable du Marketing, et n'exprimez pas d'opinion au nom de la société.
+
+12.6 Alcool, tabac
+Il est interdit de fumer et de vapoter dans les locaux. La consommation d'alcool n'est autorisée qu'à l'occasion d'événements organisés par l'entreprise, avec modération.
+
+12.7 Données personnelles
+Le traitement des données personnelles est encadré par le RGPD. Pour toute question : la DPO, Élodie Marchand (dpo@valyfictif.example).
+
+======================================================================
+13. TENUE VESTIMENTAIRE (DRESS CODE)
+======================================================================
+
+Au bureau, la tenue est libre, dans les limites de la décence et de l'hygiène. Le « casual » est la norme.
+
+Chez les clients ou lors de rendez-vous commerciaux, adoptez la tenue attendue par le client (en cas de doute, demandez à votre manager ou au chef de projet). Pour les rendez-vous de direction chez les grands comptes, une tenue « business casual » est recommandée.
+
+Les consultants en mission respectent le règlement intérieur du client, y compris ses consignes vestimentaires et de sécurité (chaussures de sécurité en site industriel, par exemple — fournies par ValyFictif sur demande auprès des services généraux).
+
+======================================================================
+14. SANTÉ, SÉCURITÉ ET PREMIERS SECOURS
+======================================================================
+
+Sauveteurs secouristes du travail (SST) :
+  Lyon  : Patrick Michel, Chloé Mercier, Fatou Diallo
+  Paris : Nathalie Bonnet
+
+Les trousses de secours sont situées à l'accueil de chaque site ; un défibrillateur est disponible à l'accueil du siège de Lyon.
+Numéros d'urgence : SAMU 15 — Pompiers 18 — Police 17 — Urgence européenne 112.
+
+Accident du travail ou de trajet : prévenez votre manager et l'équipe RH (rh@valyfictif.example) dans les 24 heures. Visite d'information et de prévention : organisée par l'équipe RH auprès du service de santé au travail dans les 3 mois suivant votre embauche.
+
+Évacuation : suivez les consignes affichées et les guide-files / serre-files désignés. Un exercice d'évacuation est organisé chaque année sur chaque site.
+
+======================================================================
+15. FOIRE AUX QUESTIONS (FAQ)
+======================================================================
+
+Q : Quand suis-je payé ?
+R : Le salaire est versé par virement le dernier jour ouvré du mois. Le bulletin de paie est disponible en format électronique dans ValyRH (coffre-fort numérique).
+
+Q : Puis-je poser des congés pendant ma période d'essai ?
+R : Oui, les congés payés s'acquièrent dès l'embauche (2,08 jours ouvrés par mois). La pose pendant la période d'essai est possible avec l'accord de votre manager. La demande se fait dans ValyRH.
+
+Q : Combien de jours de télétravail puis-je faire ?
+R : Jusqu'à 3 jours par semaine depuis le 1er septembre 2026, à condition d'avoir validé votre période d'essai. Le mardi est un jour de présence obligatoire sur site. Voir la politique de télétravail VF-RH-04 v2.0.
+
+Q : Qui valide mes demandes de congés si mon manager est absent ?
+R : Votre N+2, c'est-à-dire le manager de votre manager. ValyRH transmet automatiquement la demande lorsque le N+1 est déclaré absent.
+
+Q : J'ai perdu mon badge, que faire ?
+R : Prévenez immédiatement les services généraux (Patrick Michel à Lyon, Nathalie Bonnet à Paris) et la sécurité (securite@valyfictif.example).
+
+Q : Comment me faire rembourser un déplacement ?
+R : Saisissez votre note de frais dans ValyNotes dans les 30 jours, avec les justificatifs. Le remboursement est effectué avec la paie du mois suivant. Les plafonds (hôtel, repas, train) figurent dans la politique de frais professionnels.
+
+Q : Puis-je utiliser un outil d'IA générative public pour rédiger un livrable client ?
+R : Non. Les données clients et confidentielles ne doivent jamais être saisies dans un outil d'IA public. Seul l'assistant interne ValyAssist est autorisé.
+
+Q : Comment financer une formation ?
+R : Chaque collaborateur dispose d'un budget de 1 500 € par an. La demande se fait dans ValyRH au moins 30 jours avant le début de la formation. Voir la politique de formation VF-RH-09.
+
+Q : Je connais quelqu'un qui pourrait rejoindre l'équipe, comment le recommander ?
+R : Via le module « Cooptation » de ValyRH ou en écrivant à Léa Fontaine. Si votre candidat est recruté et valide sa période d'essai, vous percevez une prime de 1 500 € brut.
+
+Q : À qui m'adresser pour une question sur ma mutuelle ?
+R : À Thomas Girard (Chargé RH & Paie) ou à rh@valyfictif.example. Votre carte de tiers payant Mutuelle Fictiva est envoyée à votre domicile dans le mois suivant l'affiliation.
+
+Q : Je suis malade, que dois-je faire ?
+R : Prévenez votre manager dès que possible le jour même, puis transmettez votre arrêt de travail sous 48 heures (dépôt dans ValyRH). Voir la politique congés et absences VF-RH-02.
+
+======================================================================
+16. CONTACTS UTILES
+======================================================================
+
+  Ressources humaines ............ rh@valyfictif.example
+    Nadia Benali (DRH) ........... nadia.benali@valyfictif.example — poste 1004
+    Thomas Girard (paie) ......... thomas.girard@valyfictif.example — poste 1005
+    Léa Fontaine (recrutement) ... lea.fontaine@valyfictif.example — poste 2006
+  Support IT ..................... ValyDesk / support@valyfictif.example — poste 1500
+  Sécurité (RSSI Pierre Gauthier)  securite@valyfictif.example — incident à signaler sous 1 h
+  DPO (Élodie Marchand) .......... dpo@valyfictif.example
+  Alerte éthique ................. ethique@valyfictif.example
+  Services généraux Lyon ......... Patrick Michel — poste 1051
+  Office manager Paris ........... Nathalie Bonnet — poste 2052
+  CSE ............................ Isabelle Roux (secrétaire) — poste 1009
+  Standard Lyon .................. 04 00 00 10 00
+  Standard Paris ................. 01 00 00 20 00
+
+Bienvenue à bord !
+— L'équipe RH

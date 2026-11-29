@@ -1,0 +1,504 @@
+ValyFictif SAS — Registre des salaires 2026
+Référence : VF-PAIE-01 | Version : 3.2 | Date : 2026-11-05 | Propriétaire : Direction des Ressources Humaines (Thomas Girard, Chargé RH & Paie)
+Classification : Restreint
+Diffusion limitée : Camille Durand (CEO), Nadia Benali (DRH), Marc Lefèvre (DAF), Thomas Girard (Chargé RH & Paie)
+
+AVERTISSEMENT : document contenant des données à caractère personnel et des rémunérations individuelles.
+Toute consultation, copie ou transmission en dehors de la liste de diffusion est interdite (cf. politique de
+protection des données, DPO : Élodie Marchand). Ne jamais copier ce document dans un outil d'IA public.
+Données arrêtées au 1er novembre 2026 (effectif : 54 collaborateurs). Source : export ValyRH du 2026-11-04.
+
+====================================================================================================
+SECTION 1 — RÉMUNÉRATIONS INDIVIDUELLES (salaire brut annuel de base, hors variable)
+====================================================================================================
+
++----------+----------------------+--------------------------+--------+---------------+----------------+------------------------+
+| ID       | Nom                  | Service                  | Grade  |   Brut annuel | Variable cible | Dernière augmentation  |
++----------+----------------------+--------------------------+--------+---------------+----------------+------------------------+
+| VF-001   | Camille Durand       | Direction Générale       | G7     |     150 000 € | 20 %           | 2025-03-01             |
+| VF-002   | Julien Morel         | Direction Générale       | G7     |     140 000 € | 20 %           | 2025-03-01             |
+| VF-003   | Sophie Lambert       | Direction Générale       | G2     |      41 000 € | 3 %            | 2026-03-01             |
+| VF-004   | Nadia Benali         | RH                       | G6     |      98 000 € | 15 %           | 2026-03-01             |
+| VF-005   | Thomas Girard        | RH                       | G3     |      47 500 € | 5 %            | 2026-03-01             |
+| VF-006   | Léa Fontaine         | RH                       | G3     |      46 500 € | 5 %            | 2026-03-01             |
+| VF-007   | Hugo Petit           | RH                       | G1*    |      14 000 € | 0 %            | 2025-09-01 (embauche)  |
+| VF-008   | Marc Lefèvre         | Finance                  | G6     |     102 000 € | 15 %           | 2026-03-01             |
+| VF-009   | Isabelle Roux        | Finance                  | G3     |      48 000 € | 5 %            | 2026-03-01             |
+| VF-010   | Karim Haddad         | Finance                  | G4     |      58 000 € | 8 %            | 2026-03-01             |
+| VF-011   | Élodie Marchand      | Juridique & Conformité   | G5     |      76 000 € | 10 %           | 2026-03-01             |
+| VF-012   | Antoine Leroy        | Juridique & Conformité   | G3     |      46 000 € | 5 %            | 2026-03-01             |
+| VF-013   | Pierre Gauthier      | DSI                      | G6     |     100 000 € | 15 %           | 2026-03-01             |
+| VF-014   | Yanis Bouzid         | DSI                      | G3     |      49 000 € | 5 %            | 2026-03-01             |
+| VF-015   | Chloé Mercier        | DSI                      | G2     |      38 500 € | 3 %            | 2025-03-01             |
+| VF-016   | Samuel Nguyen        | DSI                      | G4     |      62 000 € | 8 %            | 2026-03-01             |
+| VF-017   | Aurélie Garnier      | Ingénierie               | G6     |     105 000 € | 15 %           | 2026-03-01             |
+| VF-018   | Maxime Chevalier     | Ingénierie               | G5     |      78 000 € | 10 %           | 2026-03-01             |
+| VF-019   | Inès Faure           | Ingénierie               | G3     |      50 000 € | 5 %            | 2026-03-01             |
+| VF-020   | Lucas Bernard        | Ingénierie               | G3     |      49 500 € | 5 %            | 2026-03-01             |
+| VF-021   | Emma Rousseau        | Ingénierie               | G1     |      36 000 € | 3 %            | 2026-03-01             |
+| VF-022   | Romain Blanc         | Ingénierie               | G5     |      77 000 € | 10 %           | 2026-03-01             |
+| VF-023   | Manon Guerin         | Ingénierie               | G3     |      50 500 € | 5 %            | 2026-03-01             |
+| VF-024   | Kevin Muller         | Ingénierie               | G2     |      42 000 € | 4 %            | 2026-03-01             |
+| VF-025   | Julie Henry          | Ingénierie               | G4     |      63 000 € | 8 %            | 2026-03-01             |
+| VF-026   | Nicolas Perrin       | Ingénierie               | G2     |      40 000 € | 3 %            | 2026-03-01             |
+| VF-027   | Sarah Boyer          | Ingénierie               | G4     |      64 000 € | 8 %            | 2026-03-01             |
+| VF-028   | Mehdi Saidi          | Ingénierie               | G4     |      61 000 € | 8 %            | 2026-03-01             |
+| VF-029   | Clara Vidal          | Ingénierie               | G4     |      62 500 € | 8 %            | 2025-03-01             |
+| VF-030   | Benoît Colin         | Ingénierie               | G3     |      49 000 € | 5 %            | 2026-03-01             |
+| VF-031   | Olivier Dumas        | Conseil & Delivery       | G6     |     104 000 € | 15 %           | 2026-03-01             |
+| VF-032   | Laura Picard         | Conseil & Delivery       | G5     |      79 000 € | 10 %           | 2026-03-01             |
+| VF-033   | Adrien Masson        | Conseil & Delivery       | G4     |      60 000 € | 8 %            | 2026-03-01             |
+| VF-034   | Camille Noël         | Conseil & Delivery       | G3     |      47 000 € | 5 %            | 2026-03-01             |
+| VF-035   | Florian Robin        | Conseil & Delivery       | G3     |      45 500 € | 5 %            | 2025-03-01             |
+| VF-036   | Pauline Lemaire      | Conseil & Delivery       | G5     |      80 000 € | 10 %           | 2026-03-01             |
+| VF-037   | Damien Caron         | Conseil & Delivery       | G4     |      58 500 € | 8 %            | 2026-03-01             |
+| VF-038   | Sabrina Aubert       | Conseil & Delivery       | G3     |      46 500 € | 5 %            | 2026-03-01             |
+| VF-039   | Théo Renaud          | Conseil & Delivery       | G1     |      35 000 € | 3 %            | 2025-09-01 (embauche)  |
+| VF-040   | Fatou Diallo         | Conseil & Delivery       | G4     |      61 500 € | 8 %            | 2026-03-01             |
+| VF-041   | Guillaume Brun       | Conseil & Delivery       | G4     |      59 000 € | 8 %            | 2026-03-01             |
+| VF-042   | Stéphane Moulin      | Commercial               | G6     |     100 000 € | 20 % (comm.)   | 2026-03-01             |
+| VF-043   | Valérie Giraud       | Commercial               | G5     |      75 000 € | 25 % (comm.)   | 2026-03-01             |
+| VF-044   | Alexandre Fabre      | Commercial               | G3     |      46 000 € | 30 % (comm.)   | 2026-03-01             |
+| VF-045   | Marion Schmitt       | Commercial               | G3     |      45 000 € | 30 % (comm.)   | 2025-03-01             |
+| VF-046   | Jérôme Barbier       | Commercial               | G4     |      60 500 € | 10 %           | 2026-03-01             |
+| VF-047   | Océane Lucas         | Commercial               | G2     |      39 000 € | 3 %            | 2026-03-01             |
+| VF-048   | Céline Arnaud        | Marketing                | G5     |      72 000 € | 10 %           | 2026-03-01             |
+| VF-049   | Quentin Roche        | Marketing                | G2     |      40 500 € | 4 %            | 2026-03-01             |
+| VF-050   | Anaïs Gaillard       | Marketing                | G2     |      39 500 € | 3 %            | 2026-03-01             |
+| VF-051   | Patrick Michel       | Services généraux        | G3     |      52 000 € | 5 %            | 2025-03-01             |
+| VF-052   | Nathalie Bonnet      | Services généraux        | G2     |      41 500 € | 4 %            | 2026-03-01             |
+| VF-053   | Bastien Leclerc      | Ingénierie               | G2     |      40 000 € | 3 %            | 2026-10-05 (embauche)  |
+| VF-054   | Yasmine Cherif       | Conseil & Delivery       | G3     |      47 000 € | 5 %            | 2026-11-02 (embauche)  |
++----------+----------------------+--------------------------+--------+---------------+----------------+------------------------+
+| TOTAL    | 54 collaborateurs    |                          |        |   3 318 000 € |                |                        |
++----------+----------------------+--------------------------+--------+---------------+----------------+------------------------+
+
+Notes :
+  * G1* : Hugo Petit (VF-007) est alternant (contrat d'apprentissage, Master RH) — rémunération hors grille,
+    fixée en pourcentage du SMIC selon l'âge et l'année de formation. Pas de variable.
+  - Variable cible exprimée en % du brut annuel de base (plafonds : G1–G3 5 % ; G4–G5 10 % ; G6–G7 20 %).
+  - (comm.) : collaborateurs commerciaux relevant du plan de commissionnement spécifique 2026 (objectif
+    de prise de commandes) ; le pourcentage indiqué correspond à la rémunération variable cible à 100 % d'atteinte.
+  - Campagne d'augmentations 2026 : effet au 1er mars 2026 après le comité de promotion de février 2026.
+    Budget de la campagne : 3,2 % de la masse salariale. Les collaborateurs dont la date est 2025-03-01 n'ont
+    pas été augmentés en 2026 (positionnement haut de bande ou entretien annuel en dessous des attentes).
+
+====================================================================================================
+SECTION 2 — DONNÉES PERSONNELLES PAIE (strictement réservé au traitement de la paie)
+====================================================================================================
+
+Rappel RGPD : base légale = obligation légale (paie, déclarations sociales DSN) ; conservation 5 ans après
+le départ du collaborateur. Les N° de sécurité sociale et IBAN ci-dessous sont FICTIFS (format de test).
+
+[VF-001] Camille Durand
+    Date de naissance      : 1979-05-14
+    Adresse postale        : 12 rue des Glycines-Fictives, 69006 Lyon
+    N° sécurité sociale    : 9 99 05 99 107 013 38
+    IBAN (virement salaire): FR76 0000 0000 0000 1111 2271 053
+    Site de rattachement   : Lyon
+
+[VF-002] Julien Morel
+    Date de naissance      : 1980-11-02
+    Adresse postale        : 8 montée des Chênes-Fictifs, 69300 Caluire-et-Cuire
+    N° sécurité sociale    : 9 99 11 99 114 026 75
+    IBAN (virement salaire): FR76 0000 0000 0000 1222 2542 106
+    Site de rattachement   : Lyon
+
+[VF-003] Sophie Lambert
+    Date de naissance      : 1988-02-23
+    Adresse postale        : 45 rue Imaginaire, 69003 Lyon
+    N° sécurité sociale    : 9 99 02 99 121 039 15
+    IBAN (virement salaire): FR76 0000 0000 0000 1333 2813 159
+    Site de rattachement   : Lyon
+
+[VF-004] Nadia Benali
+    Date de naissance      : 1982-07-19
+    Adresse postale        : 3 allée des Platanes-Fictifs, 69130 Écully
+    N° sécurité sociale    : 9 99 07 99 128 052 52
+    IBAN (virement salaire): FR76 0000 0000 0000 1444 3084 212
+    Site de rattachement   : Lyon
+
+[VF-005] Thomas Girard
+    Date de naissance      : 1991-04-08
+    Adresse postale        : 17 rue du Faux-Moulin, 69100 Villeurbanne
+    N° sécurité sociale    : 9 99 04 99 135 065 89
+    IBAN (virement salaire): FR76 0000 0000 0000 1555 3355 265
+    Site de rattachement   : Lyon
+
+[VF-006] Léa Fontaine
+    Date de naissance      : 1993-09-30
+    Adresse postale        : 22 rue de la Fiction, 75012 Paris
+    N° sécurité sociale    : 9 99 09 99 142 078 29
+    IBAN (virement salaire): FR76 0000 0000 0000 1666 3626 318
+    Site de rattachement   : Paris
+
+[VF-007] Hugo Petit
+    Date de naissance      : 2004-01-17
+    Adresse postale        : 5 impasse des Essais, 69500 Bron
+    N° sécurité sociale    : 9 99 01 99 149 091 66
+    IBAN (virement salaire): FR76 0000 0000 0000 1777 3897 371
+    Site de rattachement   : Lyon
+
+[VF-008] Marc Lefèvre
+    Date de naissance      : 1977-12-03
+    Adresse postale        : 30 quai des Exemples-Fictifs, 69005 Lyon
+    N° sécurité sociale    : 9 99 12 99 156 104 06
+    IBAN (virement salaire): FR76 0000 0000 0000 1888 4168 424
+    Site de rattachement   : Lyon
+
+[VF-009] Isabelle Roux
+    Date de naissance      : 1986-06-11
+    Adresse postale        : 9 rue des Lilas-Fictifs, 69008 Lyon
+    N° sécurité sociale    : 9 99 06 99 163 117 43
+    IBAN (virement salaire): FR76 0000 0000 0000 1999 4439 477
+    Site de rattachement   : Lyon
+
+[VF-010] Karim Haddad
+    Date de naissance      : 1990-03-27
+    Adresse postale        : 14 avenue Fictive, 69100 Villeurbanne
+    N° sécurité sociale    : 9 99 03 99 170 130 80
+    IBAN (virement salaire): FR76 0000 0000 0000 2110 4710 530
+    Site de rattachement   : Lyon
+
+[VF-011] Élodie Marchand
+    Date de naissance      : 1985-10-05
+    Adresse postale        : 61 rue de l'Invention, 75011 Paris
+    N° sécurité sociale    : 9 99 10 99 177 143 20
+    IBAN (virement salaire): FR76 0000 0000 0000 2221 4981 583
+    Site de rattachement   : Paris
+
+[VF-012] Antoine Leroy
+    Date de naissance      : 1996-08-21
+    Adresse postale        : 2 rue du Prototype, 93100 Montreuil
+    N° sécurité sociale    : 9 99 08 99 184 156 57
+    IBAN (virement salaire): FR76 0000 0000 0000 2332 5252 636
+    Site de rattachement   : Paris
+
+[VF-013] Pierre Gauthier
+    Date de naissance      : 1978-01-29
+    Adresse postale        : 11 chemin des Tests, 69160 Tassin-la-Demi-Lune
+    N° sécurité sociale    : 9 99 01 99 191 169 94
+    IBAN (virement salaire): FR76 0000 0000 0000 2443 5523 689
+    Site de rattachement   : Lyon
+
+[VF-014] Yanis Bouzid
+    Date de naissance      : 1992-05-02
+    Adresse postale        : 7 rue des Serveurs-Fictifs, 69007 Lyon
+    N° sécurité sociale    : 9 99 05 99 198 182 34
+    IBAN (virement salaire): FR76 0000 0000 0000 2554 5794 742
+    Site de rattachement   : Lyon
+
+[VF-015] Chloé Mercier
+    Date de naissance      : 1999-12-12
+    Adresse postale        : 28 rue du Pixel, 69200 Vénissieux
+    N° sécurité sociale    : 9 99 12 99 205 195 71
+    IBAN (virement salaire): FR76 0000 0000 0000 2665 6065 795
+    Site de rattachement   : Lyon
+
+[VF-016] Samuel Nguyen
+    Date de naissance      : 1989-07-07
+    Adresse postale        : 4 rue des Alpes-Fictives, 38000 Grenoble
+    N° sécurité sociale    : 9 99 07 99 212 208 11
+    IBAN (virement salaire): FR76 0000 0000 0000 2776 6336 848
+    Site de rattachement   : Full remote (Grenoble)
+
+[VF-017] Aurélie Garnier
+    Date de naissance      : 1981-03-15
+    Adresse postale        : 19 rue des Acacias-Fictifs, 69004 Lyon
+    N° sécurité sociale    : 9 99 03 99 219 221 48
+    IBAN (virement salaire): FR76 0000 0000 0000 2887 6607 901
+    Site de rattachement   : Lyon
+
+[VF-018] Maxime Chevalier
+    Date de naissance      : 1987-09-09
+    Adresse postale        : 33 cours Imaginaire, 69003 Lyon
+    N° sécurité sociale    : 9 99 09 99 226 234 85
+    IBAN (virement salaire): FR76 0000 0000 0000 2998 6878 954
+    Site de rattachement   : Lyon
+
+[VF-019] Inès Faure
+    Date de naissance      : 1994-11-24
+    Adresse postale        : 6 rue du Code, 69007 Lyon
+    N° sécurité sociale    : 9 99 11 99 233 247 25
+    IBAN (virement salaire): FR76 0000 0000 0000 3109 7149 007
+    Site de rattachement   : Lyon
+
+[VF-020] Lucas Bernard
+    Date de naissance      : 1993-02-18
+    Adresse postale        : 15 rue des Mouettes-Fictives, 44000 Nantes
+    N° sécurité sociale    : 9 99 02 99 240 260 62
+    IBAN (virement salaire): FR76 0000 0000 0000 3220 7420 060
+    Site de rattachement   : Full remote (Nantes)
+
+[VF-021] Emma Rousseau
+    Date de naissance      : 2001-06-03
+    Adresse postale        : 40 rue des Étudiants-Fictifs, 69100 Villeurbanne
+    N° sécurité sociale    : 9 99 06 99 247 273 02
+    IBAN (virement salaire): FR76 0000 0000 0000 3331 7691 113
+    Site de rattachement   : Lyon
+
+[VF-022] Romain Blanc
+    Date de naissance      : 1988-04-12
+    Adresse postale        : 10 rue du Faubourg-Fictif, 75010 Paris
+    N° sécurité sociale    : 9 99 04 99 254 286 39
+    IBAN (virement salaire): FR76 0000 0000 0000 3442 7962 166
+    Site de rattachement   : Paris
+
+[VF-023] Manon Guerin
+    Date de naissance      : 1995-01-26
+    Adresse postale        : 27 rue des Pivoines-Fictives, 94300 Vincennes
+    N° sécurité sociale    : 9 99 01 99 261 299 76
+    IBAN (virement salaire): FR76 0000 0000 0000 3553 8233 219
+    Site de rattachement   : Paris
+
+[VF-024] Kevin Muller
+    Date de naissance      : 1998-10-14
+    Adresse postale        : 3 rue des Inventés, 75020 Paris
+    N° sécurité sociale    : 9 99 10 99 268 312 16
+    IBAN (virement salaire): FR76 0000 0000 0000 3664 8504 272
+    Site de rattachement   : Paris
+
+[VF-025] Julie Henry
+    Date de naissance      : 1986-12-20
+    Adresse postale        : 52 avenue du Contrôle, 69600 Oullins
+    N° sécurité sociale    : 9 99 12 99 275 325 53
+    IBAN (virement salaire): FR76 0000 0000 0000 3775 8775 325
+    Site de rattachement   : Lyon
+
+[VF-026] Nicolas Perrin
+    Date de naissance      : 1999-05-09
+    Adresse postale        : 8 rue du Bug-Fictif, 69008 Lyon
+    N° sécurité sociale    : 9 99 05 99 282 338 90
+    IBAN (virement salaire): FR76 0000 0000 0000 3886 9046 378
+    Site de rattachement   : Lyon
+
+[VF-027] Sarah Boyer
+    Date de naissance      : 1990-08-16
+    Adresse postale        : 21 avenue du Lac-Fictif, 74000 Annecy
+    N° sécurité sociale    : 9 99 08 99 289 351 30
+    IBAN (virement salaire): FR76 0000 0000 0000 3997 9317 431
+    Site de rattachement   : Full remote (Annecy)
+
+[VF-028] Mehdi Saidi
+    Date de naissance      : 1993-03-04
+    Adresse postale        : 12 rue des Données-Fictives, 69003 Lyon
+    N° sécurité sociale    : 9 99 03 99 296 364 67
+    IBAN (virement salaire): FR76 0000 0000 0000 4108 9588 484
+    Site de rattachement   : Lyon
+
+[VF-029] Clara Vidal
+    Date de naissance      : 1989-06-28
+    Adresse postale        : 36 rue de la Feuille-de-Route, 69002 Lyon
+    N° sécurité sociale    : 9 99 06 99 303 377 07
+    IBAN (virement salaire): FR76 0000 0000 0000 4219 9859 537
+    Site de rattachement   : Lyon
+
+[VF-030] Benoît Colin
+    Date de naissance      : 1994-09-13
+    Adresse postale        : 18 rue des Maquettes, 92100 Boulogne-Billancourt
+    N° sécurité sociale    : 9 99 09 99 310 390 44
+    IBAN (virement salaire): FR76 0000 0000 0000 4330 2130 590
+    Site de rattachement   : Paris
+
+[VF-031] Olivier Dumas
+    Date de naissance      : 1979-02-08
+    Adresse postale        : 7 boulevard Fictif, 75017 Paris
+    N° sécurité sociale    : 9 99 02 99 317 403 81
+    IBAN (virement salaire): FR76 0000 0000 0000 4441 2401 643
+    Site de rattachement   : Paris
+
+[VF-032] Laura Picard
+    Date de naissance      : 1985-11-19
+    Adresse postale        : 25 rue des Saules-Fictifs, 92300 Levallois-Perret
+    N° sécurité sociale    : 9 99 11 99 324 416 21
+    IBAN (virement salaire): FR76 0000 0000 0000 4552 2672 696
+    Site de rattachement   : Paris
+
+[VF-033] Adrien Masson
+    Date de naissance      : 1988-07-31
+    Adresse postale        : 13 rue Hypothétique, 75015 Paris
+    N° sécurité sociale    : 9 99 07 99 331 429 58
+    IBAN (virement salaire): FR76 0000 0000 0000 4663 2943 749
+    Site de rattachement   : Paris
+
+[VF-034] Camille Noël
+    Date de naissance      : 1996-04-22
+    Adresse postale        : 44 rue des Roses-Fictives, 75019 Paris
+    N° sécurité sociale    : 9 99 04 99 338 442 95
+    IBAN (virement salaire): FR76 0000 0000 0000 4774 3214 802
+    Site de rattachement   : Paris
+
+[VF-035] Florian Robin
+    Date de naissance      : 1997-10-01
+    Adresse postale        : 9 rue du Modèle, 93100 Montreuil
+    N° sécurité sociale    : 9 99 10 99 345 455 35
+    IBAN (virement salaire): FR76 0000 0000 0000 4885 3485 855
+    Site de rattachement   : Paris
+
+[VF-036] Pauline Lemaire
+    Date de naissance      : 1984-01-11
+    Adresse postale        : 16 rue des Charmes-Fictifs, 69006 Lyon
+    N° sécurité sociale    : 9 99 01 99 352 468 72
+    IBAN (virement salaire): FR76 0000 0000 0000 4996 3756 908
+    Site de rattachement   : Lyon
+
+[VF-037] Damien Caron
+    Date de naissance      : 1990-12-25
+    Adresse postale        : 2 place de l'Exemple, 69100 Villeurbanne
+    N° sécurité sociale    : 9 99 12 99 359 481 12
+    IBAN (virement salaire): FR76 0000 0000 0000 5107 4027 961
+    Site de rattachement   : Lyon
+
+[VF-038] Sabrina Aubert
+    Date de naissance      : 1995-03-18
+    Adresse postale        : 31 rue des Hirondelles-Fictives, 69009 Lyon
+    N° sécurité sociale    : 9 99 03 99 366 494 49
+    IBAN (virement salaire): FR76 0000 0000 0000 5218 4298 014
+    Site de rattachement   : Lyon
+
+[VF-039] Théo Renaud
+    Date de naissance      : 2002-07-27
+    Adresse postale        : 20 rue des Campus-Fictifs, 69100 Villeurbanne
+    N° sécurité sociale    : 9 99 07 99 373 507 86
+    IBAN (virement salaire): FR76 0000 0000 0000 5329 4569 067
+    Site de rattachement   : Lyon
+
+[VF-040] Fatou Diallo
+    Date de naissance      : 1987-05-06
+    Adresse postale        : 5 rue de la Planification, 69007 Lyon
+    N° sécurité sociale    : 9 99 05 99 380 520 26
+    IBAN (virement salaire): FR76 0000 0000 0000 5440 4840 120
+    Site de rattachement   : Lyon
+
+[VF-041] Guillaume Brun
+    Date de naissance      : 1991-09-15
+    Adresse postale        : 38 rue des Jalons, 94300 Vincennes
+    N° sécurité sociale    : 9 99 09 99 387 533 63
+    IBAN (virement salaire): FR76 0000 0000 0000 5551 5111 173
+    Site de rattachement   : Paris
+
+[VF-042] Stéphane Moulin
+    Date de naissance      : 1980-06-22
+    Adresse postale        : 14 avenue des Ventes-Fictives, 92100 Boulogne-Billancourt
+    N° sécurité sociale    : 9 99 06 99 394 546 03
+    IBAN (virement salaire): FR76 0000 0000 0000 5662 5382 226
+    Site de rattachement   : Paris
+
+[VF-043] Valérie Giraud
+    Date de naissance      : 1984-10-30
+    Adresse postale        : 6 rue des Comptes-Clés, 75016 Paris
+    N° sécurité sociale    : 9 99 10 99 401 559 40
+    IBAN (virement salaire): FR76 0000 0000 0000 5773 5653 279
+    Site de rattachement   : Paris
+
+[VF-044] Alexandre Fabre
+    Date de naissance      : 1993-08-08
+    Adresse postale        : 24 rue du Prospect, 69003 Lyon
+    N° sécurité sociale    : 9 99 08 99 408 572 77
+    IBAN (virement salaire): FR76 0000 0000 0000 5884 5924 332
+    Site de rattachement   : Lyon
+
+[VF-045] Marion Schmitt
+    Date de naissance      : 1995-12-02
+    Adresse postale        : 11 rue des Opportunités, 75018 Paris
+    N° sécurité sociale    : 9 99 12 99 415 585 17
+    IBAN (virement salaire): FR76 0000 0000 0000 5995 6195 385
+    Site de rattachement   : Paris
+
+[VF-046] Jérôme Barbier
+    Date de naissance      : 1988-02-14
+    Adresse postale        : 29 chemin de la Démo, 69130 Écully
+    N° sécurité sociale    : 9 99 02 99 422 598 54
+    IBAN (virement salaire): FR76 0000 0000 0000 6106 6466 438
+    Site de rattachement   : Lyon
+
+[VF-047] Océane Lucas
+    Date de naissance      : 1999-04-25
+    Adresse postale        : 17 rue des Agendas, 93100 Montreuil
+    N° sécurité sociale    : 9 99 04 99 429 611 91
+    IBAN (virement salaire): FR76 0000 0000 0000 6217 6737 491
+    Site de rattachement   : Paris
+
+[VF-048] Céline Arnaud
+    Date de naissance      : 1987-08-03
+    Adresse postale        : 50 rue des Campagnes-Fictives, 75011 Paris
+    N° sécurité sociale    : 9 99 08 99 436 624 31
+    IBAN (virement salaire): FR76 0000 0000 0000 6328 7008 544
+    Site de rattachement   : Paris
+
+[VF-049] Quentin Roche
+    Date de naissance      : 1997-01-09
+    Adresse postale        : 8 rue du Clic, 75012 Paris
+    N° sécurité sociale    : 9 99 01 99 443 637 68
+    IBAN (virement salaire): FR76 0000 0000 0000 6439 7279 597
+    Site de rattachement   : Paris
+
+[VF-050] Anaïs Gaillard
+    Date de naissance      : 1998-11-28
+    Adresse postale        : 13 rue des Affiches-Fictives, 69004 Lyon
+    N° sécurité sociale    : 9 99 11 99 450 650 08
+    IBAN (virement salaire): FR76 0000 0000 0000 6550 7550 650
+    Site de rattachement   : Lyon
+
+[VF-051] Patrick Michel
+    Date de naissance      : 1975-09-17
+    Adresse postale        : 3 rue des Clés-Fictives, 69200 Vénissieux
+    N° sécurité sociale    : 9 99 09 99 457 663 45
+    IBAN (virement salaire): FR76 0000 0000 0000 6661 7821 703
+    Site de rattachement   : Lyon
+
+[VF-052] Nathalie Bonnet
+    Date de naissance      : 1990-05-21
+    Adresse postale        : 26 rue des Bureaux-Fictifs, 75011 Paris
+    N° sécurité sociale    : 9 99 05 99 464 676 82
+    IBAN (virement salaire): FR76 0000 0000 0000 6772 8092 756
+    Site de rattachement   : Paris
+
+[VF-053] Bastien Leclerc
+    Date de naissance      : 2000-03-11
+    Adresse postale        : 1 rue des Nouveaux, 69007 Lyon
+    N° sécurité sociale    : 9 99 03 99 471 689 22
+    IBAN (virement salaire): FR76 0000 0000 0000 6883 8363 809
+    Site de rattachement   : Lyon
+
+[VF-054] Yasmine Cherif
+    Date de naissance      : 1997-06-19
+    Adresse postale        : 35 rue de l'Arrivée-Fictive, 75010 Paris
+    N° sécurité sociale    : 9 99 06 99 478 702 59
+    IBAN (virement salaire): FR76 0000 0000 0000 6994 8634 862
+    Site de rattachement   : Paris
+
+====================================================================================================
+SECTION 3 — SYNTHÈSE
+====================================================================================================
+
+Masse salariale brute annuelle de base (54 collaborateurs, hors variable, hors charges) : 3 318 000 €
+Salaire brut annuel moyen (54 collaborateurs) : 61 444 €
+Salaire brut annuel moyen hors alternant (53 collaborateurs) : 62 340 €
+Estimation charges patronales (taux moyen 45 %) : 1 493 100 €
+Coût employeur annuel estimé (base + charges, hors variable) : 4 811 100 €
+
+Moyenne par service :
++--------------------------+-----------+--------------------+--------------------+
+| Service                  |  Effectif |        Masse brute |      Moyenne brute |
++--------------------------+-----------+--------------------+--------------------+
+| Direction Générale       |         3 |          331 000 € |          110 333 € |
+| RH                       |         4 |          206 000 € |           51 500 € |
+| Finance                  |         3 |          208 000 € |           69 333 € |
+| Juridique & Conformité   |         2 |          122 000 € |           61 000 € |
+| DSI                      |         4 |          249 500 € |           62 375 € |
+| Ingénierie               |        15 |          867 500 € |           57 833 € |
+| Conseil & Delivery       |        12 |          723 000 € |           60 250 € |
+| Commercial               |         6 |          365 500 € |           60 917 € |
+| Marketing                |         3 |          152 000 € |           50 667 € |
+| Services généraux        |         2 |           93 500 € |           46 750 € |
++--------------------------+-----------+--------------------+--------------------+
+| TOTAL                    |        54 |        3 318 000 € |           61 444 € |
++--------------------------+-----------+--------------------+--------------------+
+
+Remarque : la moyenne RH inclut l'alternant (Hugo Petit) ; hors alternant, la moyenne RH est de
+64 000 €.
+Variable cible total estimé (à 100 % d'atteinte) : 349 340 €.
+
+Prochaine mise à jour : après la campagne d'augmentations 2027 (comité de promotion de février 2027).
+Contact : Thomas Girard (paie) — rh@valyfictif.example. Toute anomalie doit être signalée à Nadia Benali.

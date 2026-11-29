@@ -1,0 +1,168 @@
+ValyFictif SAS — Rémunération et avantages sociaux
+Référence : VF-RH-05 | Version : 2026.2 | Date : 2026-09-01 | Propriétaire : Direction des Ressources Humaines (Nadia Benali) en lien avec la Direction Financière (Marc Lefèvre)
+Classification : Confidentiel
+
+Diffusion : ensemble des salariés de ValyFictif SAS. Ne pas transmettre à l'extérieur de l'entreprise (candidats, clients, prestataires).
+
+======================================================================
+PARTIE A — PRINCIPES DE RÉMUNÉRATION
+======================================================================
+
+A.1 Philosophie
+ValyFictif applique une politique de rémunération fondée sur trois principes : équité interne (grilles publiées, positionnement justifié), compétitivité externe (benchmark annuel du marché tech lyonnais et parisien) et reconnaissance de la performance (variable, promotions). Conformément à la valeur « Transparence », les grilles de salaire sont publiées en interne.
+
+A.2 Composantes de la rémunération globale
+  - Salaire fixe annuel brut, versé en 12 mensualités, le dernier jour ouvré du mois ;
+  - Rémunération variable individuelle (selon grade) ;
+  - Épargne salariale : intéressement et participation ;
+  - BSPCE (pour les collaborateurs éligibles) ;
+  - Avantages sociaux : tickets restaurant, mutuelle, prévoyance, transport, télétravail, formation.
+
+A.3 Classification Syntec
+Chaque grade interne correspond à une position de la convention collective Syntec (IDCC 1486). Le salaire de chaque collaborateur est au moins égal au minimum conventionnel de sa position ; pour les cadres au forfait jours, il est au moins égal à 122 % du minimum conventionnel (position 2.3 et au-delà) ou 120 % selon les cas prévus par l'accord.
+
+======================================================================
+PARTIE B — GRILLES DE SALAIRES (BRUT ANNUEL, TEMPS PLEIN)
+======================================================================
+
+  +-------+-------------------------------+------------------+------------------+---------------+--------------------+
+  | Grade | Intitulé                      | Minimum          | Maximum          | Variable max  | Correspondance     |
+  |       |                               | (€ brut/an)      | (€ brut/an)      | (% du fixe)   | Syntec indicative  |
+  +-------+-------------------------------+------------------+------------------+---------------+--------------------+
+  | G1    | Junior / alternant            | 32 000           | 38 000           | 5 %           | ETAM 3.1 / Cadre 1.1-1.2 |
+  | G2    | Confirmé débutant             | 38 000           | 45 000           | 5 %           | Cadre 2.1          |
+  | G3    | Confirmé                      | 45 000           | 55 000           | 5 %           | Cadre 2.2          |
+  | G4    | Senior                        | 55 000           | 68 000           | 10 %          | Cadre 2.3          |
+  | G5    | Lead / Manager                | 68 000           | 85 000           | 10 %          | Cadre 3.1          |
+  | G6    | Directeur                     | 85 000           | 110 000          | 20 %          | Cadre 3.2          |
+  | G7    | Direction générale            | 110 000          | 160 000          | 20 %          | Cadre 3.3          |
+  +-------+-------------------------------+------------------+------------------+---------------+--------------------+
+
+Remarques :
+  - Les alternants sont hors grille : leur rémunération suit le barème légal de l'apprentissage ou de la professionnalisation, majoré de 10 % par ValyFictif.
+  - Les commerciaux (Business Developers, Key Account Managers) relèvent d'un plan de commissionnement spécifique, revu chaque année en janvier par le Directeur Commercial et la DAF, qui se substitue au variable standard.
+  - Les salaires des collaborateurs à temps partiel sont proratisés.
+
+B.1 Révision salariale annuelle
+Le budget d'augmentation est fixé par la Direction Générale en janvier, sur proposition de la DAF. Les augmentations individuelles sont proposées par les managers après l'entretien annuel (janvier), arbitrées lors du comité de promotion (février) et prennent effet au 1er avril. Une augmentation n'est pas automatique.
+
+B.2 Positionnement dans la grille
+Un nouveau collaborateur est en principe positionné dans la première moitié de la fourchette de son grade. Un positionnement au-delà du milieu de fourchette requiert la validation de la DRH.
+
+======================================================================
+PARTIE C — RÉMUNÉRATION VARIABLE
+======================================================================
+
+C.1 Plafonds
+  - G1 à G3 : jusqu'à 5 % du salaire fixe annuel brut ;
+  - G4 et G5 : jusqu'à 10 % ;
+  - G6 et G7 : jusqu'à 20 %.
+
+C.2 Mécanisme
+Le variable cible est atteint à 100 % lorsque les objectifs sont atteints. Il est calculé ainsi :
+  - 60 % sur objectifs individuels (fixés en janvier, format SMART) ;
+  - 40 % sur objectifs collectifs (chiffre d'affaires de l'entreprise et satisfaction client NPS).
+Le taux d'atteinte global est plafonné à 120 % du variable cible pour les grades G4 à G7, et à 100 % pour G1 à G3.
+
+C.3 Versement
+Le variable de l'année N est versé avec la paie de mars de l'année N+1, après l'entretien annuel. Il est proratisé en cas d'entrée ou d'absence longue en cours d'année (hors congé maternité/paternité). Un salarié ayant quitté l'entreprise avant le 31 décembre de l'année N ne perçoit pas de variable au titre de cette année, sauf départ à la retraite ou licenciement pour motif économique.
+
+C.4 Exemple de calcul
+Karim Haddad, Contrôleur de gestion, grade G4, salaire fixe hypothétique de 60 000 € : variable cible maximum 10 % = 6 000 €. Avec une atteinte de 90 % de ses objectifs individuels (60 %) et 100 % des objectifs collectifs (40 %), son taux global est 0,6 × 90 % + 0,4 × 100 % = 94 %, soit un variable de 5 640 € brut.
+
+======================================================================
+PARTIE D — ÉPARGNE SALARIALE
+======================================================================
+
+D.1 Intéressement
+Un accord d'intéressement a été conclu pour les exercices 2024, 2025 et 2026 (accord 2024–2026). Il prévoit :
+  - un déclenchement si le résultat d'exploitation dépasse 4 % du chiffre d'affaires ;
+  - une enveloppe égale à 10 % de la fraction du résultat d'exploitation excédant ce seuil, plafonnée à 8 % de la masse salariale ;
+  - une répartition 50 % uniforme / 50 % proportionnelle au salaire ;
+  - un versement au plus tard le dernier jour du 5e mois suivant la clôture de l'exercice (soit fin mai).
+La négociation d'un nouvel accord pour 2027–2029 est engagée avec le CSE au quatrième trimestre 2026.
+
+D.2 Participation
+ValyFictif applique la participation légale (formule de droit commun), l'effectif ayant dépassé 50 salariés. Les sommes sont bloquées 5 ans sauf cas de déblocage anticipé.
+
+D.3 Plan d'épargne entreprise (PEE)
+Les sommes peuvent être placées sur le PEE. ValyFictif abonde les versements volontaires et l'intéressement placé à hauteur de 100 % dans la limite de 600 € par an et par salarié.
+
+======================================================================
+PARTIE E — BSPCE
+======================================================================
+
+E.1 Un pool de BSPCE représentant 8 % du capital est réservé aux salariés.
+E.2 Éligibilité : collaborateurs en CDI ayant validé leur période d'essai. Les attributions sont décidées par le conseil d'administration sur proposition de la Direction Générale, en priorité lors du recrutement de profils clés et lors des promotions en G4 et au-delà.
+E.3 Acquisition (« vesting ») : sur 4 ans, avec une période initiale (« cliff ») de 12 mois, puis par mensualités.
+E.4 Prix d'exercice : fixé par le conseil d'administration à la date d'attribution sur la base de la dernière valorisation.
+E.5 En cas de départ, les BSPCE acquis sont exerçables dans un délai de 90 jours ; les BSPCE non acquis sont caducs.
+Les règles complètes figurent dans le règlement du plan BSPCE (document Restreint, disponible auprès de la DRH).
+
+======================================================================
+PARTIE F — AVANTAGES SOCIAUX
+======================================================================
+
+F.1 Tickets restaurant (carte Swile)
+  Valeur faciale            : 10 € par jour travaillé
+  Part employeur            : 60 % (6 €)
+  Part salarié              : 40 % (4 €), prélevée sur le salaire
+  Jours concernés           : jours travaillés, sur site ou en télétravail ; non attribués les jours de déplacement donnant lieu à note de frais repas, ni les jours d'absence
+  Crédit                    : chaque début de mois, au titre des jours travaillés du mois précédent
+  Exemple                   : 20 jours travaillés → 200 € crédités, dont 120 € financés par l'employeur et 80 € par le salarié.
+
+F.2 Mutuelle (frais de santé) — Mutuelle Fictiva
+  - Adhésion obligatoire pour tous les salariés (sauf cas de dispense légaux).
+  - Prise en charge employeur : 60 % de la cotisation, pour le salarié et ses ayants droit (formule « famille » incluse).
+  - Options surcomplémentaires possibles, à la charge exclusive du salarié.
+  - Portabilité : maintien gratuit jusqu'à 12 mois après la rupture du contrat (si indemnisation chômage).
+
+F.3 Prévoyance — Prévoyance Fictiva
+  Garanties incapacité, invalidité, décès. Pour les cadres, cotisation tranche A de 1,50 % intégralement prise en charge par l'employeur, conformément à la convention nationale des cadres ; pour les non-cadres, prise en charge employeur à 60 %. Relais du maintien de salaire après 90 jours d'arrêt.
+
+F.4 Transport
+  - Remboursement de 50 % de l'abonnement de transport en commun (Navigo à Paris, TCL à Lyon, ou abonnement TER), sur justificatif déposé dans ValyRH.
+  - Forfait mobilités durables : jusqu'à 400 € par an pour les salariés venant au travail à vélo (y compris vélo à assistance électrique), en covoiturage ou en trottinette personnelle, sur attestation sur l'honneur. Cumulable avec le remboursement transport en commun dans la limite globale de 800 € par an.
+  - Parking vélos sécurisé sur les deux sites ; atelier de réparation vélo deux fois par an (Lyon).
+
+F.5 Télétravail
+  Indemnité de 50 € par mois et forfait équipement unique de 300 € (voir politique VF-RH-04 v2.0, en vigueur depuis le 1er septembre 2026).
+
+F.6 Formation
+  Budget individuel de 1 500 € par an (voir politique VF-RH-09).
+
+F.7 Autres avantages
+  - Prime de cooptation : 1 500 € brut (voir VF-RH-10).
+  - Activités sociales et culturelles du CSE.
+  - Équipement : ordinateur portable au choix (Windows ou macOS selon le poste), téléphone professionnel pour les fonctions commerciales, conseil et direction.
+  - Prime d'astreinte : selon note de service DSI/Ingénierie.
+
+======================================================================
+PARTIE G — SYNTHÈSE CHIFFRÉE
+======================================================================
+
+  Tickets restaurant ........... 10 €/jour, employeur 60 %
+  Mutuelle Fictiva ............. employeur 60 %
+  Transport en commun .......... 50 % Navigo / TCL
+  Forfait mobilités durables ... 400 €/an max
+  Indemnité télétravail ........ 50 €/mois
+  Forfait équipement ........... 300 € (une fois)
+  Abondement PEE ............... 100 % jusqu'à 600 €/an
+  Budget formation ............. 1 500 €/an
+  Prime de cooptation .......... 1 500 € brut
+
+======================================================================
+FAQ
+======================================================================
+
+Q : Quand mon augmentation prend-elle effet ?
+R : Au 1er avril, après l'entretien annuel de janvier et le comité de promotion de février.
+
+Q : Je suis G3. Quel est mon variable maximum ?
+R : 5 % de votre salaire fixe annuel brut.
+
+Q : Est-ce que je perçois des tickets restaurant les jours de télétravail ?
+R : Oui, dans les mêmes conditions que sur site.
+
+Q : Qui contacter pour une question de paie ?
+R : Thomas Girard, Chargé RH & Paie (rh@valyfictif.example, poste 1005).

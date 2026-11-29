@@ -1,0 +1,158 @@
+ValyFictif SAS — Procès-verbal de la réunion du Conseil d'administration du 24 septembre 2026 (T3)
+Référence : VF-CA-2026-03 | Version : 1.0 (approuvé) | Date : 2026-10-02 | Propriétaire : Direction Générale / Secrétariat du Conseil (Marc Lefèvre)
+Classification : Restreint
+Diffusion limitée : Camille Durand, Julien Morel, Bertrand Vasseur, Hélène Corbin, Marc Lefèvre
+
+ValyFictif SAS — Société par actions simplifiée au capital de 250 000 €
+Siège social : 27 rue des Exemples, 69002 Lyon — SIREN (fictif) 000 123 456
+
+------------------------------------------------------------------------
+1. OUVERTURE DE LA SÉANCE
+------------------------------------------------------------------------
+Date : jeudi 24 septembre 2026
+Heure d'ouverture : 14h00 — Heure de clôture : 17h40
+Lieu : siège social, salle "Fourvière", 27 rue des Exemples, 69002 Lyon (Hélène Corbin en visioconférence Teams)
+
+Administrateurs présents :
+  - Camille Durand, Présidente du Conseil, Présidente-Directrice Générale
+  - Julien Morel, administrateur, Directeur Général Délégué & CTO
+  - Bertrand Vasseur, administrateur, représentant d'Alpin Capital Fictif
+  - Hélène Corbin, administratrice indépendante (visioconférence)
+
+Assiste à la séance :
+  - Marc Lefèvre, Directeur Administratif et Financier, secrétaire de séance
+
+Invitée pour le point 4 uniquement :
+  - Nadia Benali, Directrice des Ressources Humaines
+
+Quorum : 4 administrateurs sur 4 présents ou représentés. Le Conseil peut valablement délibérer.
+
+La Présidente rappelle le caractère strictement confidentiel des informations présentées, en particulier
+celles relatives au projet de réorganisation, qui n'a fait l'objet d'aucune information-consultation du CSE
+à ce jour.
+
+------------------------------------------------------------------------
+2. ORDRE DU JOUR
+------------------------------------------------------------------------
+  1. Approbation du procès-verbal de la séance du 18 juin 2026
+  2. Situation financière au 31 août 2026 et atterrissage 2026
+  3. Projet d'ouverture d'un bureau à Bordeaux
+  4. Revue du projet de réorganisation 2027
+  5. Déménagement du bureau parisien
+  6. Cadrage de la préparation du budget 2027
+  7. Attribution de BSPCE
+  8. Questions diverses
+
+------------------------------------------------------------------------
+3. DÉLIBÉRATIONS
+------------------------------------------------------------------------
+
+Point 1 — Approbation du PV du 18 juin 2026
+Le procès-verbal de la séance du 18 juin 2026 est approuvé sans modification.
+Vote : 4 pour, 0 contre, 0 abstention. Adopté à l'unanimité.
+
+Point 2 — Situation financière et atterrissage 2026
+Marc Lefèvre présente la situation à fin août 2026 :
+
+  Indicateur                     | Réel 31/08/2026 | Atterrissage 2026 | Réel 2025
+  -------------------------------+-----------------+-------------------+----------
+  Chiffre d'affaires             | 7,2 M€          | 11,0 M€           | 9,8 M€
+    dont licences SaaS ValyFlow  | 4,3 M€          | 6,5 M€            | 5,6 M€
+    dont conseil & delivery      | 2,9 M€          | 4,5 M€            | 4,2 M€
+  EBITDA                         | 0,81 M€         | 1,34 M€           | 1,12 M€
+  Résultat net                   | —               | 0,79 M€ (estimé)  | 0,62 M€
+  Trésorerie                     | 2,6 M€          | 2,9 M€            | 2,3 M€
+  Effectif                       | 52              | 54                | 49
+
+Le Conseil note la bonne dynamique SaaS (+16 % prévu) et le point de vigilance sur le renouvellement du
+contrat Pharmalpes Fictif (1,1 M€/an, échéance 31/12/2026). Bertrand Vasseur demande un point dédié sur la
+concentration client : les six principaux clients représentent 5,05 M€/an, soit environ 46 % du CA 2026.
+Le Conseil prend acte. Pas de vote.
+
+Point 3 — Projet d'ouverture d'un bureau à Bordeaux
+Julien Morel et Olivier Dumas (excusé, présentation transmise) proposent l'ouverture d'un bureau à Bordeaux
+en juin 2027, avec 6 recrutements (2 consultants, 1 chef de projet, 2 développeurs, 1 business developer)
+afin d'adresser le marché Grand Sud-Ouest (deux prospects identifiés dans l'aéronautique et l'agroalimentaire).
+Budget d'ouverture présenté : 0,34 M€ (dont 0,18 M€ d'investissements : travaux, mobilier, informatique ;
+0,16 M€ de coûts ponctuels : recrutement, lancement, loyers pré-ouverture). Masse salariale additionnelle en
+année pleine : environ 0,31 M€ brut.
+Bertrand Vasseur souhaite un reporting trimestriel spécifique et un point de passage go/no-go en mars 2027.
+DÉCISION : le Conseil valide le projet d'ouverture d'un bureau à Bordeaux pour juin 2027, avec 6 recrutements,
+sous réserve d'un point go/no-go lors du Conseil de mars 2027.
+Vote : 3 pour, 0 contre, 1 abstention (Bertrand Vasseur). Adopté.
+
+Point 4 — Revue du projet de réorganisation 2027 (en présence de Nadia Benali)
+Nadia Benali présente le projet (document VF-RH-REORG-2027, version brouillon 0.3) :
+  - rattachement du service Marketing à la Direction Commerciale (Stéphane Moulin) au 1er avril 2027 ;
+  - Céline Arnaud deviendrait "Responsable Marketing & Growth" ;
+  - suppression envisagée de 2 postes ;
+  - création d'un pôle Data, dont le lead pressenti est Mehdi Saidi.
+Hélène Corbin insiste sur la qualité du dialogue social, sur la recherche prioritaire de solutions de
+reclassement interne et sur la stricte confidentialité tant que le CSE n'a pas été informé.
+Le calendrier prévoit une information-consultation du CSE à partir de janvier 2027.
+DÉCISION : le Conseil prend acte du projet et autorise la Direction Générale à finaliser le dossier
+d'information-consultation du CSE. Aucune communication interne avant l'ouverture de la procédure.
+Vote : 4 pour, 0 contre, 0 abstention. Adopté à l'unanimité.
+Nadia Benali quitte la séance à 16h05.
+
+Point 5 — Déménagement du bureau parisien
+Le bail du 9 avenue de l'Exemple, 75011 Paris arrivant à échéance, Marc Lefèvre présente le nouveau bail
+pour des locaux de 620 m² au 3 rue du Nouvel-Exemple, 75010 Paris (bail 3-6-9, loyer annuel 248 000 € HT HC,
+franchise de 3 mois). Entrée dans les lieux prévue le 1er janvier 2027. Budget travaux et déménagement :
+0,21 M€, engagé sur l'exercice 2026.
+DÉCISION : le Conseil approuve le déménagement du bureau parisien au 3 rue du Nouvel-Exemple, 75010 Paris,
+à compter du 1er janvier 2027, et autorise la Présidente à signer le bail.
+Vote : 4 pour, 0 contre, 0 abstention. Adopté à l'unanimité.
+
+Point 6 — Cadrage de la préparation du budget 2027
+Marc Lefèvre propose le cadre budgétaire 2027 :
+  - objectif de chiffre d'affaires : 12,1 M€ (+10 % vs atterrissage 2026) ;
+  - campagne d'augmentations limitée à 3,0 % de la masse salariale ;
+  - intégration des coûts Bordeaux et réorganisation ;
+  - objectif de marge d'EBITDA d'au moins 10 %.
+Le budget détaillé sera présenté au Conseil du 10 décembre 2026.
+DÉCISION : le Conseil approuve le cadre de préparation du budget 2027 sur la base d'un objectif de CA de 12,1 M€.
+Vote : 4 pour, 0 contre, 0 abstention. Adopté à l'unanimité.
+
+Point 7 — Attribution de BSPCE
+Sur proposition de la Présidente, et dans le cadre de l'autorisation de l'assemblée générale du 15 juin 2026,
+le Conseil examine l'attribution de 42 000 BSPCE issus du pool salariés (prix d'exercice : 6,40 € par action,
+calendrier d'acquisition sur 4 ans avec période de cliff d'un an) aux bénéficiaires suivants :
+
+  Bénéficiaire         | ID     | Nombre de BSPCE
+  ---------------------+--------+----------------
+  Mehdi Saidi          | VF-028 | 10 000
+  Clara Vidal          | VF-029 |  8 000
+  Romain Blanc         | VF-022 |  6 000
+  Laura Picard         | VF-032 |  6 000
+  Sarah Boyer          | VF-027 |  6 000
+  Valérie Giraud       | VF-043 |  6 000
+  ---------------------+--------+----------------
+  TOTAL                |        | 42 000
+
+Camille Durand et Julien Morel, en tant que fondateurs et actionnaires, ne sont pas bénéficiaires.
+Après attribution, le solde disponible du pool BSPCE s'élève à 31 500 BSPCE.
+DÉCISION : le Conseil approuve l'attribution de 42 000 BSPCE aux six bénéficiaires listés.
+Vote : 4 pour, 0 contre, 0 abstention. Adopté à l'unanimité.
+
+Point 8 — Questions diverses
+- Hélène Corbin demande une présentation du dispositif de conformité IA (usage de ValyAssist, incident de juin
+  2026) au prochain Conseil. Julien Morel et Pierre Gauthier s'en chargeront.
+- Prochaine séance : jeudi 10 décembre 2026, 14h00, siège social.
+
+------------------------------------------------------------------------
+4. RÉCAPITULATIF DES DÉCISIONS
+------------------------------------------------------------------------
+  N° | Objet                                   | Résultat du vote        | Statut
+  ---+-----------------------------------------+-------------------------+---------
+  1  | PV du 18/06/2026                        | 4 pour                  | Adopté
+  3  | Ouverture bureau Bordeaux (juin 2027)   | 3 pour, 1 abstention    | Adopté
+  4  | Projet de réorganisation 2027           | 4 pour                  | Pris acte
+  5  | Déménagement Paris (01/01/2027)         | 4 pour                  | Adopté
+  6  | Cadre budget 2027 (CA 12,1 M€)          | 4 pour                  | Adopté
+  7  | Attribution 42 000 BSPCE                | 4 pour                  | Adopté
+
+L'ordre du jour étant épuisé, la séance est levée à 17h40.
+
+La Présidente du Conseil                        Le secrétaire de séance
+Camille Durand                                  Marc Lefèvre

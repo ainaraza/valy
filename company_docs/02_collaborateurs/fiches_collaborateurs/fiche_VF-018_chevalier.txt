@@ -1,0 +1,71 @@
+ValyFictif SAS — Fiche collaborateur : Maxime CHEVALIER (VF-018)
+Référence : VF-FIC-018 | Version : 1.4 | Date : 26/01/2026 | Propriétaire : Direction des Ressources Humaines
+Classification : Interne
+
+1. IDENTIFICATION PROFESSIONNELLE
+---------------------------------
+ID              : VF-018
+Nom / Prénom    : CHEVALIER Maxime
+Poste           : Lead Développeur Backend
+Service         : Ingénierie
+Site            : Lyon
+Grade           : G5
+Date d'entrée   : 15/05/2017
+Manager         : Aurélie Garnier (VF-017), Directrice Ingénierie
+E-mail          : maxime.chevalier@valyfictif.example
+Poste tél.      : 1018
+
+2. ÉQUIPE ENCADRÉE (4 personnes)
+--------------------------------
+| ID     | Nom               | Poste                         | Site                 |
+|--------|-------------------|-------------------------------|----------------------|
+| VF-019 | Inès Faure        | Développeuse Backend          | Lyon                 |
+| VF-020 | Lucas Bernard     | Développeur Backend           | Full remote (Nantes) |
+| VF-021 | Emma Rousseau     | Développeuse Backend junior   | Lyon                 |
+| VF-053 | Bastien Leclerc   | Développeur Backend           | Lyon                 |
+
+À ce titre, Maxime valide dans ValyRH les demandes de congés de ces quatre collaborateurs. En son absence,
+c'est Aurélie Garnier (N+2) qui valide.
+
+3. PARCOURS
+-----------
+Développeur Java puis Kotlin depuis 2010, Maxime a rejoint ValyFictif en mai 2017 comme développeur
+backend sur ValyFlow 1.0. Il a conçu le moteur d'exécution distribué (module Engine) lors du passage au
+SaaS en 2019 et a été nommé Lead Développeur Backend en 2020.
+
+4. COMPÉTENCES TECHNIQUES
+-------------------------
+- Kotlin, Java, Spring Boot ; Python pour l'outillage.
+- PostgreSQL, Kafka, Redis.
+- Conception d'API REST et de connecteurs (module Connect).
+- Revue de code, mentorat, recrutement technique (jury d'entretien).
+
+5. LANGUES
+----------
+Français (maternelle), anglais (professionnel, B2).
+
+6. CERTIFICATIONS / FORMATIONS
+------------------------------
+- Certification développeur Kotlin (éditeur fictif), 2021.
+- « Devenir Lead Dev » (3 jours), 2020.
+- « Architecture événementielle avec Kafka » (2 jours), février 2026.
+- « Feedback et entretiens annuels » (1 jour), décembre 2025.
+
+7. PROJETS / CLIENTS
+--------------------
+- Module Engine de ValyFlow (responsable technique).
+- Connecteur ERP spécifique pour le Groupe Hexalis Fictif (2025–2026), en lien avec la cheffe de projet
+  Fatou Diallo.
+- Tutorat de Bastien Leclerc pendant sa période d'essai (parcours d'intégration de 4 mois).
+
+8. OBJECTIFS 2026
+-----------------
+1. Réduire le temps de réponse moyen de l'API Engine de 20 %.
+2. Faire monter Emma Rousseau en autonomie sur le module Connect.
+3. Réussir l'intégration de Bastien Leclerc (première mise en production avant fin novembre 2026).
+4. Documenter l'architecture backend sur ValyNet (objectif : 100 % des modules documentés).
+
+9. BACK-UP / REMPLAÇANT
+-----------------------
+Référente technique backend en son absence : Inès Faure (VF-019).
+Validations managériales (congés, notes de frais) : Aurélie Garnier (VF-017).

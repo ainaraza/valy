@@ -1,0 +1,94 @@
+@use './viewer';
+
+:host {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  min-width: 0;
+  // Laid out by the width of the explain panel, not of the window.
+  container-type: inline-size;
+}
+
+.scope {
+  margin: 0;
+}
+
+.compare {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 12px;
+}
+
+.quote {
+  margin: 0;
+  padding: 10px;
+  border-left: 3px solid var(--mat-sys-outline);
+  background: var(--mat-sys-surface-container);
+  border-radius: 0 8px 8px 0;
+}
+
+.similarity {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(200px, 1fr);
+  gap: 12px;
+  align-items: start;
+
+  @container (max-width: 640px) {
+    grid-template-columns: 1fr;
+  }
+
+  .item-list {
+    max-height: 420px;
+  }
+}
+
+.small {
+  max-height: 240px;
+}
+
+tr {
+  cursor: pointer;
+
+  &.dimmed {
+    opacity: 0.55;
+  }
+
+  &.active td {
+    background: var(--mat-sys-secondary-container);
+  }
+}
+
+.sources {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+
+  li {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px;
+    opacity: 0.7;
+    font: var(--mat-sys-body-small);
+
+    &.cited {
+      opacity: 1;
+    }
+  }
+
+  .meta {
+    margin: 0;
+  }
+}
+
+.source-index {
+  min-width: 20px;
+  border-radius: 4px;
+  background: var(--mat-sys-primary-container);
+  color: var(--mat-sys-on-primary-container);
+  text-align: center;
+  font: var(--mat-sys-label-medium);
+}

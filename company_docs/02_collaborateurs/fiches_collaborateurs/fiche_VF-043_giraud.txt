@@ -1,0 +1,65 @@
+ValyFictif SAS — Fiche collaborateur : Valérie GIRAUD (VF-043)
+Référence : VF-FIC-043 | Version : 1.4 | Date : 10/02/2026 | Propriétaire : Direction des Ressources Humaines
+Classification : Interne
+
+1. IDENTIFICATION PROFESSIONNELLE
+---------------------------------
+ID              : VF-043
+Nom / Prénom    : GIRAUD Valérie
+Poste           : Key Account Manager (KAM)
+Service         : Commercial
+Site            : Paris
+Grade           : G5
+Date d'entrée   : 01/10/2018
+Manager         : Stéphane Moulin (VF-042), Directeur Commercial
+E-mail          : valerie.giraud@valyfictif.example
+Poste tél.      : 2043
+Rémunération variable : plan de commissionnement spécifique aux commerciaux (détails : Direction
+Commerciale et RH, non reproduits ici).
+
+2. PARCOURS
+-----------
+Quinze ans d'expérience dans la vente de solutions logicielles aux grands comptes industriels, dont huit
+chez un éditeur d'ERP fictif. Valérie rejoint ValyFictif en octobre 2018, quelques mois après la signature
+du premier contrat avec le Groupe Hexalis Fictif, dont elle reprend la gestion. Elle est depuis la KAM
+référente des grands comptes industriels et pharmaceutiques.
+
+3. PORTEFEUILLE DE COMPTES
+--------------------------
+| Compte                        | Secteur     | Rôle                  | Échéance de renouvellement |
+|-------------------------------|-------------|-----------------------|----------------------------|
+| Groupe Hexalis Fictif         | Industrie   | KAM principale        | 30/06/2027                 |
+| Pharmalpes Fictif             | Pharma      | KAM en appui          | 31/12/2026                 |
+| TransRhône Logistique Fictive | Logistique  | KAM en appui          | 30/09/2027                 |
+
+Les montants contractuels sont suivis dans l'outil CRM et dans les documents de la Direction Commerciale.
+
+4. COMPÉTENCES
+--------------
+- Négociation de contrats pluriannuels et de renouvellements.
+- Account planning, cartographie des décideurs.
+- Connaissance des secteurs industrie et pharma (contraintes GxP, qualité).
+- Coordination avec l'avant-vente (Jérôme Barbier) et la delivery (Fatou Diallo).
+
+5. LANGUES
+----------
+Français (maternelle), anglais (bilingue), allemand (courant, B2) — utile pour les sites allemands du
+Groupe Hexalis Fictif.
+
+6. CERTIFICATIONS / FORMATIONS
+------------------------------
+- Méthode de vente « grands comptes » (organisme fictif VentePro), 2019.
+- « Négociation achats complexes » (2 jours), 2024.
+- 2026 : « Vendre de la valeur avec l'IA » (1 jour, avril 2026).
+
+7. OBJECTIFS 2026
+-----------------
+1. Appuyer Stéphane Moulin (responsable du compte) sur le renouvellement Pharmalpes Fictif (échéance 31/12/2026).
+2. Préparer dès le T1 2027 le renouvellement Hexalis (échéance 30/06/2027).
+3. Développer un compte supplémentaire dans le secteur pharma.
+4. Contribuer au plan de compte TransRhône avec Alexandre Fabre.
+
+8. BACK-UP / REMPLAÇANT
+-----------------------
+Comptes en son absence : Stéphane Moulin (VF-042). Suivi administratif et commandes : Océane Lucas
+(VF-047), assistante commerciale.

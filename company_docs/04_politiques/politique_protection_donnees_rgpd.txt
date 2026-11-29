@@ -1,0 +1,180 @@
+ValyFictif SAS — Politique de protection des données personnelles (RGPD)
+Référence : VF-POL-03 | Version : 2.3 | Date : 15 avril 2026 | Propriétaire : Délégué à la protection des données — Élodie Marchand
+Classification : Interne
+
+================================================================
+1. INTRODUCTION
+================================================================
+
+ValyFictif SAS traite des données personnelles en deux qualités :
+   - en tant que RESPONSABLE DE TRAITEMENT, pour ses propres besoins (gestion des collaborateurs, recrutement, prospection commerciale, sécurité du SI) ;
+   - en tant que SOUS-TRAITANT au sens de l'article 28 du RGPD, lorsqu'elle héberge et traite les données de ses clients dans la plateforme ValyFlow ou lors de missions de conseil.
+
+La présente politique décrit les principes appliqués, conformément au Règlement (UE) 2016/679 (RGPD) et à la loi n° 78-17 du 6 janvier 1978 modifiée (« Informatique et Libertés »).
+
+Délégué à la protection des données (DPO) :
+   Nom ............ Élodie Marchand, Responsable Juridique & DPO (bureau de Paris)
+   E-mail ......... dpo@valyfictif.example
+   Désignation .... déclarée auprès de la CNIL le 3 juillet 2019
+   Appui .......... Antoine Leroy, Juriste
+
+================================================================
+2. PRINCIPES FONDAMENTAUX (ARTICLE 5 DU RGPD)
+================================================================
+
+2.1 Licéité, loyauté, transparence : chaque traitement repose sur une base légale et les personnes en sont informées.
+2.2 Limitation des finalités : les données ne sont pas réutilisées pour une finalité incompatible.
+2.3 Minimisation : seules les données strictement nécessaires sont collectées. Exemple : un formulaire de contact commercial ne demande ni date de naissance ni adresse personnelle.
+2.4 Exactitude : les collaborateurs mettent à jour leurs données dans ValyRH.
+2.5 Limitation de la conservation : voir le tableau des durées (section 5).
+2.6 Intégrité et confidentialité : mesures de sécurité définies dans la PSSI (VF-POL-02).
+2.7 Responsabilité (accountability) : registre des traitements, analyses d'impact (AIPD), documentation des violations.
+
+================================================================
+3. BASES LÉGALES
+================================================================
+
+   Exécution du contrat ........... gestion administrative du personnel, paie, exécution des contrats clients
+   Obligation légale .............. déclarations sociales (DSN), conservation comptable, registre unique du personnel, dispositif d'alerte
+   Intérêt légitime ............... sécurité du SI et journalisation, prospection B2B, annuaire interne, gestion des contentieux
+   Consentement ................... newsletter ValyFlow, photos des collaborateurs sur le site web, témoignages clients, cookies non essentiels
+   Mission d'intérêt public ....... non applicable
+   Sauvegarde des intérêts vitaux . exceptionnellement (urgence médicale sur site)
+
+Le consentement des collaborateurs n'est jamais utilisé comme base légale pour les traitements RH obligatoires, compte tenu du lien de subordination.
+
+================================================================
+4. EXTRAIT DU REGISTRE DES ACTIVITÉS DE TRAITEMENT
+================================================================
+
+Le registre complet (article 30 du RGPD) est tenu par la DPO dans l'espace Restreint « Conformité » de SharePoint. Extrait :
+
++------+---------------------------+-----------------+--------------------+------------------------+----------------------+
+| N°   | Traitement                | Base légale     | Catégories de      | Destinataires /        | Durée de             |
+|      |                           |                 | données            | sous-traitants         | conservation         |
++------+---------------------------+-----------------+--------------------+------------------------+----------------------+
+| T01  | Gestion administrative du | Contrat /       | Identité, contrat, | RH, managers, PaieFic- | 5 ans après le       |
+|      | personnel (ValyRH)        | obligation      | carrière, évalua-  | tive (paie), Mutuelle  | départ               |
+|      |                           | légale          | tions              | Fictiva                |                      |
++------+---------------------------+-----------------+--------------------+------------------------+----------------------+
+| T02  | Recrutement               | Intérêt         | CV, lettre, notes  | RH, managers           | 2 ans après le       |
+|      |                           | légitime /      | d'entretien        | recruteurs             | dernier contact      |
+|      |                           | mesures pré-    |                    |                        | (candidats non       |
+|      |                           | contractuelles  |                    |                        | retenus)             |
++------+---------------------------+-----------------+--------------------+------------------------+----------------------+
+| T03  | Notes de frais (ValyNotes)| Obligation      | Identité, trajets, | Finance, N+1           | 10 ans (pièces       |
+|      |                           | légale          | justificatifs      |                        | comptables)          |
++------+---------------------------+-----------------+--------------------+------------------------+----------------------+
+| T04  | Journalisation du SI      | Intérêt         | Identifiants,      | DSI                    | 12 mois              |
+|      | (logs)                    | légitime        | adresses IP, horo- |                        |                      |
+|      |                           |                 | datage             |                        |                      |
++------+---------------------------+-----------------+--------------------+------------------------+----------------------+
+| T05  | Prospection et CRM        | Intérêt         | Nom, fonction,     | Commercial, Marketing  | 3 ans après le       |
+|      |                           | légitime        | e-mail pro,        |                        | dernier contact      |
+|      |                           |                 | société            |                        |                      |
++------+---------------------------+-----------------+--------------------+------------------------+----------------------+
+| T06  | Dispositif d'alerte       | Obligation      | Identité de        | Référente alerte       | 2 mois après la      |
+|      | éthique                   | légale          | l'auteur (confi-   | (É. Marchand)          | clôture si sans      |
+|      |                           |                 | dentielle), faits  |                        | suite (anonymisée)   |
++------+---------------------------+-----------------+--------------------+------------------------+----------------------+
+| T07  | Contrôle d'accès par      | Intérêt         | Nom, n° de badge,  | Services généraux      | 3 mois (journaux     |
+|      | badge (Lyon, Paris)       | légitime        | horodatage         |                        | de passage)          |
++------+---------------------------+-----------------+--------------------+------------------------+----------------------+
+| T08  | Assistant ValyAssist      | Intérêt         | Prompts, réponses, | DSI                    | 90 jours (histo-     |
+|      |                           | légitime        | identifiant        |                        | rique de conver-     |
+|      |                           |                 |                    |                        | sation)              |
++------+---------------------------+-----------------+--------------------+------------------------+----------------------+
+
+================================================================
+5. DURÉES DE CONSERVATION (RÉFÉRENTIEL)
+================================================================
+
+   Dossier du salarié .......................... 5 ans après le départ
+   Bulletins de paie (double employeur) ........ 5 ans (archivage) ; remis au salarié sans limitation
+   Candidatures non retenues ................... 2 ans après le dernier contact
+   Logs / journaux de connexion ................ 12 mois
+   Pièces comptables et notes de frais ......... 10 ans
+   Données de prospects inactifs ............... 3 ans après le dernier contact
+   Images de vidéoprotection (parking Lyon) .... 30 jours
+   Dossier d'alerte non suivi d'effet .......... destruction ou anonymisation sous 2 mois après clôture
+   Dossier d'enquête harcèlement ............... 5 ans après la clôture (archivage intermédiaire)
+   Données clients dans ValyFlow ............... selon le contrat client ; suppression ou restitution sous 30 jours après la fin du contrat
+
+À l'échéance, les données sont supprimées ou anonymisées. Une purge automatisée est exécutée dans ValyRH chaque premier lundi du trimestre.
+
+================================================================
+6. EXERCICE DES DROITS DES PERSONNES
+================================================================
+
+Droits concernés : accès (art. 15), rectification (art. 16), effacement (art. 17), limitation (art. 18), portabilité (art. 20), opposition (art. 21), directives post mortem (loi Informatique et Libertés).
+
+Procédure pas à pas :
+   Étape 1 — Réception. Toute demande, quel que soit le canal (e-mail, courrier, LinkedIn, appel), est transmise sans délai à dpo@valyfictif.example. Ne répondez jamais vous-même sur le fond.
+   Étape 2 — Enregistrement. La DPO enregistre la demande dans le registre des demandes (J0 = date de réception par l'entreprise, pas par la DPO).
+   Étape 3 — Vérification d'identité. Uniquement en cas de doute raisonnable ; pas de copie systématique de pièce d'identité.
+   Étape 4 — Accusé de réception sous 5 jours ouvrés.
+   Étape 5 — Collecte. Les services concernés (RH, DSI, Commercial…) fournissent les données sous 10 jours ouvrés.
+   Étape 6 — Réponse. Délai légal : 1 MOIS à compter de la réception. Prolongation possible de 2 MOIS supplémentaires pour les demandes complexes ou nombreuses, à condition d'en informer la personne dans le premier mois, en motivant.
+   Étape 7 — Refus éventuel. Tout refus est motivé et mentionne la possibilité de saisir la CNIL et d'exercer un recours juridictionnel.
+   Étape 8 — Clôture et archivage de la preuve de réponse (3 ans).
+
+Cas particulier : si la demande porte sur des données que ValyFictif traite pour le compte d'un client (ValyFlow), elle est transmise au client responsable de traitement sous 48 heures, sans y répondre directement.
+
+================================================================
+7. VIOLATIONS DE DONNÉES PERSONNELLES
+================================================================
+
+Une violation de données est un incident de sécurité entraînant, de manière accidentelle ou illicite, la destruction, la perte, l'altération, la divulgation ou l'accès non autorisé à des données personnelles.
+
+Chronologie :
+   H+0     Découverte par un collaborateur.
+   ≤ H+1   Signalement au RSSI (Pierre Gauthier — securite@valyfictif.example), conformément à la PSSI.
+   Immédiat  Le RSSI informe la DPO (dpo@valyfictif.example).
+   ≤ H+24  Qualification par la cellule de crise (RSSI, DPO, DG ou CTO) : nature, volume, catégories de personnes, gravité.
+   ≤ H+72  Si risque pour les droits et libertés : notification à la CNIL (téléservice) par la DPO, dans les 72 heures après la prise de connaissance (art. 33). Une notification en plusieurs temps est possible.
+   Sans délai  Si risque élevé : information des personnes concernées (art. 34).
+
+Toutes les violations, même non notifiées, sont inscrites au registre des violations tenu par la DPO.
+
+Lorsque ValyFictif agit comme sous-traitant, elle notifie le client responsable de traitement dans un délai de 24 heures (délai contractuel standard, plus court que l'obligation légale « dans les meilleurs délais »), afin de lui permettre de respecter son propre délai de 72 heures.
+
+================================================================
+8. SOUS-TRAITANTS ET TRANSFERTS HORS UE
+================================================================
+
+8.1 Tout nouveau sous-traitant traitant des données personnelles est validé par la DPO et le RSSI avant signature : questionnaire sécurité, clauses article 28, localisation des données.
+
+8.2 Principaux sous-traitants :
+
+   NuageFrance Hébergement Fictif .... hébergement de ValyFlow (datacenters à Roubaix et Strasbourg, France)
+   PaieFictive SARL ................ externalisation partielle de la paie
+   Swile ........................... titres-restaurant (10 €/jour, part employeur 60 %)
+   Mutuelle Fictiva / Prévoyance Fictiva  complémentaire santé et prévoyance
+   Microsoft (Microsoft 365, Teams)  messagerie et collaboration — région de données UE
+   ValyAssist (instance dédiée)     modèle d'IA hébergé en UE, sans réutilisation des données pour l'entraînement
+
+8.3 Transferts hors UE : interdits par défaut. Exception possible sur décision d'adéquation ou clauses contractuelles types, après analyse d'impact du transfert validée par la DPO.
+
+================================================================
+9. PROTECTION DES DONNÉES DÈS LA CONCEPTION (PRIVACY BY DESIGN)
+================================================================
+
+   - Toute nouvelle fonctionnalité ValyFlow traitant des données personnelles fait l'objet d'une « fiche vie privée » validée par la Product Owner (Clara Vidal) et la DPO.
+   - Une AIPD est obligatoire en cas de traitement à risque élevé (surveillance, données sensibles à grande échelle, profilage).
+   - Les environnements de développement et de recette n'utilisent jamais de données de production non anonymisées.
+
+================================================================
+10. FAQ
+================================================================
+
+Q : Un ancien salarié parti il y a 6 ans demande son dossier complet. Que peut-on lui fournir ?
+R : Le dossier salarié n'est conservé que 5 ans après le départ ; il a normalement été supprimé. La DPO lui répond dans le délai d'un mois en l'indiquant, et lui communique les éventuelles données encore détenues (ex. pièces comptables).
+
+Q : Un candidat refusé en 2025 peut-il être recontacté pour un nouveau poste ?
+R : Oui, son dossier est conservé 2 ans après le dernier contact, sauf s'il s'y est opposé.
+
+Q : Quel est le délai pour notifier une violation à la CNIL ?
+R : 72 heures après en avoir pris connaissance. En interne, le signalement au RSSI doit intervenir dans l'heure.
+
+Q : Un prospect me demande par LinkedIn de supprimer ses données. Je le fais moi-même dans le CRM ?
+R : Non. Transférez la demande à dpo@valyfictif.example, qui coordonne l'effacement dans tous les systèmes et conserve la preuve.

@@ -1,0 +1,65 @@
+@use '@angular/material' as mat;
+
+:host {
+  --drawer-duration: 400ms;
+
+  position: fixed;
+  inset: 0 0 auto;
+  z-index: 1000;
+
+  @include mat.toolbar-overrides(
+    (
+      standard-height: var(--shell-bar-height),
+      mobile-height: var(--shell-bar-height),
+      container-background-color: var(--mat-sys-surface-container-high),
+      container-text-color: var(--mat-sys-on-surface),
+    )
+  );
+}
+
+.bar {
+  position: relative;
+  z-index: 1;
+  gap: 12px;
+  padding-inline: 8px;
+  border-bottom: 1px solid var(--mat-sys-outline-variant);
+}
+
+.chevron {
+  transition: transform var(--drawer-duration) ease;
+
+  :host(.open) & {
+    transform: rotate(180deg);
+  }
+}
+
+.status {
+  font: var(--mat-sys-label-large);
+  color: var(--mat-sys-on-surface-variant);
+}
+
+.panel {
+  position: fixed;
+  inset: var(--shell-bar-height) 0 0;
+  overflow: auto;
+  overscroll-behavior: contain;
+  background: var(--mat-sys-surface);
+  box-shadow: var(--mat-sys-level3);
+  transform: translateY(calc(-100% - var(--shell-bar-height)));
+  visibility: hidden;
+  transition:
+    transform var(--drawer-duration) cubic-bezier(0.2, 0, 0, 1),
+    visibility 0s linear var(--drawer-duration);
+
+  :host(.open) & {
+    transform: none;
+    visibility: visible;
+    transition-delay: 0s;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :host {
+    --drawer-duration: 0ms;
+  }
+}

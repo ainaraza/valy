@@ -1,0 +1,44 @@
+ValyFictif SAS — Mémo : rappel sur l'usage des outils d'IA générative
+Référence : VF-COM-MEMO-2026-11 | Version : 1.0 | Date : 2026-06-30 | Propriétaire : DSI / Sécurité (Pierre Gauthier, DSI & RSSI)
+Classification : Interne
+
+À : l'ensemble des collaborateurs
+De : Pierre Gauthier, DSI & RSSI
+Copie : Élodie Marchand (DPO), Julien Morel (DG Délégué & CTO)
+Objet : RAPPEL — aucune donnée client dans les outils d'IA publics
+
+Bonjour à toutes et à tous,
+
+Début juin 2026, un incident de sécurité a été détecté : un extrait de documentation d'un client, contenant
+des données personnelles de ses interlocuteurs, a été copié dans un outil d'IA générative public. L'incident a
+été identifié par nos outils de détection, déclaré rapidement et traité avec la DPO ; le client concerné a été
+informé et l'impact a été jugé limité. Il n'en reste pas moins que cela n'aurait jamais dû se produire.
+
+Par respect pour les personnes concernées, nous ne communiquerons pas sur l'identité du collaborateur.
+L'objectif de ce mémo est que chacun d'entre nous connaisse et applique les règles.
+
+LES RÈGLES (politique de sécurité IT, rubrique "IA générative")
+  1. INTERDIT : saisir, copier ou téléverser des données clients, des données personnelles ou des informations
+     confidentielles/restreintes de ValyFictif dans un outil d'IA générative public (chatbots grand public,
+     traducteurs en ligne, extensions de navigateur, etc.).
+  2. AUTORISÉ : l'assistant interne ValyAssist, seul outil d'IA générative validé par la DSI pour traiter des
+     données internes et clients. Il est accessible depuis ValyNet, avec votre compte habituel (MFA).
+  3. En cas de doute sur la classification d'une information (Public / Interne / Confidentiel / Restreint),
+     considérez-la comme confidentielle et demandez à votre manager ou à la sécurité.
+  4. Tout incident, même supposé, doit être signalé dans l'heure à securite@valyfictif.example ou via ValyDesk
+     (catégorie "Sécurité"). Un signalement rapide n'est jamais reproché.
+
+RAPPEL DES AUTRES RÈGLES ESSENTIELLES
+  - Mots de passe d'au moins 14 caractères, stockés dans ValyPass ; MFA obligatoire.
+  - ValyVPN obligatoire hors des locaux ; verrouillage du poste à chaque absence.
+
+ACTIONS
+  - Un module e-learning "Sécurité des données & IA" (30 minutes) est obligatoire pour tous avant le
+    31 juillet 2026, dans ValyRH (rubrique Formation).
+  - Les règles de blocage des outils d'IA publics sur le réseau de l'entreprise sont renforcées à compter
+    du 6 juillet 2026.
+
+Merci de votre vigilance : la confiance de nos clients en dépend.
+
+Pierre Gauthier
+DSI & RSSI — securite@valyfictif.example

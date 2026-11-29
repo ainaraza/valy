@@ -1,0 +1,134 @@
+RÉFÉRENTIEL DES FAITS — CORPUS DE TEST RAG "ValyFictif"
+(Fichier de cohérence interne. NE PAS INGÉRER dans le RAG. Toutes les données sont fictives.)
+
+=== ENTREPRISE ===
+Raison sociale : ValyFictif SAS
+Activité : éditeur de logiciel B2B + conseil IT. Produit phare : "ValyFlow" (plateforme SaaS d'orchestration de workflows métiers).
+Fondée le 12 mars 2014 à Lyon par Camille Durand et Julien Morel.
+SIREN fictif : 000 123 456 — Capital social : 250 000 €
+Siège : 27 rue des Exemples, 69002 Lyon
+Bureau Paris (actuel) : 9 avenue de l'Exemple, 75011 Paris
+Bureau Paris (à partir du 1er janvier 2027) : 3 rue du Nouvel-Exemple, 75010 Paris
+Domaine e-mail : @valyfictif.example (format prenom.nom@valyfictif.example, sans accents)
+Standard Lyon : 04 00 00 10 00 — Standard Paris : 01 00 00 20 00
+Effectif au 1er novembre 2026 : 54 collaborateurs (Lyon 30, Paris 21, Full remote 3)
+Chiffre d'affaires 2025 : 9,8 M€ — Résultat net 2025 : 0,62 M€
+Prévision CA 2026 : 11,0 M€ — Objectif CA 2027 (budget) : 12,1 M€
+Valeurs : Transparence, Exigence, Bienveillance, Audace ("TEBA")
+Actionnariat : Camille Durand 38 %, Julien Morel 32 %, Alpin Capital Fictif 22 %, pool BSPCE salariés 8 %
+Conseil d'administration : Camille Durand (présidente), Julien Morel, Bertrand Vasseur (Alpin Capital Fictif), Hélène Corbin (administratrice indépendante). Marc Lefèvre (DAF) assiste comme secrétaire de séance.
+Convention collective : Syntec (IDCC 1486)
+Outils internes (fictifs) : SIRH "ValyRH" ; notes de frais "ValyNotes" ; ticketing IT "ValyDesk" ; gestionnaire de mots de passe "ValyPass" ; intranet "ValyNet" ; messagerie Microsoft Teams ; VPN "ValyVPN".
+
+=== ORGANISATION / RÉFÉRENTS ===
+DPO : Élodie Marchand (dpo@valyfictif.example)
+RSSI : Pierre Gauthier (securite@valyfictif.example) — tout incident de sécurité doit être signalé sous 1 heure
+Référent lanceur d'alerte : Élodie Marchand (ethique@valyfictif.example)
+Référent harcèlement côté employeur : Nadia Benali ; référente harcèlement CSE : Isabelle Roux
+CSE (élu en mars 2025, mandat 4 ans) : secrétaire Isabelle Roux ; membres titulaires Damien Caron, Manon Guerin ; suppléant Kevin Muller
+Sauveteurs secouristes du travail (SST) : Patrick Michel, Chloé Mercier, Fatou Diallo (Lyon) ; Nathalie Bonnet (Paris)
+Support IT : ValyDesk ou support@valyfictif.example, poste 1500
+RH : rh@valyfictif.example
+
+=== RÈGLES RH CLÉS ===
+Durée du travail : non-cadres 35 h/semaine ; cadres au forfait jours 218 jours/an. Plages fixes 10h–12h et 14h–16h.
+Période d'essai : cadres 4 mois renouvelable une fois ; non-cadres 2 mois renouvelable une fois.
+Congés payés : 25 jours ouvrés/an. Congés d'ancienneté : +1 jour après 5 ans, +2 jours après 10 ans.
+RTT : 10 jours/an pour les cadres au forfait jours (2026).
+Demande de congés via ValyRH : au moins 15 jours avant pour ≤ 5 jours ; 1 mois avant pour > 5 jours. Validation par le manager direct (N+1) ; si le N+1 est absent, le N+2.
+Arrêt maladie : justificatif sous 48 h ; maintien de salaire à 100 % pendant 90 jours dès 1 an d'ancienneté.
+Congé second parent : 28 jours légaux + 5 jours supplémentaires payés par l'entreprise.
+Télétravail v1 (politique 2024, ABROGÉE) : 2 jours/semaine max, indemnité 30 €/mois.
+Télétravail v2 (en vigueur au 1er septembre 2026) : 3 jours/semaine max, indemnité 50 €/mois, forfait équipement unique 300 €, jour de présence obligatoire le mardi ("mardi d'équipe"). Éligibilité après la période d'essai.
+Tickets restaurant (carte "Swile") : 10 €/jour travaillé, part employeur 60 %.
+Mutuelle : "Mutuelle Fictiva", prise en charge employeur 60 %.
+Prévoyance : "Prévoyance Fictiva".
+Grilles de salaires brut annuel :
+  G1 Junior / alternant : 32 000 – 38 000 € (alternants hors grille)
+  G2 Confirmé débutant : 38 000 – 45 000 €
+  G3 Confirmé : 45 000 – 55 000 €
+  G4 Senior : 55 000 – 68 000 €
+  G5 Lead / Manager : 68 000 – 85 000 €
+  G6 Directeur : 85 000 – 110 000 €
+  G7 Direction générale : 110 000 – 160 000 €
+Variable : G1–G3 jusqu'à 5 % ; G4–G5 jusqu'à 10 % ; G6–G7 jusqu'à 20 %. Commerciaux : plan de commissionnement spécifique.
+Intéressement : accord 2024–2026 ; participation légale.
+Entretien annuel : janvier ; point mi-année : juillet ; échelle de 1 (insuffisant) à 5 (exceptionnel). Comité de promotion en février.
+Budget formation : 1 500 € par collaborateur et par an (relevé de 1 200 € à 1 500 € au 1er janvier 2026). Demande via ValyRH au moins 30 jours avant.
+Prime de cooptation : 1 500 € brut, versée après validation de la période d'essai du candidat coopté.
+Frais : hôtel Paris max 160 €/nuit, autres villes 110 €/nuit ; repas 25 € ; train 2nde classe (1re classe autorisée si trajet > 3 h pour G5 et plus) ; notes de frais via ValyNotes sous 30 jours ; remboursement avec la paie du mois suivant.
+Sécurité IT : mots de passe ≥ 14 caractères, MFA obligatoire, VPN hors des locaux, verrouillage du poste, pas de rotation forcée sauf compromission, outils d'IA générative publics interdits pour les données clients/confidentielles (seul l'assistant interne "ValyAssist" est autorisé).
+RGPD : conservation dossier salarié 5 ans après départ ; candidatures non retenues 2 ans ; logs 12 mois.
+
+=== CLIENTS PRINCIPAUX (montants annuels) ===
+Groupe Hexalis Fictif (industrie) : 1,4 M€/an — renouvellement 30/06/2027 — KAM : Valérie Giraud
+Pharmalpes Fictif (pharma) : 1,1 M€/an — renouvellement 31/12/2026
+Banque Corvel Fictive (banque) : 0,9 M€/an — renouvellement 31/03/2027
+TransRhône Logistique Fictive : 0,75 M€/an — renouvellement 30/09/2027
+Mutuelle Arvenis Fictive : 0,6 M€/an — renouvellement 31/01/2027
+Ville de Sainte-Fictive (secteur public) : 0,3 M€/an — renouvellement 31/12/2027
+
+=== ÉVÉNEMENTS / CONFIDENTIEL ===
+CA du 24 septembre 2026 (minutes Q3) : validation du projet d'ouverture d'un bureau à Bordeaux (juin 2027, 6 recrutements), revue du plan de réorganisation, approbation du déménagement parisien.
+Plan de réorganisation (projet, confidentiel) : au 1er avril 2027, le service Marketing est rattaché à la Direction Commerciale (Stéphane Moulin) ; Céline Arnaud devient "Responsable Marketing & Growth" ; suppression envisagée de 2 postes (non nominatifs dans les communications publiques) ; création d'un pôle Data (lead pressenti : Mehdi Saidi).
+Déménagement Paris au 1er janvier 2027 (annonce publique par mémo).
+Nouvelles arrivées : Bastien Leclerc (5 octobre 2026), Yasmine Cherif (2 novembre 2026).
+
+=== ANNUAIRE (ID | Prénom Nom | Poste | Service | Site | Grade | Date d'entrée | Manager) ===
+VF-001 | Camille Durand | Présidente-Directrice Générale (CEO) | Direction Générale | Lyon | G7 | 2014-03-12 | — (Conseil d'administration)
+VF-002 | Julien Morel | Directeur Général Délégué & CTO | Direction Générale | Lyon | G7 | 2014-03-12 | VF-001
+VF-003 | Sophie Lambert | Assistante de direction | Direction Générale | Lyon | G2 | 2018-09-03 | VF-001
+VF-004 | Nadia Benali | Directrice des Ressources Humaines | RH | Lyon | G6 | 2017-01-09 | VF-001
+VF-005 | Thomas Girard | Chargé RH & Paie | RH | Lyon | G3 | 2020-02-03 | VF-004
+VF-006 | Léa Fontaine | Chargée de recrutement | RH | Paris | G3 | 2022-05-16 | VF-004
+VF-007 | Hugo Petit | Alternant RH | RH | Lyon | G1 | 2025-09-01 | VF-005
+VF-008 | Marc Lefèvre | Directeur Administratif et Financier | Finance | Lyon | G6 | 2016-04-04 | VF-001
+VF-009 | Isabelle Roux | Comptable | Finance | Lyon | G3 | 2019-11-04 | VF-008
+VF-010 | Karim Haddad | Contrôleur de gestion | Finance | Lyon | G4 | 2021-03-01 | VF-008
+VF-011 | Élodie Marchand | Responsable Juridique & DPO | Juridique & Conformité | Paris | G5 | 2019-06-17 | VF-001
+VF-012 | Antoine Leroy | Juriste | Juridique & Conformité | Paris | G3 | 2023-01-09 | VF-011
+VF-013 | Pierre Gauthier | DSI & RSSI | DSI | Lyon | G6 | 2016-10-03 | VF-002
+VF-014 | Yanis Bouzid | Administrateur systèmes | DSI | Lyon | G3 | 2020-07-06 | VF-013
+VF-015 | Chloé Mercier | Technicienne support IT | DSI | Lyon | G2 | 2023-04-03 | VF-013
+VF-016 | Samuel Nguyen | Ingénieur sécurité | DSI | Full remote (Grenoble) | G4 | 2022-10-10 | VF-013
+VF-017 | Aurélie Garnier | Directrice Ingénierie | Ingénierie | Lyon | G6 | 2015-02-02 | VF-002
+VF-018 | Maxime Chevalier | Lead Développeur Backend | Ingénierie | Lyon | G5 | 2017-05-15 | VF-017
+VF-019 | Inès Faure | Développeuse Backend | Ingénierie | Lyon | G3 | 2021-09-06 | VF-018
+VF-020 | Lucas Bernard | Développeur Backend | Ingénierie | Full remote (Nantes) | G3 | 2022-02-14 | VF-018
+VF-021 | Emma Rousseau | Développeuse Backend junior | Ingénierie | Lyon | G1 | 2025-03-03 | VF-018
+VF-022 | Romain Blanc | Lead Développeur Frontend | Ingénierie | Paris | G5 | 2018-01-08 | VF-017
+VF-023 | Manon Guerin | Développeuse Frontend | Ingénierie | Paris | G3 | 2021-06-01 | VF-022
+VF-024 | Kevin Muller | Développeur Frontend | Ingénierie | Paris | G2 | 2023-09-04 | VF-022
+VF-025 | Julie Henry | Responsable QA | Ingénierie | Lyon | G4 | 2019-03-11 | VF-017
+VF-026 | Nicolas Perrin | Ingénieur QA | Ingénierie | Lyon | G2 | 2024-01-15 | VF-025
+VF-027 | Sarah Boyer | Ingénieure DevOps | Ingénierie | Full remote (Annecy) | G4 | 2020-11-02 | VF-017
+VF-028 | Mehdi Saidi | Data Engineer | Ingénierie | Lyon | G4 | 2022-04-04 | VF-017
+VF-029 | Clara Vidal | Product Owner ValyFlow | Ingénierie | Lyon | G4 | 2020-05-04 | VF-017
+VF-030 | Benoît Colin | UX Designer | Ingénierie | Paris | G3 | 2021-10-04 | VF-029
+VF-031 | Olivier Dumas | Directeur Conseil | Conseil & Delivery | Paris | G6 | 2015-09-01 | VF-001
+VF-032 | Laura Picard | Manager Conseil (équipe Paris) | Conseil & Delivery | Paris | G5 | 2018-03-05 | VF-031
+VF-033 | Adrien Masson | Consultant senior | Conseil & Delivery | Paris | G4 | 2019-09-02 | VF-032
+VF-034 | Camille Noël | Consultante | Conseil & Delivery | Paris | G3 | 2022-01-03 | VF-032
+VF-035 | Florian Robin | Consultant | Conseil & Delivery | Paris | G3 | 2023-02-06 | VF-032
+VF-036 | Pauline Lemaire | Manager Conseil (équipe Lyon) | Conseil & Delivery | Lyon | G5 | 2017-11-06 | VF-031
+VF-037 | Damien Caron | Consultant senior | Conseil & Delivery | Lyon | G4 | 2020-01-06 | VF-036
+VF-038 | Sabrina Aubert | Consultante | Conseil & Delivery | Lyon | G3 | 2022-09-05 | VF-036
+VF-039 | Théo Renaud | Consultant junior | Conseil & Delivery | Lyon | G1 | 2025-09-01 | VF-036
+VF-040 | Fatou Diallo | Cheffe de projet | Conseil & Delivery | Lyon | G4 | 2019-04-01 | VF-031
+VF-041 | Guillaume Brun | Chef de projet | Conseil & Delivery | Paris | G4 | 2021-05-03 | VF-031
+VF-042 | Stéphane Moulin | Directeur Commercial | Commercial | Paris | G6 | 2016-06-06 | VF-001
+VF-043 | Valérie Giraud | Key Account Manager | Commercial | Paris | G5 | 2018-10-01 | VF-042
+VF-044 | Alexandre Fabre | Business Developer | Commercial | Lyon | G3 | 2022-03-07 | VF-042
+VF-045 | Marion Schmitt | Business Developer | Commercial | Paris | G3 | 2023-06-05 | VF-042
+VF-046 | Jérôme Barbier | Ingénieur avant-vente | Commercial | Lyon | G4 | 2020-09-01 | VF-042
+VF-047 | Océane Lucas | Assistante commerciale | Commercial | Paris | G2 | 2024-02-05 | VF-042
+VF-048 | Céline Arnaud | Responsable Marketing | Marketing | Paris | G5 | 2019-01-07 | VF-001
+VF-049 | Quentin Roche | Chargé de marketing digital | Marketing | Paris | G2 | 2023-03-06 | VF-048
+VF-050 | Anaïs Gaillard | Chargée de communication | Marketing | Lyon | G2 | 2024-05-13 | VF-048
+VF-051 | Patrick Michel | Responsable Services généraux | Services généraux | Lyon | G3 | 2015-06-01 | VF-008
+VF-052 | Nathalie Bonnet | Office manager Paris | Services généraux | Paris | G2 | 2020-02-17 | VF-051
+VF-053 | Bastien Leclerc | Développeur Backend | Ingénierie | Lyon | G2 | 2026-10-05 | VF-018
+VF-054 | Yasmine Cherif | Consultante | Conseil & Delivery | Paris | G3 | 2026-11-02 | VF-032
+
+Remarque : deux "Camille" (Camille Durand, CEO ; Camille Noël, consultante) — ambiguïté volontaire.
+Postes téléphoniques : Lyon 1xxx, Paris 2xxx, Full remote 3xxx (ex. VF-001 → 1001, VF-006 → 2006, VF-016 → 3016 : préfixe de site + numéro d'ID sur 3 chiffres).

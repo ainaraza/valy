@@ -1,0 +1,35 @@
+<div class="stage">
+  @for (slide of current(); track slide) {
+    <article
+      class="slide-host"
+      [attr.aria-label]="'Slide ' + (index() + 1) + ': ' + slide.title"
+      [animate.enter]="'enter-' + direction()"
+    >
+      <ng-container *ngComponentOutlet="slide.component" />
+    </article>
+  }
+</div>
+
+<mat-progress-bar mode="determinate" [value]="progress()" />
+
+<nav class="controls" aria-label="Slide navigation">
+  <button
+    mat-icon-button
+    (click)="previous()"
+    [disabled]="isFirst()"
+    aria-label="Previous slide"
+    matTooltip="Previous (←)"
+  >
+    <mat-icon>chevron_left</mat-icon>
+  </button>
+  <span class="counter" aria-live="polite">{{ index() + 1 }} / {{ slides.length }}</span>
+  <button
+    mat-icon-button
+    (click)="next()"
+    [disabled]="isLast()"
+    aria-label="Next slide"
+    matTooltip="Next (→)"
+  >
+    <mat-icon>chevron_right</mat-icon>
+  </button>
+</nav>

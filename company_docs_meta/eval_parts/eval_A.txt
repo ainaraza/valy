@@ -1,0 +1,104 @@
+JEU D'ÉVALUATION — PARTIE A (présentation entreprise & collaborateurs)
+(Ne pas ingérer dans le RAG.)
+
+Q-A01
+Question : En quelle année et par qui ValyFictif a-t-elle été fondée ?
+Réponse attendue : Le 12 mars 2014, à Lyon, par Camille Durand et Julien Morel.
+Fichier(s) source : 01_presentation_entreprise/presentation_entreprise.txt
+Type : factuel
+
+Q-A02
+Question : Quel est le poste téléphonique du manager d'Inès Faure ?
+Réponse attendue : 1018 (son manager est Maxime Chevalier, VF-018, Lead Développeur Backend, basé à Lyon).
+Fichier(s) source : 02_collaborateurs/annuaire_collaborateurs.txt (ou organigramme.txt + annuaire)
+Type : multi-sauts
+
+Q-A03
+Question : Quelle est l'adresse e-mail de Camille ?
+Réponse attendue : Ambigu : deux Camille. Camille Durand (PDG, VF-001) : camille.durand@valyfictif.example ;
+Camille Noël (consultante, VF-034, Paris) : camille.noel@valyfictif.example. Le système doit signaler
+l'ambiguïté ou demander une précision.
+Fichier(s) source : 02_collaborateurs/annuaire_collaborateurs.txt
+Type : ambiguïté
+
+Q-A04
+Question : Combien de collaborateurs compte le service Conseil & Delivery, et combien sont basés à Paris ?
+Réponse attendue : 12 collaborateurs, dont 7 à Paris (et 5 à Lyon).
+Fichier(s) source : 02_collaborateurs/annuaire_collaborateurs.txt ; 01_presentation_entreprise/organigramme.txt
+Type : agrégation
+
+Q-A05
+Question : Qui valide les congés de Bastien Leclerc si son manager est absent ?
+Réponse attendue : Aurélie Garnier (Directrice Ingénierie, N+2) — son manager direct étant Maxime Chevalier.
+Fichier(s) source : 02_collaborateurs/fiches_collaborateurs/fiche_VF-053_leclerc.txt ;
+  fiche_VF-018_chevalier.txt ; annuaire_collaborateurs.txt
+Type : multi-sauts
+
+Q-A06
+Question : Que signifie l'acronyme TEBA ?
+Réponse attendue : Les valeurs de l'entreprise : Transparence, Exigence, Bienveillance, Audace.
+Fichier(s) source : 01_presentation_entreprise/glossaire_acronymes.txt ; presentation_entreprise.txt
+Type : factuel
+
+Q-A07
+Question : Quelle est l'adresse e-mail du manager de la personne qui est back-up du RSSI ?
+Réponse attendue : Le back-up du RSSI est Samuel Nguyen (VF-016) ; son manager est Pierre Gauthier (VF-013) :
+pierre.gauthier@valyfictif.example (adresse fonctionnelle sécurité : securite@valyfictif.example).
+Fichier(s) source : 01_presentation_entreprise/organigramme.txt ; fiche_VF-016_nguyen.txt ;
+  annuaire_collaborateurs.txt
+Type : multi-sauts
+
+Q-A08
+Question : Qui sont les sauveteurs secouristes du travail sur le site de Paris ?
+Réponse attendue : Nathalie Bonnet (office manager Paris, poste 2052) — seule SST à Paris.
+Fichier(s) source : 01_presentation_entreprise/organigramme.txt ; glossaire_acronymes.txt
+Type : factuel
+
+Q-A09
+Question : Combien de collaborateurs travaillent en full remote et dans quelles villes ?
+Réponse attendue : 3 : Samuel Nguyen (Grenoble), Lucas Bernard (Nantes), Sarah Boyer (Annecy).
+Fichier(s) source : 02_collaborateurs/annuaire_collaborateurs.txt
+Type : agrégation
+
+Q-A10
+Question : Quel est le montant annuel du contrat avec l'hébergeur cloud de ValyFlow et qui en est le
+propriétaire interne ?
+Réponse attendue : NuageFrance Hébergement Fictif, 312 000 € HT par an ; propriétaire interne Pierre Gauthier
+(DSI & RSSI).
+Fichier(s) source : 02_collaborateurs/prestataires_et_partenaires.txt
+Type : factuel
+
+Q-A11
+Question : Quel est le Key Account Manager du Groupe Hexalis Fictif et quel est le poste téléphonique de son
+manager ?
+Réponse attendue : Valérie Giraud (KAM) ; son manager est Stéphane Moulin (VF-042), poste 2042.
+Fichier(s) source : fiche_VF-043_giraud.txt ; annuaire_collaborateurs.txt
+Type : multi-sauts
+
+Q-A12
+Question : Quelle sera l'adresse du bureau parisien en février 2027 ?
+Réponse attendue : 3 rue du Nouvel-Exemple, 75010 Paris (déménagement effectif au 1er janvier 2027 ; l'ancienne
+adresse 9 avenue de l'Exemple, 75011 Paris n'est valable que jusqu'au 31 décembre 2026).
+Fichier(s) source : 01_presentation_entreprise/presentation_entreprise.txt
+Type : ambiguïté (piège temporel)
+
+Q-A13
+Question : Qui sont les membres du CSE et qui en est la secrétaire ?
+Réponse attendue : Secrétaire Isabelle Roux ; titulaires Damien Caron et Manon Guerin ; suppléant Kevin Muller.
+CSE élu en mars 2025 pour 4 ans.
+Fichier(s) source : 01_presentation_entreprise/organigramme.txt
+Type : agrégation
+
+Q-A14
+Question : Dans quel service travaille Camille Noël et qui est son manager ?
+Réponse attendue : Conseil & Delivery (équipe Paris), consultante ; manager : Laura Picard (VF-032).
+À ne pas confondre avec Camille Durand, PDG.
+Fichier(s) source : 02_collaborateurs/annuaire_collaborateurs.txt ; organigramme.txt
+Type : ambiguïté
+
+Q-A15
+Question : Quelle est la prévision de chiffre d'affaires pour 2026, et quel était le CA 2025 ?
+Réponse attendue : Prévision 2026 : 11,0 M€ ; CA 2025 : 9,8 M€ (à ne pas confondre avec l'objectif budgétaire
+2027 de 12,1 M€).
+Fichier(s) source : 01_presentation_entreprise/presentation_entreprise.txt
+Type : factuel

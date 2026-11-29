@@ -1,0 +1,131 @@
+ValyFictif SAS — Budget prévisionnel 2027
+Référence : VF-FIN-BUD-2027 | Version : 0.9 (projet soumis au CA du 10/12/2026) | Date : 2026-11-20 | Propriétaire : Direction Administrative et Financière (Marc Lefèvre ; contrôle de gestion : Karim Haddad)
+Classification : Confidentiel
+
+Statut : projet de budget, établi selon le cadre approuvé par le Conseil d'administration du 24 septembre 2026
+(objectif de CA 12,1 M€, campagne d'augmentations à 3,0 %, marge d'EBITDA ≥ 10 %). Montants en M€ HT
+sauf mention contraire.
+
+============================================================
+1. HYPOTHÈSES PRINCIPALES
+============================================================
+- Chiffre d'affaires 2027 : 12,1 M€ (+10 % vs prévision 2026 de 11,0 M€).
+- Renouvellement des 6 principaux clients (5,05 M€/an en 2026) ; Pharmalpes Fictif renouvelé avec 6 % de
+  remise (1,03 M€) ; extension TransRhône module Data (+0,2 M€ en année pleine, +0,1 M€ en 2027).
+- Croissance SaaS ValyFlow : +14 % (nouveaux clients mid-market, hausse tarifaire de 3 % au 1er janvier).
+- Conseil & delivery : +4 %, dont contribution du bureau de Bordeaux de 0,25 M€ (ouverture juin 2027).
+- Effectif : 54 au 01/11/2026 → 63 au 31/12/2027 (+11 recrutements, -2 postes supprimés dans le cadre du
+  projet de réorganisation).
+- Campagne d'augmentations : 3,0 % de la masse salariale, effet 1er mars 2027.
+- Taux de charges patronales moyen : 45 %.
+- Déménagement Paris au 1er janvier 2027 (nouveau loyer 248 000 € HT HC/an, franchise de 3 mois).
+- Budget formation : 1 500 € par collaborateur et par an.
+- Taux d'impôt sur les sociétés : 25 %.
+
+============================================================
+2. CHIFFRE D'AFFAIRES
+============================================================
+  Ligne                                  | Réel 2025 | Prévision 2026 | Budget 2027 | Var. 27/26
+  ---------------------------------------+-----------+----------------+-------------+-----------
+  Licences SaaS ValyFlow (abonnements)   |   5,60    |     6,50       |    7,40     |  +13,8 %
+  Conseil & delivery                     |   4,20    |     4,50       |    4,70     |   +4,4 %
+    dont bureau de Bordeaux              |     —     |       —        |    0,25     |     —
+  ---------------------------------------+-----------+----------------+-------------+-----------
+  TOTAL CHIFFRE D'AFFAIRES               |   9,80    |    11,00       |   12,10     |  +10,0 %
+  Part SaaS                              |   57 %    |     59 %       |    61 %     |
+
+============================================================
+3. MASSE SALARIALE 2027 (construction)
+============================================================
+Base : registre des salaires 2026 (VF-PAIE-01), masse brute de base des 54 collaborateurs = 3 318 000 €.
+
+  Élément                                                         | Brut 2027 (€)
+  ----------------------------------------------------------------+--------------
+  Masse brute de base 2026 en année pleine (54 collaborateurs)     |  3 318 000
+  Campagne d'augmentations 3,0 % (effet 01/03/2027, 10 mois)       |     82 950
+  Suppression de 2 postes (effet estimé 01/06/2027, 7 mois)        |    -45 800
+  Pôle Data : 2 recrutements (avril 2027, 9 mois)                  |     81 000
+  Bureau de Bordeaux : 6 recrutements (juin 2027, 7 mois)          |    182 000
+  Autres recrutements : 3 postes (dév. backend, consultant, support)|    112 500
+  ----------------------------------------------------------------+--------------
+  Masse brute de base 2027                                         |  3 730 650
+  Variable cible et commissions (à 100 %)                          |    380 000
+  Charges patronales (45 %)                                        |  1 849 793
+  ----------------------------------------------------------------+--------------
+  Masse salariale chargée 2027                                     |  5 960 443
+  Intéressement et participation (provision)                       |    150 000
+  ----------------------------------------------------------------+--------------
+  TOTAL COÛT DU PERSONNEL 2027                                     |  6 110 443  (≈ 6,11 M€)
+
+Remarque : la revalorisation de Céline Arnaud et la promotion de Mehdi Saidi (pôle Data) sont incluses dans
+l'enveloppe de la campagne d'augmentations.
+
+============================================================
+4. COMPTE DE RÉSULTAT PRÉVISIONNEL — COMPARAISON
+============================================================
+  Ligne (M€)                                  | Réel 2025 | Prévision 2026 | Budget 2027
+  --------------------------------------------+-----------+----------------+------------
+  Chiffre d'affaires                          |   9,80    |    11,00       |   12,10
+  Coût du personnel (chargé + intéressement)  |  -5,10    |    -5,55       |   -6,11
+  Sous-traitance / freelances                 |  -0,95    |    -1,05       |   -1,10
+  Hébergement cloud & licences tierces        |  -0,88    |    -0,97       |   -1,05
+  Loyers & charges locatives                  |  -0,52    |    -0,58       |   -0,78
+  Marketing & événements                      |  -0,40    |    -0,44       |   -0,45
+  Déplacements                                |  -0,27    |    -0,29       |   -0,30
+  Formation                                   |  -0,06    |    -0,08       |   -0,10
+  Honoraires (CAC, juridique, conseil)        |  -0,20    |    -0,22       |   -0,25
+  Autres frais généraux                       |  -0,30    |    -0,33       |   -0,35
+  Coûts ponctuels (*)                         |     —     |    -0,15       |   -0,28
+  --------------------------------------------+-----------+----------------+------------
+  EBITDA                                      |   1,12    |     1,34       |    1,33
+  Marge d'EBITDA                              |  11,4 %   |    12,2 %      |   11,0 %
+  Dotations aux amortissements                |  -0,28    |    -0,29       |   -0,32
+  Résultat d'exploitation                     |   0,84    |     1,05       |    1,01
+  Impôt sur les sociétés                      |  -0,22    |    -0,26       |   -0,25
+  --------------------------------------------+-----------+----------------+------------
+  RÉSULTAT NET                                |   0,62    |     0,79       |    0,76
+
+(*) 2026 : préparation du déménagement parisien (frais non immobilisables). 2027 : ouverture Bordeaux
+    0,16 M€ (recrutement, lancement, loyers pré-ouverture) + réorganisation 0,12 M€ (indemnités,
+    accompagnement, honoraires).
+
+============================================================
+5. OUVERTURE DU BUREAU DE BORDEAUX (validée par le CA du 24/09/2026)
+============================================================
+  Poste                                          | Montant
+  -----------------------------------------------+-----------
+  Travaux d'aménagement (≈ 180 m²)               | 120 000 € (capex)
+  Mobilier et équipements informatiques          |  60 000 € (capex)
+  Frais de recrutement (cabinets, annonces)      |  70 000 € (opex ponctuel)
+  Événement de lancement & communication locale  |  30 000 € (opex ponctuel)
+  Loyers pré-ouverture et dépôt de garantie      |  40 000 € (opex ponctuel)
+  Déplacements et intégration des recrues à Lyon |  20 000 € (opex ponctuel)
+  -----------------------------------------------+-----------
+  TOTAL COÛT D'OUVERTURE                         | 340 000 € (capex 180 000 € + opex 160 000 €)
+Masse salariale Bordeaux : 182 000 € brut en 2027 (7 mois), environ 312 000 € brut en année pleine.
+Point go/no-go : CA de mars 2027.
+
+============================================================
+6. INVESTISSEMENTS (CAPEX) 2027
+============================================================
+  Investissement                                   | Montant
+  -------------------------------------------------+-----------
+  Bureau de Bordeaux (travaux, mobilier, IT)       | 0,18 M€
+  Renouvellement du parc PC (≈ 45 postes)          | 0,12 M€
+  Infrastructure sécurité (SIEM, MFA matériel)     | 0,08 M€
+  Finitions locaux Paris (3 rue du Nouvel-Exemple) | 0,05 M€
+  -------------------------------------------------+-----------
+  TOTAL CAPEX 2027                                 | 0,43 M€
+Pour mémoire : travaux et déménagement Paris 0,21 M€ engagés sur 2026.
+
+============================================================
+7. TRÉSORERIE ET RISQUES
+============================================================
+Trésorerie prévisionnelle au 31/12/2027 : 3,1 M€ (vs 2,9 M€ fin 2026).
+Principaux risques :
+  - Non-renouvellement de Pharmalpes Fictif (impact : -1,03 M€ de CA, -0,35 M€ d'EBITDA).
+  - Retard de montée en charge à Bordeaux (impact : -0,15 M€ de CA).
+  - Retard de la procédure de réorganisation (économies décalées).
+  - Concentration client : 6 clients ≈ 42 % du CA 2027.
+
+Validation : présentation au Conseil d'administration du 10 décembre 2026.

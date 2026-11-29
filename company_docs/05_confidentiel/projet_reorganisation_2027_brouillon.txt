@@ -1,0 +1,120 @@
+ValyFictif SAS — Projet de réorganisation 2027 — BROUILLON
+Référence : VF-RH-REORG-2027 | Version : 0.4 (BROUILLON — non validé) | Date : 2026-10-20 | Propriétaire : Direction des Ressources Humaines (Nadia Benali)
+Classification : Restreint
+Diffusion limitée : Camille Durand, Julien Morel, Nadia Benali, Marc Lefèvre, Stéphane Moulin
+
+*** BROUILLON — DOCUMENT DE TRAVAIL — NE PAS DIFFUSER ***
+*** Le CSE n'a pas encore été informé ni consulté. Aucune décision n'est définitive. ***
+*** Toute communication auprès des collaborateurs concernés est interdite avant l'ouverture de la procédure. ***
+
+Historique des versions :
+  0.1  2026-07-08  Nadia Benali     Première note de cadrage
+  0.2  2026-08-27  Nadia Benali     Ajout pôle Data, chiffrage
+  0.3  2026-09-15  N. Benali / M. Lefèvre  Version présentée au CA du 24/09/2026
+  0.4  2026-10-20  Nadia Benali     Intégration des remarques du CA (reclassement, calendrier CSE)
+
+============================================================
+1. CONTEXTE ET OBJECTIFS
+============================================================
+La croissance de l'activité SaaS (ValyFlow) et l'objectif de chiffre d'affaires 2027 de 12,1 M€ imposent
+de mieux aligner la génération de leads sur le cycle de vente. Aujourd'hui, le service Marketing (3 personnes,
+rattaché à la CEO) et la Direction Commerciale (6 personnes) fonctionnent avec des objectifs distincts.
+Par ailleurs, les besoins clients en analytique et en IA sur ValyFlow nécessitent une équipe Data dédiée.
+
+Objectifs :
+  - rapprocher Marketing et Commercial sous une direction unique (approche "Growth") ;
+  - créer un pôle Data pour industrialiser les offres analytiques ;
+  - rationaliser les fonctions support commercial et communication ;
+  - accompagner l'ouverture du bureau de Bordeaux (juin 2027, validée par le CA du 24/09/2026).
+
+============================================================
+2. ORGANISATION CIBLE AU 1er AVRIL 2027
+============================================================
+2.1 Direction Commerciale & Marketing (directeur : Stéphane Moulin)
+  - Le service Marketing est rattaché à la Direction Commerciale à compter du 1er avril 2027.
+  - Céline Arnaud (actuellement Responsable Marketing, G5) devient "Responsable Marketing & Growth",
+    rattachée à Stéphane Moulin (au lieu de Camille Durand). Grade inchangé (G5) ; revalorisation envisagée
+    de 72 000 € à 76 000 € brut annuel, variable cible portée à 10 % avec composante pipeline.
+  - Quentin Roche (Chargé de marketing digital) reste rattaché à Céline Arnaud.
+
+2.2 Pôle Data (nouveau, rattaché à la Direction Ingénierie — Aurélie Garnier)
+  - Lead pressenti : Mehdi Saidi (actuellement Data Engineer, G4). Promotion envisagée en G5 "Lead Data",
+    salaire envisagé 70 000 € (actuel 61 000 €).
+  - 2 recrutements : 1 Data Analyst (G3, ~48 000 €), 1 Data Scientist (G4, ~60 000 €), arrivées avril 2027.
+
+2.3 Bureau de Bordeaux (ouverture juin 2027)
+  - 6 recrutements : 2 consultants, 1 chef de projet, 2 développeurs, 1 business developer.
+  - Responsable de site : à définir (mobilité interne privilégiée ; appel à candidatures interne en janvier 2027).
+
+============================================================
+3. POSTES DONT LA SUPPRESSION EST ENVISAGÉE (2)
+============================================================
+CONFIDENTIEL — ces informations ne doivent figurer dans aucune communication publique ou interne.
+Les communications officielles mentionnent uniquement "2 postes" sans les identifier.
+
+  Poste                          | Service actuel | Site  | Titulaire actuel        | Motif envisagé
+  -------------------------------+----------------+-------+-------------------------+-------------------------------------------
+  Assistante commerciale         | Commercial     | Paris | Océane Lucas (VF-047)   | Automatisation ADV (CRM + ValyFlow),
+                                 |                |       |                         | mutualisation avec l'assistanat de direction
+  Chargée de communication       | Marketing      | Lyon  | Anaïs Gaillard (VF-050) | Communication externe confiée à une agence ;
+                                 |                |       |                         | communication interne reprise par RH / Marketing & Growth
+
+Mesures d'accompagnement envisagées (à négocier) :
+  - priorité de reclassement interne : poste d'assistante ADV au bureau de Bordeaux (proposé à Océane Lucas),
+    poste de Data Analyst junior ou de chargée de contenu Growth (proposé à Anaïs Gaillard, sous réserve de formation) ;
+  - à défaut, rupture conventionnelle collective ou licenciement pour motif économique avec indemnité
+    supra-légale de 3 mois de salaire, congé de reclassement / CSP, outplacement 6 mois ;
+  - budget formation de reconversion : 5 000 € par personne.
+
+============================================================
+4. CALENDRIER PRÉVISIONNEL
+============================================================
+  Date             | Étape
+  -----------------+------------------------------------------------------------------------
+  24/09/2026       | Revue du projet en Conseil d'administration (fait — pris acte)
+  oct.–déc. 2026   | Finalisation du dossier, analyse juridique (Élodie Marchand), chiffrage (Marc Lefèvre)
+  10/12/2026       | Intégration des coûts au budget 2027 (CA du 10 décembre)
+  12/01/2027       | Réunion extraordinaire CSE n°1 : remise de la note d'information (BDESE)
+  26/01/2027       | Réunion CSE n°2 : questions / réponses, recours éventuel à un expert
+  09/02/2027       | Réunion CSE n°3 : présentation des mesures d'accompagnement
+  au plus tard     | Avis du CSE (délai de consultation : 1 mois, porté à 2 mois en cas d'expertise)
+  12/03/2027       |
+  15/03/2027       | Entretiens individuels avec les titulaires des postes concernés
+  17/03/2027       | Annonce interne de la nouvelle organisation (mémo CEO)
+  01/04/2027       | Entrée en vigueur : rattachement Marketing → Commercial, création du pôle Data
+  avril–mai 2027   | Reclassements / procédures individuelles ; effet estimé des suppressions au 1er juin 2027
+  juin 2027        | Ouverture du bureau de Bordeaux
+
+Étapes CSE — points d'attention (Nadia Benali / Élodie Marchand) :
+  - Le CSE (secrétaire : Isabelle Roux) doit être informé AVANT toute annonce ; un défaut de consultation
+    constituerait un délit d'entrave.
+  - Kevin Muller (suppléant CSE) et les élus titulaires Damien Caron et Manon Guerin seront destinataires
+    de la note d'information ; obligation de discrétion à rappeler.
+  - Prévoir une mise à jour de la BDESE et des fiches de poste.
+
+============================================================
+5. ESTIMATION DES COÛTS ET ÉCONOMIES (exercice 2027)
+============================================================
+  Poste de coût / économie                                    | Montant estimé 2027
+  ------------------------------------------------------------+--------------------
+  Indemnités et mesures d'accompagnement (2 postes)           |   + 78 000 €
+  Outplacement et formation de reconversion                   |   + 22 000 €
+  Honoraires juridiques / expertise CSE                       |   + 20 000 €
+  Sous-total coûts ponctuels de réorganisation                |  + 120 000 €
+  Économie masse salariale (2 postes, effet 01/06/2027, 7 mois)|   - 45 800 €
+  Revalorisations (C. Arnaud, M. Saidi) sur 9 mois            |    + 9 750 €
+  Recrutements pôle Data (2 postes, 9 mois, brut)             |   + 81 000 €
+  Agence de communication externe (9 mois)                    |   + 36 000 €
+
+Économie en année pleine sur les 2 postes supprimés : 78 500 € brut (~113 800 € chargés).
+Retour sur investissement des coûts ponctuels estimé à environ 13 mois.
+
+============================================================
+6. RISQUES
+============================================================
+  - Risque social : perception négative, fuite d'information avant la consultation du CSE.
+  - Risque juridique : justification du motif économique (à sécuriser avec Élodie Marchand).
+  - Risque opérationnel : continuité de l'ADV pendant la transition (renouvellements Pharmalpes au 31/12/2026
+    et Mutuelle Arvenis au 31/01/2027).
+
+Prochaine version (0.5) attendue le 30/11/2026 après relecture juridique.

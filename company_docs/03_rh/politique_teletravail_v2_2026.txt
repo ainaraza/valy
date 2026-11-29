@@ -1,0 +1,165 @@
+ValyFictif SAS — Politique de télétravail
+Référence : VF-RH-04 | Version : 2.0 | Date : 2026-07-06 | Propriétaire : Direction des Ressources Humaines (Nadia Benali)
+Classification : Interne
+
+Date d'entrée en vigueur : 1er septembre 2026.
+Approbation : Camille Durand (Présidente), après information-consultation du CSE (avis rendu le 25 juin 2026).
+Textes de référence : articles L.1222-9 à L.1222-11 du Code du travail ; ANI du 26 novembre 2020 ; Convention collective Syntec (IDCC 1486).
+
+======================================================================
+HISTORIQUE DES VERSIONS
+======================================================================
+
+  +---------+------------+--------------------------------------------------------------+
+  | Version | Date       | Objet                                                        |
+  +---------+------------+--------------------------------------------------------------+
+  | 1.0     | 2024-01-15 | Création : 2 jours/semaine max, indemnité 30 €/mois,         |
+  |         |            | éligibilité après 6 mois d'ancienneté.                       |
+  | 2.0     | 2026-07-06 | Refonte complète, en vigueur au 1er septembre 2026 :         |
+  |         |            | 3 jours/semaine max, indemnité 50 €/mois, forfait            |
+  |         |            | équipement 300 €, « mardi d'équipe » obligatoire,            |
+  |         |            | éligibilité après la période d'essai.                        |
+  +---------+------------+--------------------------------------------------------------+
+
+La présente version 2.0 remplace et abroge intégralement la version 1.0 du 15 janvier 2024 à compter du 1er septembre 2026. Les avenants de télétravail conclus sous la version 1.0 sont automatiquement mis à jour (indemnité portée à 50 € dès la paie de septembre 2026) ; les salariés souhaitant passer à 3 jours effectuent une nouvelle demande dans ValyRH.
+
+======================================================================
+1. PRÉAMBULE ET OBJECTIFS
+======================================================================
+
+Le bilan de la politique 2024, réalisé au printemps 2026 (enquête interne, 47 répondants, et échanges avec le CSE), a fait apparaître trois attentes fortes : davantage de flexibilité, une meilleure prise en charge de l'équipement à domicile et un temps collectif clairement identifié. La version 2.0 répond à ces trois attentes.
+
+Objectifs :
+  - offrir jusqu'à 3 jours de télétravail par semaine ;
+  - garantir un temps fort collectif hebdomadaire, le « mardi d'équipe » ;
+  - mieux équiper les postes de travail à domicile ;
+  - maintenir un haut niveau de sécurité de l'information.
+
+======================================================================
+2. CHAMP D'APPLICATION
+======================================================================
+
+2.1 La politique s'applique à tous les salariés de ValyFictif SAS (CDI, CDD) rattachés aux sites de Lyon et de Paris (y compris, à compter du 1er janvier 2027, le nouveau bureau parisien du 3 rue du Nouvel-Exemple, 75010 Paris).
+
+2.2 Les salariés en télétravail complet par contrat (à ce jour : Samuel Nguyen, Lucas Bernard, Sarah Boyer) bénéficient de l'indemnité et du forfait équipement prévus aux articles 6 et 7 ; les règles de rythme (article 4) et le mardi d'équipe ne leur sont pas applicables. Ils participent physiquement au séminaire annuel et à une journée sur site par trimestre (frais de déplacement pris en charge selon la politique de frais).
+
+2.3 Alternants et stagiaires : 1 jour de télétravail par semaine maximum, avec l'accord du tuteur.
+
+======================================================================
+3. ÉLIGIBILITÉ
+======================================================================
+
+Le télétravail régulier est ouvert à tout salarié :
+  a) ayant validé sa période d'essai (4 mois pour les cadres, 2 mois pour les non-cadres, hors renouvellement) ;
+  b) dont le poste est compatible avec le travail à distance ;
+  c) disposant d'un espace de travail adapté, d'une connexion internet haut débit et d'une installation électrique conforme (attestation sur l'honneur dans ValyRH) ;
+  d) ayant transmis une attestation d'assurance habitation mentionnant le télétravail.
+
+La condition d'ancienneté de 6 mois prévue par la version précédente est supprimée.
+
+======================================================================
+4. RYTHME ET ORGANISATION
+======================================================================
+
+4.1 Nombre de jours
+Le télétravail est possible jusqu'à 3 jours par semaine maximum (pour un salarié à temps plein). Pour les temps partiels, le nombre de jours est proratisé (ex. : 80 % → 2 jours maximum).
+
+4.2 Le « mardi d'équipe »
+Le mardi est un jour de présence obligatoire sur site pour l'ensemble des collaborateurs concernés. Il est consacré en priorité aux rituels d'équipe, aux ateliers et aux échanges transverses. Les seules exceptions admises sont : congés et absences autorisées, déplacement professionnel ou mission chez un client, arrêt de travail, restrictions médicales, aménagement prévu par la médecine du travail ou au titre du handicap.
+
+4.3 Choix des jours
+Les autres jours de télétravail sont convenus avec le manager et renseignés dans ValyRH (planning hebdomadaire). Un planning flexible est possible : les jours peuvent varier d'une semaine à l'autre, à condition d'être déclarés au plus tard le vendredi précédent.
+
+4.4 Les jours de télétravail ne sont pas reportables d'une semaine sur l'autre. La demi-journée de télétravail est autorisée (comptée pour une demi-journée sur le quota hebdomadaire).
+
+4.5 Le manager peut demander une présence sur site un jour prévu en télétravail (rendez-vous client, formation, séminaire), avec un délai de prévenance de 48 heures, sauf urgence.
+
+4.6 Télétravail exceptionnel : en cas de grève des transports, d'alerte météo ou de pic de pollution, la direction peut autoriser le télétravail au-delà de 3 jours, y compris le mardi, par message sur ValyNet.
+
+======================================================================
+5. PROCÉDURE
+======================================================================
+
+  Étape 1 — Le salarié dépose sa demande dans ValyRH (formulaire « Télétravail v2 ») avec les attestations requises.
+  Étape 2 — Le manager (N+1) répond sous 10 jours ouvrés ; en cas d'absence du N+1, la demande est routée au N+2. Tout refus est motivé par écrit.
+  Étape 3 — L'équipe RH (Thomas Girard) vérifie les pièces et génère l'avenant électronique, signé dans ValyRH.
+  Étape 4 — Période d'adaptation d'1 mois, pendant laquelle chaque partie peut mettre fin au télétravail avec un préavis de 8 jours.
+  Étape 5 — Après la période d'adaptation, réversibilité possible avec un préavis d'1 mois.
+
+======================================================================
+6. INDEMNITÉ MENSUELLE DE TÉLÉTRAVAIL
+======================================================================
+
+6.1 Tout salarié bénéficiant d'un avenant de télétravail régulier perçoit une indemnité forfaitaire de 50 € par mois, quel que soit le nombre de jours télétravaillés (1, 2 ou 3 jours).
+6.2 L'indemnité est versée avec le salaire et figure sur le bulletin de paie sous la rubrique « Indemnité télétravail ». Elle est exonérée de cotisations dans les limites URSSAF.
+6.3 Elle n'est pas due pendant les absences de plus d'un mois civil complet (arrêt de travail, congé parental).
+6.4 Les titres-restaurant (Swile) restent attribués pour les jours télétravaillés, dans les mêmes conditions que sur site.
+
+======================================================================
+7. FORFAIT ÉQUIPEMENT
+======================================================================
+
+7.1 Un forfait équipement unique de 300 € est versé à chaque salarié lors de la signature de son premier avenant de télétravail v2 (ou dès l'entrée en vigueur pour les avenants v1 actifs), destiné à l'achat de mobilier ou d'accessoires ergonomiques (siège, bureau, éclairage, repose-pieds…).
+7.2 Le forfait est versé une seule fois par salarié pendant toute la durée du contrat, sur présentation d'un justificatif d'achat déposé dans ValyNotes, dans les 6 mois suivant la signature de l'avenant.
+7.3 ValyFictif continue de fournir l'ordinateur portable, un casque, un écran externe et, sur demande, un clavier et une souris ergonomiques (demande via ValyDesk).
+
+======================================================================
+8. SÉCURITÉ DE L'INFORMATION
+======================================================================
+
+  - Connexion systématique via ValyVPN ; MFA obligatoire.
+  - Verrouillage du poste à chaque absence ; filtre de confidentialité fourni pour les déplacements.
+  - Aucun outil d'IA générative public pour les données clients ou confidentielles (seul ValyAssist est autorisé).
+  - Pas de télétravail depuis un lieu public pour des activités traitant des données classifiées Confidentiel ou Restreint.
+  - Tout incident (perte de matériel, suspicion de compromission) est signalé au RSSI Pierre Gauthier dans un délai d'une heure : securite@valyfictif.example.
+
+======================================================================
+9. LIEU DE TÉLÉTRAVAIL
+======================================================================
+
+9.1 Le télétravail s'exerce au domicile principal déclaré ou dans un autre lieu situé en France métropolitaine déclaré dans ValyRH.
+9.2 Télétravail depuis l'étranger : possible jusqu'à 10 jours ouvrés par année civile, dans un pays de l'Union européenne, après accord écrit du manager, de la DRH et validation du RSSI.
+
+======================================================================
+10. TEMPS DE TRAVAIL, SANTÉ ET DÉCONNEXION
+======================================================================
+
+Les plages fixes (10h–12h et 14h–16h), les durées maximales et les repos minimaux s'appliquent. Le droit à la déconnexion (aucune obligation de réponse entre 20h et 7h30, le week-end et pendant les congés) est rappelé. Un point sur la charge de travail et les conditions de télétravail est inscrit à l'ordre du jour de l'entretien annuel.
+
+======================================================================
+11. TABLEAU COMPARATIF V1.0 / V2.0
+======================================================================
+
+  +--------------------------------+----------------------+-----------------------------+
+  | Thème                          | v1.0 (2024-01-15)    | v2.0 (au 2026-09-01)        |
+  +--------------------------------+----------------------+-----------------------------+
+  | Jours max / semaine            | 2                    | 3                           |
+  | Jour de présence obligatoire   | jour commun d'équipe | mardi (« mardi d'équipe »)  |
+  | Éligibilité                    | 6 mois d'ancienneté  | après la période d'essai    |
+  | Indemnité mensuelle            | 30 €                 | 50 €                        |
+  | Forfait équipement             | aucun                | 300 € (unique)              |
+  | Demi-journée                   | non                  | oui                         |
+  | Période d'adaptation           | 2 mois               | 1 mois                      |
+  | Télétravail depuis l'étranger  | interdit             | 10 jours/an (UE)            |
+  +--------------------------------+----------------------+-----------------------------+
+
+======================================================================
+12. FAQ
+======================================================================
+
+Q : Je télétravaillais 2 jours sous l'ancienne politique. Dois-je refaire une demande ?
+R : Non pour conserver 2 jours : votre avenant est maintenu et l'indemnité passe automatiquement à 50 €. Oui si vous souhaitez passer à 3 jours.
+
+Q : Je suis arrivé il y a 3 mois, en tant que non-cadre, et ma période d'essai est validée. Suis-je éligible ?
+R : Oui. Depuis le 1er septembre 2026, l'éligibilité est acquise dès la validation de la période d'essai.
+
+Q : Puis-je télétravailler le mardi si j'ai un rendez-vous médical ?
+R : Le mardi d'équipe est obligatoire. Posez une absence ou une demi-journée de congé ; le télétravail le mardi n'est admis que dans les cas listés à l'article 4.2 ou sur décision exceptionnelle de la direction.
+
+Q : Comment obtenir le forfait de 300 € ?
+R : Déposez votre justificatif d'achat dans ValyNotes (catégorie « Équipement télétravail ») dans les 6 mois suivant la signature de l'avenant. Le remboursement intervient avec la paie du mois suivant.
+
+Q : Combien vais-je percevoir la première année ?
+R : 50 € × 12 mois = 600 € d'indemnité, plus 300 € de forfait équipement, soit 900 € au maximum la première année.
+
+Contact : Thomas Girard (avenants, indemnité) — rh@valyfictif.example ; Nadia Benali (questions de principe).

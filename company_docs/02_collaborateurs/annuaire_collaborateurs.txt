@@ -1,0 +1,127 @@
+ValyFictif SAS — Annuaire des collaborateurs
+Référence : VF-ANN-01 | Version : 4.3 | Date : 03/11/2026 | Propriétaire : Direction des Ressources Humaines (Nadia Benali)
+Classification : Interne
+
+Situation au 1er novembre 2026, mise à jour le 3 novembre 2026 (intégration de Yasmine Cherif).
+Source : extraction du SIRH ValyRH. En cas d'écart, ValyRH fait foi.
+
+1. MODE D'EMPLOI
+----------------
+- Format des adresses e-mail : prenom.nom@valyfictif.example, en minuscules et sans accents
+  (ex. : Élodie Marchand -> elodie.marchand@valyfictif.example).
+- Postes téléphoniques internes : préfixe du site + numéro d'ID sur 3 chiffres.
+    Lyon        = 1xxx   (ex. VF-001 -> 1001)
+    Paris       = 2xxx   (ex. VF-006 -> 2006)
+    Full remote = 3xxx   (ex. VF-016 -> 3016, renvoi vers le softphone Teams)
+- Depuis l'extérieur : standard Lyon 04 00 00 10 00 / standard Paris 01 00 00 20 00, puis composer le poste.
+- Support IT : poste 1500, support@valyfictif.example ou ticket ValyDesk.
+- Toute modification (changement de poste, de manager, de site) doit être saisie dans ValyRH par la RH
+  (rh@valyfictif.example) ; l'annuaire est régénéré chaque lundi.
+- Attention aux homonymes de prénom : deux collaboratrices s'appellent Camille
+  (Camille DURAND, VF-001, Présidente-Directrice Générale ; Camille NOËL, VF-034, consultante à Paris).
+  Merci de toujours préciser le nom de famille dans les échanges.
+
+2. ANNUAIRE COMPLET (54 collaborateurs)
+---------------------------------------
++--------+-----------+-----------+--------------------------------------+------------------------+------------------------+-------------------------------------+------------+---------------------------+---------------+
+| ID     | Nom       | Prénom    | Poste                                | Service                | Site                   | E-mail                              | Poste tél. | Manager (ID)              | Date d'entrée |
++========+===========+===========+======================================+========================+========================+=====================================+============+===========================+===============+
+| VF-001 | DURAND    | Camille   | Présidente-Directrice Générale (CEO) | Direction Générale     | Lyon                   | camille.durand@valyfictif.example   | 1001       | Conseil d'administration  | 12/03/2014    |
+| VF-002 | MOREL     | Julien    | Directeur Général Délégué & CTO      | Direction Générale     | Lyon                   | julien.morel@valyfictif.example     | 1002       | Camille Durand (VF-001)   | 12/03/2014    |
+| VF-003 | LAMBERT   | Sophie    | Assistante de direction              | Direction Générale     | Lyon                   | sophie.lambert@valyfictif.example   | 1003       | Camille Durand (VF-001)   | 03/09/2018    |
+| VF-004 | BENALI    | Nadia     | Directrice des Ressources Humaines   | RH                     | Lyon                   | nadia.benali@valyfictif.example     | 1004       | Camille Durand (VF-001)   | 09/01/2017    |
+| VF-005 | GIRARD    | Thomas    | Chargé RH & Paie                     | RH                     | Lyon                   | thomas.girard@valyfictif.example    | 1005       | Nadia Benali (VF-004)     | 03/02/2020    |
+| VF-006 | FONTAINE  | Léa       | Chargée de recrutement               | RH                     | Paris                  | lea.fontaine@valyfictif.example     | 2006       | Nadia Benali (VF-004)     | 16/05/2022    |
+| VF-007 | PETIT     | Hugo      | Alternant RH                         | RH                     | Lyon                   | hugo.petit@valyfictif.example       | 1007       | Thomas Girard (VF-005)    | 01/09/2025    |
+| VF-008 | LEFÈVRE   | Marc      | Directeur Administratif et Financier | Finance                | Lyon                   | marc.lefevre@valyfictif.example     | 1008       | Camille Durand (VF-001)   | 04/04/2016    |
+| VF-009 | ROUX      | Isabelle  | Comptable                            | Finance                | Lyon                   | isabelle.roux@valyfictif.example    | 1009       | Marc Lefèvre (VF-008)     | 04/11/2019    |
+| VF-010 | HADDAD    | Karim     | Contrôleur de gestion                | Finance                | Lyon                   | karim.haddad@valyfictif.example     | 1010       | Marc Lefèvre (VF-008)     | 01/03/2021    |
+| VF-011 | MARCHAND  | Élodie    | Responsable Juridique & DPO          | Juridique & Conformité | Paris                  | elodie.marchand@valyfictif.example  | 2011       | Camille Durand (VF-001)   | 17/06/2019    |
+| VF-012 | LEROY     | Antoine   | Juriste                              | Juridique & Conformité | Paris                  | antoine.leroy@valyfictif.example    | 2012       | Élodie Marchand (VF-011)  | 09/01/2023    |
+| VF-013 | GAUTHIER  | Pierre    | DSI & RSSI                           | DSI                    | Lyon                   | pierre.gauthier@valyfictif.example  | 1013       | Julien Morel (VF-002)     | 03/10/2016    |
+| VF-014 | BOUZID    | Yanis     | Administrateur systèmes              | DSI                    | Lyon                   | yanis.bouzid@valyfictif.example     | 1014       | Pierre Gauthier (VF-013)  | 06/07/2020    |
+| VF-015 | MERCIER   | Chloé     | Technicienne support IT              | DSI                    | Lyon                   | chloe.mercier@valyfictif.example    | 1015       | Pierre Gauthier (VF-013)  | 03/04/2023    |
+| VF-016 | NGUYEN    | Samuel    | Ingénieur sécurité                   | DSI                    | Full remote (Grenoble) | samuel.nguyen@valyfictif.example    | 3016       | Pierre Gauthier (VF-013)  | 10/10/2022    |
+| VF-017 | GARNIER   | Aurélie   | Directrice Ingénierie                | Ingénierie             | Lyon                   | aurelie.garnier@valyfictif.example  | 1017       | Julien Morel (VF-002)     | 02/02/2015    |
+| VF-018 | CHEVALIER | Maxime    | Lead Développeur Backend             | Ingénierie             | Lyon                   | maxime.chevalier@valyfictif.example | 1018       | Aurélie Garnier (VF-017)  | 15/05/2017    |
+| VF-019 | FAURE     | Inès      | Développeuse Backend                 | Ingénierie             | Lyon                   | ines.faure@valyfictif.example       | 1019       | Maxime Chevalier (VF-018) | 06/09/2021    |
+| VF-020 | BERNARD   | Lucas     | Développeur Backend                  | Ingénierie             | Full remote (Nantes)   | lucas.bernard@valyfictif.example    | 3020       | Maxime Chevalier (VF-018) | 14/02/2022    |
+| VF-021 | ROUSSEAU  | Emma      | Développeuse Backend junior          | Ingénierie             | Lyon                   | emma.rousseau@valyfictif.example    | 1021       | Maxime Chevalier (VF-018) | 03/03/2025    |
+| VF-022 | BLANC     | Romain    | Lead Développeur Frontend            | Ingénierie             | Paris                  | romain.blanc@valyfictif.example     | 2022       | Aurélie Garnier (VF-017)  | 08/01/2018    |
+| VF-023 | GUERIN    | Manon     | Développeuse Frontend                | Ingénierie             | Paris                  | manon.guerin@valyfictif.example     | 2023       | Romain Blanc (VF-022)     | 01/06/2021    |
+| VF-024 | MULLER    | Kevin     | Développeur Frontend                 | Ingénierie             | Paris                  | kevin.muller@valyfictif.example     | 2024       | Romain Blanc (VF-022)     | 04/09/2023    |
+| VF-025 | HENRY     | Julie     | Responsable QA                       | Ingénierie             | Lyon                   | julie.henry@valyfictif.example      | 1025       | Aurélie Garnier (VF-017)  | 11/03/2019    |
+| VF-026 | PERRIN    | Nicolas   | Ingénieur QA                         | Ingénierie             | Lyon                   | nicolas.perrin@valyfictif.example   | 1026       | Julie Henry (VF-025)      | 15/01/2024    |
+| VF-027 | BOYER     | Sarah     | Ingénieure DevOps                    | Ingénierie             | Full remote (Annecy)   | sarah.boyer@valyfictif.example      | 3027       | Aurélie Garnier (VF-017)  | 02/11/2020    |
+| VF-028 | SAIDI     | Mehdi     | Data Engineer                        | Ingénierie             | Lyon                   | mehdi.saidi@valyfictif.example      | 1028       | Aurélie Garnier (VF-017)  | 04/04/2022    |
+| VF-029 | VIDAL     | Clara     | Product Owner ValyFlow               | Ingénierie             | Lyon                   | clara.vidal@valyfictif.example      | 1029       | Aurélie Garnier (VF-017)  | 04/05/2020    |
+| VF-030 | COLIN     | Benoît    | UX Designer                          | Ingénierie             | Paris                  | benoit.colin@valyfictif.example     | 2030       | Clara Vidal (VF-029)      | 04/10/2021    |
+| VF-031 | DUMAS     | Olivier   | Directeur Conseil                    | Conseil & Delivery     | Paris                  | olivier.dumas@valyfictif.example    | 2031       | Camille Durand (VF-001)   | 01/09/2015    |
+| VF-032 | PICARD    | Laura     | Manager Conseil (équipe Paris)       | Conseil & Delivery     | Paris                  | laura.picard@valyfictif.example     | 2032       | Olivier Dumas (VF-031)    | 05/03/2018    |
+| VF-033 | MASSON    | Adrien    | Consultant senior                    | Conseil & Delivery     | Paris                  | adrien.masson@valyfictif.example    | 2033       | Laura Picard (VF-032)     | 02/09/2019    |
+| VF-034 | NOËL      | Camille   | Consultante                          | Conseil & Delivery     | Paris                  | camille.noel@valyfictif.example     | 2034       | Laura Picard (VF-032)     | 03/01/2022    |
+| VF-035 | ROBIN     | Florian   | Consultant                           | Conseil & Delivery     | Paris                  | florian.robin@valyfictif.example    | 2035       | Laura Picard (VF-032)     | 06/02/2023    |
+| VF-036 | LEMAIRE   | Pauline   | Manager Conseil (équipe Lyon)        | Conseil & Delivery     | Lyon                   | pauline.lemaire@valyfictif.example  | 1036       | Olivier Dumas (VF-031)    | 06/11/2017    |
+| VF-037 | CARON     | Damien    | Consultant senior                    | Conseil & Delivery     | Lyon                   | damien.caron@valyfictif.example     | 1037       | Pauline Lemaire (VF-036)  | 06/01/2020    |
+| VF-038 | AUBERT    | Sabrina   | Consultante                          | Conseil & Delivery     | Lyon                   | sabrina.aubert@valyfictif.example   | 1038       | Pauline Lemaire (VF-036)  | 05/09/2022    |
+| VF-039 | RENAUD    | Théo      | Consultant junior                    | Conseil & Delivery     | Lyon                   | theo.renaud@valyfictif.example      | 1039       | Pauline Lemaire (VF-036)  | 01/09/2025    |
+| VF-040 | DIALLO    | Fatou     | Cheffe de projet                     | Conseil & Delivery     | Lyon                   | fatou.diallo@valyfictif.example     | 1040       | Olivier Dumas (VF-031)    | 01/04/2019    |
+| VF-041 | BRUN      | Guillaume | Chef de projet                       | Conseil & Delivery     | Paris                  | guillaume.brun@valyfictif.example   | 2041       | Olivier Dumas (VF-031)    | 03/05/2021    |
+| VF-042 | MOULIN    | Stéphane  | Directeur Commercial                 | Commercial             | Paris                  | stephane.moulin@valyfictif.example  | 2042       | Camille Durand (VF-001)   | 06/06/2016    |
+| VF-043 | GIRAUD    | Valérie   | Key Account Manager                  | Commercial             | Paris                  | valerie.giraud@valyfictif.example   | 2043       | Stéphane Moulin (VF-042)  | 01/10/2018    |
+| VF-044 | FABRE     | Alexandre | Business Developer                   | Commercial             | Lyon                   | alexandre.fabre@valyfictif.example  | 1044       | Stéphane Moulin (VF-042)  | 07/03/2022    |
+| VF-045 | SCHMITT   | Marion    | Business Developer                   | Commercial             | Paris                  | marion.schmitt@valyfictif.example   | 2045       | Stéphane Moulin (VF-042)  | 05/06/2023    |
+| VF-046 | BARBIER   | Jérôme    | Ingénieur avant-vente                | Commercial             | Lyon                   | jerome.barbier@valyfictif.example   | 1046       | Stéphane Moulin (VF-042)  | 01/09/2020    |
+| VF-047 | LUCAS     | Océane    | Assistante commerciale               | Commercial             | Paris                  | oceane.lucas@valyfictif.example     | 2047       | Stéphane Moulin (VF-042)  | 05/02/2024    |
+| VF-048 | ARNAUD    | Céline    | Responsable Marketing                | Marketing              | Paris                  | celine.arnaud@valyfictif.example    | 2048       | Camille Durand (VF-001)   | 07/01/2019    |
+| VF-049 | ROCHE     | Quentin   | Chargé de marketing digital          | Marketing              | Paris                  | quentin.roche@valyfictif.example    | 2049       | Céline Arnaud (VF-048)    | 06/03/2023    |
+| VF-050 | GAILLARD  | Anaïs     | Chargée de communication             | Marketing              | Lyon                   | anais.gaillard@valyfictif.example   | 1050       | Céline Arnaud (VF-048)    | 13/05/2024    |
+| VF-051 | MICHEL    | Patrick   | Responsable Services généraux        | Services généraux      | Lyon                   | patrick.michel@valyfictif.example   | 1051       | Marc Lefèvre (VF-008)     | 01/06/2015    |
+| VF-052 | BONNET    | Nathalie  | Office manager Paris                 | Services généraux      | Paris                  | nathalie.bonnet@valyfictif.example  | 2052       | Patrick Michel (VF-051)   | 17/02/2020    |
+| VF-053 | LECLERC   | Bastien   | Développeur Backend                  | Ingénierie             | Lyon                   | bastien.leclerc@valyfictif.example  | 1053       | Maxime Chevalier (VF-018) | 05/10/2026    |
+| VF-054 | CHERIF    | Yasmine   | Consultante                          | Conseil & Delivery     | Paris                  | yasmine.cherif@valyfictif.example   | 2054       | Laura Picard (VF-032)     | 02/11/2026    |
++--------+-----------+-----------+--------------------------------------+------------------------+------------------------+-------------------------------------+------------+---------------------------+---------------+
+
+Notes :
+- « Full remote » : Samuel Nguyen (Grenoble), Lucas Bernard (Nantes), Sarah Boyer (Annecy). Rattachement
+  administratif au siège de Lyon ; ils participent au « mardi d'équipe » à distance et se déplacent à Lyon
+  une fois par mois environ.
+- Camille DURAND (VF-001) rend compte au Conseil d'administration.
+- Arrivées récentes : Bastien Leclerc (VF-053) le 05/10/2026, Yasmine Cherif (VF-054) le 02/11/2026.
+
+3. EFFECTIFS PAR SERVICE
+------------------------
+| Service                  | Responsable                     | Lyon | Paris | Full remote | Total |
+|--------------------------|---------------------------------|------|-------|-------------|-------|
+| Direction Générale       | Camille Durand (VF-001)         |   3  |   0   |      0      |   3   |
+| RH                       | Nadia Benali (VF-004)           |   3  |   1   |      0      |   4   |
+| Finance                  | Marc Lefèvre (VF-008)           |   3  |   0   |      0      |   3   |
+| Juridique & Conformité   | Élodie Marchand (VF-011)        |   0  |   2   |      0      |   2   |
+| DSI                      | Pierre Gauthier (VF-013)        |   3  |   0   |      1      |   4   |
+| Ingénierie               | Aurélie Garnier (VF-017)        |   9  |   4   |      2      |  15   |
+| Conseil & Delivery       | Olivier Dumas (VF-031)          |   5  |   7   |      0      |  12   |
+| Commercial               | Stéphane Moulin (VF-042)        |   2  |   4   |      0      |   6   |
+| Marketing                | Céline Arnaud (VF-048)          |   1  |   2   |      0      |   3   |
+| Services généraux        | Patrick Michel (VF-051)         |   1  |   1   |      0      |   2   |
+|--------------------------|---------------------------------|------|-------|-------------|-------|
+| TOTAL                    |                                 |  30  |  21   |      3      |  54   |
+
+4. EFFECTIFS PAR SITE
+---------------------
+Lyon (siège, 27 rue des Exemples, 69002 Lyon) : 30 collaborateurs
+Paris (9 avenue de l'Exemple, 75011 Paris ; déménagement au 3 rue du Nouvel-Exemple, 75010 Paris
+       le 1er janvier 2027) : 21 collaborateurs
+Full remote : 3 collaborateurs (Grenoble, Nantes, Annecy)
+Total : 54 collaborateurs
+
+5. QUESTIONS FRÉQUENTES
+-----------------------
+Q : Je ne trouve pas un collègue arrivé récemment, pourquoi ?
+R : L'annuaire est régénéré chaque lundi à partir de ValyRH. Si l'arrivée date de moins d'une semaine,
+    consultez ValyNet ou contactez rh@valyfictif.example.
+
+Q : Comment joindre un collaborateur en full remote par téléphone ?
+R : Composez son poste 3xxx : l'appel est renvoyé vers son softphone Teams.
+
+Q : Qui valide mes congés si mon manager est absent ?
+R : Le N+2 (le manager de votre manager, indiqué dans la colonne « Manager » de sa propre ligne).

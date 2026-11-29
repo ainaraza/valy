@@ -1,0 +1,98 @@
+ValyFictif SAS — Synthèse des contrats clients principaux
+Référence : VF-COM-CTR-01 | Version : 4.0 | Date : 2026-10-15 | Propriétaire : Direction Commerciale (Stéphane Moulin) / Direction Financière (Marc Lefèvre)
+Classification : Confidentiel
+
+Périmètre : les 6 principaux clients de ValyFictif (contrats-cadres en vigueur au 15 octobre 2026).
+Montants annuels HT, incluant licences SaaS ValyFlow, maintenance et prestations de conseil récurrentes.
+Ne pas transmettre à l'extérieur de l'entreprise. Les conditions tarifaires sont couvertes par des clauses
+de confidentialité contractuelles.
+
+============================================================
+1. TABLEAU DE SYNTHÈSE
+============================================================
+
++---------------------------------+-------------+--------------+-----------------------+---------------------+--------+---------+
+| Client                          | Secteur     | Montant/an   | Échéance renouvellement| Account owner (KAM) | Marge  | Risque  |
++---------------------------------+-------------+--------------+-----------------------+---------------------+--------+---------+
+| Groupe Hexalis Fictif           | Industrie   | 1,40 M€      | 30/06/2027            | Valérie Giraud      | 38 %   | Moyen   |
+| Pharmalpes Fictif               | Pharma      | 1,10 M€      | 31/12/2026            | Stéphane Moulin     | 34 %   | Élevé   |
+| Banque Corvel Fictive           | Banque      | 0,90 M€      | 31/03/2027            | Valérie Giraud      | 41 %   | Moyen   |
+| TransRhône Logistique Fictive   | Logistique  | 0,75 M€      | 30/09/2027            | Alexandre Fabre     | 29 %   | Faible  |
+| Mutuelle Arvenis Fictive        | Assurance   | 0,60 M€      | 31/01/2027            | Marion Schmitt      | 36 %   | Moyen   |
+| Ville de Sainte-Fictive         | Public      | 0,30 M€      | 31/12/2027            | Alexandre Fabre     | 22 %   | Faible  |
++---------------------------------+-------------+--------------+-----------------------+---------------------+--------+---------+
+| TOTAL                           |             | 5,05 M€      |                       |                     | 35 %*  |         |
++---------------------------------+-------------+--------------+-----------------------+---------------------+--------+---------+
+* marge moyenne pondérée par le montant (marge sur coûts directs : salaires chargés des équipes affectées,
+  sous-traitance, hébergement dédié).
+
+Poids des 6 clients : 5,05 M€, soit environ 46 % du CA prévisionnel 2026 (11,0 M€).
+Premier client : Groupe Hexalis Fictif (environ 13 % du CA 2026).
+
+============================================================
+2. FICHES CONTRATS
+============================================================
+
+--- Groupe Hexalis Fictif (industrie) ---
+Montant annuel : 1,40 M€ (licences ValyFlow 0,85 M€ ; conseil & delivery 0,55 M€)
+Début de la relation : 2017 ; contrat-cadre actuel signé le 01/07/2024 pour 3 ans
+Renouvellement : 30/06/2027 (préavis de non-renouvellement : 6 mois, soit avant le 31/12/2026)
+KAM : Valérie Giraud — Responsable delivery : Fatou Diallo (Lyon)
+SLA : disponibilité 99,9 % ; incident P1 pris en charge en 30 min, résolu en 4 h ; pénalités plafonnées à 10 % de la redevance mensuelle
+Risques : appel d'offres interne envisagé par la nouvelle DSI du groupe ; dépendance forte (premier client).
+Marge : 38 %.
+
+--- Pharmalpes Fictif (pharma) ---
+Montant annuel : 1,10 M€ (licences 0,60 M€ ; conseil validation GxP 0,50 M€)
+Renouvellement : 31/12/2026 — NÉGOCIATION EN COURS
+Account owner : Stéphane Moulin — Responsable delivery : Pauline Lemaire (Lyon)
+SLA : disponibilité 99,8 % ; P1 résolu en 8 h ; exigences de validation GxP et audit annuel
+Risques : ÉLEVÉ — le client demande une remise de 12 % et un concurrent est en lice. Proposition finale
+envoyée le 2026-10-09 (remise de 6 %, engagement 3 ans). Hypothèse budget 2027 : renouvellement à 1,03 M€.
+Marge : 34 %.
+
+--- Banque Corvel Fictive (banque) ---
+Montant annuel : 0,90 M€ (licences 0,50 M€ ; conseil 0,40 M€)
+Renouvellement : 31/03/2027 (tacite reconduction 1 an sauf dénonciation 3 mois avant)
+KAM : Valérie Giraud — Responsable delivery : Guillaume Brun (Paris)
+SLA : disponibilité 99,95 % ; P1 en 2 h ; exigences DORA / audit de sécurité annuel
+Risques : incident de sécurité de juin 2026 (données du client copiées dans un outil d'IA public, information
+du client le 12/06/2026) — relation à surveiller ; audit de sécurité client prévu en février 2027.
+Marge : 41 %.
+
+--- TransRhône Logistique Fictive ---
+Montant annuel : 0,75 M€ (licences 0,45 M€ ; conseil 0,30 M€)
+Renouvellement : 30/09/2027
+Account owner : Alexandre Fabre — Responsable delivery : Damien Caron (Lyon)
+SLA : disponibilité 99,5 % ; P1 en 8 h
+Risques : faibles ; opportunité d'extension (module Data, ~0,2 M€/an) liée au futur pôle Data.
+Marge : 29 % (forte part de sous-traitance sur l'intégration WMS).
+
+--- Mutuelle Arvenis Fictive ---
+Montant annuel : 0,60 M€ (licences 0,35 M€ ; conseil 0,25 M€)
+Renouvellement : 31/01/2027
+Account owner : Marion Schmitt — Responsable delivery : Laura Picard (Paris)
+SLA : disponibilité 99,8 % ; P1 en 4 h ; hébergement des données de santé (HDS) requis
+Risques : moyen — changement de direction générale chez le client ; renouvellement attendu à périmètre constant.
+Marge : 36 %.
+
+--- Ville de Sainte-Fictive (secteur public) ---
+Montant annuel : 0,30 M€ (marché public à bons de commande, 4 ans, 2024–2027)
+Renouvellement : 31/12/2027 (nouvel appel d'offres à prévoir au S2 2027)
+Account owner : Alexandre Fabre — Responsable delivery : Adrien Masson (Paris)
+SLA : disponibilité 99,5 % ; P1 en 8 h jours ouvrés
+Risques : faible sur la durée du marché ; marge faible liée au prix contraint.
+Marge : 22 %.
+
+============================================================
+3. CALENDRIER DES RENOUVELLEMENTS (ordre chronologique)
+============================================================
+  1. Pharmalpes Fictif ............... 31/12/2026  (1,10 M€)
+  2. Mutuelle Arvenis Fictive ........ 31/01/2027  (0,60 M€)
+  3. Banque Corvel Fictive ........... 31/03/2027  (0,90 M€)
+  4. Groupe Hexalis Fictif ........... 30/06/2027  (1,40 M€)
+  5. TransRhône Logistique Fictive ... 30/09/2027  (0,75 M€)
+  6. Ville de Sainte-Fictive ......... 31/12/2027  (0,30 M€)
+Montant à renouveler d'ici fin juin 2027 : 4,00 M€ (79 % du portefeuille des 6 clients).
+
+Contacts : Stéphane Moulin (Directeur Commercial), Valérie Giraud (KAM) — revue mensuelle en comité commercial.

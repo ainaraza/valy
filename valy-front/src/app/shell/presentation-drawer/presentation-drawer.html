@@ -1,0 +1,26 @@
+<mat-toolbar class="bar">
+  <button
+    mat-button
+    class="toggle"
+    (click)="toggle()"
+    [attr.aria-expanded]="open()"
+    aria-controls="presentation-panel"
+    [matTooltip]="open() ? 'Show the website (P / Esc)' : 'Show the slides (P)'"
+  >
+    <mat-icon>slideshow</mat-icon>
+    Presentation
+    <mat-icon iconPositionEnd class="chevron">expand_more</mat-icon>
+  </button>
+  @if (status()) {
+    <span class="status">{{ status() }}</span>
+  }
+</mat-toolbar>
+
+<section
+  id="presentation-panel"
+  class="panel"
+  aria-label="Presentation"
+  [attr.inert]="open() ? null : ''"
+>
+  <ng-content />
+</section>

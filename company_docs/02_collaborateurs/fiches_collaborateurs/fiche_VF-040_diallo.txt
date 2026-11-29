@@ -1,0 +1,69 @@
+ValyFictif SAS — Fiche collaborateur : Fatou DIALLO (VF-040)
+Référence : VF-FIC-040 | Version : 1.5 | Date : 09/02/2026 | Propriétaire : Direction des Ressources Humaines
+Classification : Interne
+
+1. IDENTIFICATION PROFESSIONNELLE
+---------------------------------
+ID              : VF-040
+Nom / Prénom    : DIALLO Fatou
+Poste           : Cheffe de projet
+Service         : Conseil & Delivery
+Site            : Lyon
+Grade           : G4
+Date d'entrée   : 01/04/2019
+Manager         : Olivier Dumas (VF-031), Directeur Conseil (basé à Paris)
+E-mail          : fatou.diallo@valyfictif.example
+Poste tél.      : 1040
+Rôle transverse : Sauveteuse secouriste du travail (SST) — site de Lyon
+
+2. PARCOURS
+-----------
+Fatou a été pendant cinq ans cheffe de projet MOA dans un groupe de logistique fictif, où elle a piloté le
+déploiement d'un outil de gestion d'entrepôt. Elle rejoint ValyFictif en avril 2019 pour piloter les
+déploiements ValyFlow chez les grands comptes. Elle est rattachée directement au Directeur Conseil et non à
+une manager d'équipe conseil.
+
+3. COMPÉTENCES
+--------------
+- Pilotage de projets au forfait (planning, budget, risques, comités de pilotage).
+- Gestion de la relation client grands comptes.
+- Coordination d'équipes mixtes (conseil, développement, QA).
+- Outils : ValyFlow, suite Microsoft 365, outil de planification.
+
+4. CERTIFICATIONS
+-----------------
+- PMP — Project Management Professional (2018, renouvelée 2024).
+- SST — Sauveteur secouriste du travail (recyclage effectué en mars 2026, prochain recyclage mars 2028).
+- PRINCE2 Foundation (2016).
+
+5. LANGUES
+----------
+Français (maternelle), anglais (courant, C1), wolof (courant).
+
+6. PROJETS ET CLIENTS ASSIGNÉS
+------------------------------
+| Client                          | Projet                                       | Statut         |
+|---------------------------------|----------------------------------------------|----------------|
+| Groupe Hexalis Fictif           | Déploiement ValyFlow sur 4 usines (lot 3)    | En cours       |
+| TransRhône Logistique Fictive   | Workflow de gestion des litiges transport    | En cours       |
+| Ville de Sainte-Fictive         | Dématérialisation des demandes citoyennes    | Recette        |
+
+Sur Hexalis, Fatou travaille avec Valérie Giraud (KAM) et Maxime Chevalier (connecteur ERP).
+
+7. FORMATIONS SUIVIES
+---------------------
+- 2024 : renouvellement PMP (unités de formation continue).
+- 2025 : « Négociation et gestion des conflits client » (2 jours).
+- 2026 : recyclage SST (1 jour, mars 2026) ; « Gestion des risques projet » (2 jours, juin 2026).
+
+8. OBJECTIFS 2026
+-----------------
+1. Livrer le lot 3 Hexalis dans le budget (écart ≤ 5 %).
+2. Mise en production du workflow litiges TransRhône avant fin T4 2026.
+3. Mettre en place un modèle standard de comité de pilotage pour tous les projets conseil.
+4. Tutorat de Théo Renaud (consultant junior, équipe Lyon) sur la gestion de projet.
+
+9. BACK-UP / REMPLAÇANT
+-----------------------
+Projets : Guillaume Brun (VF-041), chef de projet à Paris.
+Rôle de SST à Lyon : Patrick Michel (VF-051) et Chloé Mercier (VF-015) assurent la continuité.

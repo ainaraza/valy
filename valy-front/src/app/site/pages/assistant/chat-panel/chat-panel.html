@@ -1,0 +1,128 @@
+<header class="panel-header">
+  <h2>Ask your documents</h2>
+  <mat-slide-toggle
+    [checked]="store.reformulateQuestion()"
+    (change)="store.reformulateQuestion.set($event.checked)"
+    matTooltip="Let the LLM rewrite the next questions into a search query before searching"
+  >
+    Reformulate
+  </mat-slide-toggle>
+  @if (store.exchanges().length > 0) {
+    <button mat-button type="button" (click)="store.clearConversation()">
+      <mat-icon>delete_sweep</mat-icon>
+      Clear
+    </button>
+  }
+</header>
+
+<div #thread class="thread" role="log" aria-live="polite" aria-label="Conversation">
+  @for (exchange of store.exchanges(); track exchange.id) {
+    @let p = exchange.pipeline;
+    @let explained = store.explainedId() === exchange.id;
+    <div class="question">
+      <div class="bubble user">{{ exchange.question }}</div>
+      <button
+        mat-button
+        type="button"
+        class="explain"
+        [class.active]="explained"
+        [attr.aria-pressed]="explained"
+        (click)="store.toggleExplain(exchange.id)"
+        matTooltip="See how this answer was built, step by step"
+      >
+        <mat-icon>{{ explained ? 'chevron_right' : 'insights' }}</mat-icon>
+        Explain
+      </button>
+    </div>
+
+    @if (p.answer(); as answer) {
+      <div class="bubble assistant">
+        <div class="markdown" [innerHTML]="answer.answer | markdown"></div>
+
+        @if (p.prompt()?.sources?.length) {
+          <div class="sources">
+            <span class="sources-title">Sources</span>
+            @for (
+              item of sortedSources(answer.answer, p.prompt()!.sources);
+              track item.source.index
+            ) {
+              <details class="source" [class.cited]="item.cited">
+                <summary>
+                  <span class="source-index">{{ item.source.index }}</span>
+                  <span class="source-name">
+                    {{ item.source.filename }}
+                    @if (item.source.heading_path) {
+                      <span class="source-section">› {{ item.source.heading_path }}</span>
+                    }
+                  </span>
+                  <span class="source-score" matTooltip="Similarity with the question"
+                    >{{ item.source.score * 100 | number: '1.0-0' }}%</span
+                  >
+                </summary>
+                <p class="source-content">{{ item.source.content }}</p>
+              </details>
+            }
+          </div>
+        }
+      </div>
+    } @else if (p.failure(); as failure) {
+      <div class="bubble assistant error">
+        <mat-icon>error_outline</mat-icon>
+        <span>{{ failure }}</span>
+      </div>
+    } @else {
+      <div class="bubble assistant thinking">
+        <mat-spinner diameter="18" />
+        <span>
+          Searching the documents…
+          @if (p.progress(); as progress) {
+            <span class="progress">{{ progress }}</span>
+          }
+        </span>
+      </div>
+    }
+  } @empty {
+    <div class="welcome">
+      <mat-icon>forum</mat-icon>
+      <p>Ask a question: the answer is built only from your uploaded documents, with sources.</p>
+      <div class="suggestions">
+        @for (suggestion of suggestions; track suggestion) {
+          <button
+            mat-stroked-button
+            type="button"
+            [disabled]="store.readyDocuments().length === 0"
+            (click)="ask(suggestion)"
+          >
+            {{ suggestion }}
+          </button>
+        }
+      </div>
+    </div>
+  }
+</div>
+
+<form class="composer" (submit)="$event.preventDefault(); send()">
+  <mat-form-field appearance="outline" subscriptSizing="dynamic">
+    <mat-label>Your question</mat-label>
+    <textarea
+      matInput
+      cdkTextareaAutosize
+      cdkAutosizeMinRows="1"
+      cdkAutosizeMaxRows="6"
+      maxlength="2000"
+      name="question"
+      [ngModel]="question()"
+      (ngModelChange)="question.set($event)"
+      (keydown)="onKeydown($event)"
+    ></textarea>
+    <mat-hint>Enter to send, Shift+Enter for a new line</mat-hint>
+  </mat-form-field>
+  <button
+    mat-fab
+    type="submit"
+    [disabled]="!question().trim() || store.asking()"
+    aria-label="Send the question"
+  >
+    <mat-icon>send</mat-icon>
+  </button>
+</form>

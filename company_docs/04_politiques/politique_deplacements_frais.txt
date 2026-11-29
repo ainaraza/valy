@@ -1,0 +1,166 @@
+ValyFictif SAS — Politique déplacements et frais professionnels
+Référence : VF-POL-04 | Version : 5.0 | Date : 5 janvier 2026 | Propriétaire : Direction Administrative et Financière — Marc Lefèvre
+Classification : Interne
+
+----------------------------------------------------------------
+1. OBJET
+----------------------------------------------------------------
+
+Cette politique définit les règles de réservation, de prise en charge et de remboursement des frais engagés par les collaborateurs pour le compte de ValyFictif SAS (missions clients, rendez-vous commerciaux, déplacements inter-sites Lyon–Paris, formations, salons). Elle vise à garantir l'équité entre collaborateurs, la maîtrise des coûts et le respect des règles URSSAF relatives aux frais professionnels.
+
+Principe général : un déplacement doit être justifié par un besoin professionnel ; la visioconférence (Teams) est privilégiée lorsqu'elle est suffisante. Les frais sont remboursés au réel, sur justificatif, dans la limite des plafonds ci-dessous.
+
+----------------------------------------------------------------
+2. AUTORISATION PRÉALABLE
+----------------------------------------------------------------
+
+   Déplacement en France, mission facturable ........ validation du chef de projet ou du manager direct (N+1)
+   Déplacement en France, non facturable ............ validation du N+1
+   Déplacement à l'étranger ......................... validation du N+1 et du directeur de service
+   Salon / événement > 2 000 € de budget total ...... validation du DAF (Marc Lefèvre)
+
+Les frais refacturables au client (missions Conseil & Delivery) doivent être rattachés au code projet dans ValyNotes.
+
+----------------------------------------------------------------
+3. RÉSERVATION — PROCÉDURE PAS À PAS
+----------------------------------------------------------------
+
+   1. Obtenez l'accord de votre N+1 (e-mail ou demande dans ValyNotes, onglet « Ordre de mission »).
+   2. Réservez transport et hôtel via la plateforme de l'agence de voyages référencée (« VoyaFictif », accessible depuis ValyNet > Outils). Les billets sont alors payés directement par l'entreprise, sans avance de frais.
+   3. Réservez au moins 14 jours à l'avance lorsque c'est possible (tarifs optimisés).
+   4. Si vous réservez hors plateforme (cas exceptionnel : urgence, indisponibilité), conservez les justificatifs et indiquez le motif dans ValyNotes.
+   5. Après le déplacement, saisissez vos frais annexes (repas, taxi, parking…) dans ValyNotes avec photo des justificatifs.
+
+----------------------------------------------------------------
+4. TRANSPORT
+----------------------------------------------------------------
+
+Art. 4.1 — Train. Le train est le mode de transport par défaut pour les trajets en France. La classe prise en charge est la 2nde classe. La 1re classe est autorisée uniquement si le trajet dure plus de 3 heures ET que le collaborateur est de grade G5 ou supérieur (G5 Lead/Manager, G6 Directeur, G7 Direction générale).
+   Exemple : un Lyon–Paris (environ 2 h) se fait en 2nde classe, quel que soit le grade.
+   Exemple : un Lyon–Bordeaux (plus de 4 h) peut se faire en 1re classe pour une manager G5, en 2nde pour un consultant G3.
+
+Art. 4.2 — Avion. Autorisé uniquement si le trajet en train dépasse 4 h 30 ou pour l'international, en classe économique.
+
+Art. 4.3 — Véhicule personnel. Sur accord préalable du N+1, remboursé selon le barème kilométrique fiscal en vigueur, sur présentation de la carte grise et d'une attestation d'assurance couvrant l'usage professionnel. Péages et parking remboursés sur justificatif.
+
+Art. 4.4 — Taxi / VTC. Autorisé entre 21 h et 6 h, en cas de transport de matériel lourd, ou d'absence de transport en commun raisonnable. Les transports en commun sont la règle en journée.
+
+Art. 4.5 — Location de voiture. Catégorie économique ou compacte ; assurance incluse dans le contrat-cadre.
+
+----------------------------------------------------------------
+5. HÉBERGEMENT
+----------------------------------------------------------------
+
+Plafonds par nuit, petit-déjeuner et taxe de séjour inclus :
+
++-------------------------------------+------------------------+
+| Lieu                                | Plafond par nuit (TTC) |
++-------------------------------------+------------------------+
+| Paris (intra-muros et petite        | 160 €                  |
+| couronne)                           |                        |
++-------------------------------------+------------------------+
+| Autres villes de France (dont Lyon, | 110 €                  |
+| Bordeaux, Nantes, Grenoble)         |                        |
++-------------------------------------+------------------------+
+| Bruxelles, Genève, Londres          | 190 €                  |
++-------------------------------------+------------------------+
+| Autres villes d'Europe              | 150 €                  |
++-------------------------------------+------------------------+
+
+Un dépassement ponctuel (salon, grand événement, indisponibilité) est possible avec l'accord écrit préalable du N+1, joint à la note de frais. Les locations de type meublé touristique sont admises si elles respectent les plafonds.
+
+----------------------------------------------------------------
+6. REPAS ET INDEMNITÉS (PER DIEM)
+----------------------------------------------------------------
+
+Les repas pris en déplacement sont remboursés au réel, sur justificatif, dans la limite des plafonds suivants :
+
++--------------------------------------+--------------+------------------------------------------+
+| Situation                            | Plafond      | Remarque                                 |
++--------------------------------------+--------------+------------------------------------------+
+| Repas en déplacement, France         | 25 € / repas | Déjeuner ou dîner ; boissons sans alcool |
++--------------------------------------+--------------+------------------------------------------+
+| Repas en déplacement, étranger (UE,  | 35 € / repas |                                          |
+| Suisse, Royaume-Uni)                 |              |                                          |
++--------------------------------------+--------------+------------------------------------------+
+| Petit-déjeuner (si non inclus dans   | 12 €         |                                          |
+| la nuitée)                           |              |                                          |
++--------------------------------------+--------------+------------------------------------------+
+| Repas d'affaires avec client ou      | 60 € /       | Nom et société des invités obligatoires ;|
+| prospect (invitation par VF)         | personne     | respect du code de conduite (VF-POL-01)  |
++--------------------------------------+--------------+------------------------------------------+
+
+Points d'attention :
+   - Le jour d'un déplacement, aucun titre-restaurant Swile n'est dû pour le repas remboursé en frais : déclarez le déplacement dans ValyRH pour éviter le cumul.
+   - Les repas pris sur le lieu habituel de travail (Lyon ou Paris) ne sont pas des frais de déplacement, même lors d'une réunion inter-équipes.
+   - Les plafonds ne sont pas des forfaits : seul le montant réel est remboursé.
+
+----------------------------------------------------------------
+7. NOTES DE FRAIS — VALYNOTES
+----------------------------------------------------------------
+
+   Outil ........................... ValyNotes (web et application mobile)
+   Délai de saisie ................. au plus tard 30 jours après la dépense
+   Justificatifs ................... photo ou PDF lisible de la facture (pas seulement le ticket de carte bancaire)
+   Validation ...................... N+1, puis contrôle par la Finance (Isabelle Roux, Comptable)
+   Remboursement ................... avec la paie du mois suivant la validation
+   Note déposée après 30 jours ..... remboursement soumis à l'accord exceptionnel du DAF ; au-delà de 90 jours, la dépense n'est plus remboursée
+   Carte d'entreprise .............. réservée aux G5 et plus et aux commerciaux ; dépenses justifiées dans ValyNotes avec le même délai de 30 jours
+
+Exemple de calendrier : une dépense du 3 octobre doit être saisie au plus tard le 2 novembre ; validée le 10 novembre, elle est remboursée avec la paie de décembre.
+
+----------------------------------------------------------------
+8. FRAIS NON REMBOURSABLES
+----------------------------------------------------------------
+
+   - Alcool, sauf repas d'affaires avec client dans la limite du plafond de 60 € par personne
+   - Minibar, room service hors repas, films et divertissements à l'hôtel
+   - Amendes, contraventions, PV de stationnement, majorations
+   - Surclassement non autorisé (1re classe hors des conditions de l'art. 4.1, classe affaires en avion)
+   - Frais liés à un accompagnant (conjoint, famille)
+   - Pourboires au-delà de 10 % de l'addition
+   - Frais de pressing, sauf déplacement de plus de 5 nuits consécutives
+   - Dépenses personnelles (cadeaux personnels, achats de vêtements, soins)
+   - Frais de bagage supplémentaire sans lien avec la mission
+   - Abonnements et dépenses de télétravail : ils sont couverts par l'indemnité télétravail (50 €/mois) et le forfait équipement unique (300 €) prévus par la politique télétravail v2, et non par les notes de frais
+
+----------------------------------------------------------------
+9. EXEMPLES CHIFFRÉS
+----------------------------------------------------------------
+
+Exemple 1 — Consultante G3 basée à Lyon, mission de 2 jours à Paris :
+   Train Lyon–Paris aller-retour 2nde classe (via VoyaFictif) ...... payé par l'entreprise
+   Hôtel 1 nuit à Paris : 172 € ......................................... remboursé 160 € (plafond), 12 € à sa charge
+   Dîner : 22,50 € ...................................................... remboursé 22,50 €
+   Déjeuner J2 : 28 € ................................................... remboursé 25 €
+   Taxi gare–hôtel à 23 h 10 : 19 € .................................... remboursé 19 € (après 21 h)
+
+Exemple 2 — Directeur G6, déplacement Paris–Nice (environ 5 h 40 en train) :
+   1re classe autorisée (trajet > 3 h et grade ≥ G5). Hôtel à Nice : plafond 110 €.
+
+Exemple 3 — Développeur G2 en full remote, venue au bureau de Lyon pour le séminaire Ingénierie :
+   Train 2nde classe, hôtel Lyon plafonné à 110 €, repas du soir 25 € maximum (si non pris en charge par le séminaire).
+
+----------------------------------------------------------------
+10. FAQ
+----------------------------------------------------------------
+
+Q : Je suis G4, mon trajet dure 3 h 30. Puis-je voyager en 1re classe ?
+R : Non. La 1re classe est réservée aux grades G5 et plus pour les trajets de plus de 3 heures.
+
+Q : J'ai oublié de saisir un repas du mois dernier, la dépense date de 40 jours.
+R : Le délai de 30 jours est dépassé : vous pouvez la saisir avec un commentaire, mais le remboursement dépend de l'accord exceptionnel du DAF.
+
+Q : Quand serai-je remboursé ?
+R : Avec la paie du mois suivant la validation de votre note dans ValyNotes.
+
+Q : L'indemnité kilométrique s'applique-t-elle pour venir au bureau le mardi d'équipe ?
+R : Non. Le trajet domicile–lieu de travail habituel n'est pas un déplacement professionnel (prise en charge de 50 % de l'abonnement de transport en commun selon la loi).
+
+Q : Puis-je me faire rembourser une bière prise seul au dîner ?
+R : Non, l'alcool n'est pas remboursé en dehors d'un repas d'affaires avec un client.
+
+Q : Le plafond hôtel à Paris change-t-il avec le déménagement du bureau au 1er janvier 2027 ?
+R : Non, le plafond de 160 € par nuit reste inchangé.
+
+Contact : questions sur les remboursements — Finance (Isabelle Roux) ; questions sur la politique — Marc Lefèvre, DAF.

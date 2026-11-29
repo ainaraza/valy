@@ -1,0 +1,125 @@
+ValyFictif SAS — Politique de télétravail
+Référence : VF-RH-04 | Version : 1.0 | Date : 2024-01-15 | Propriétaire : Direction des Ressources Humaines (Nadia Benali)
+Classification : Interne
+
+Statut : en vigueur à compter du 15 janvier 2024.
+Approbation : Camille Durand (Présidente) après information-consultation du CSE.
+Textes de référence : articles L.1222-9 à L.1222-11 du Code du travail ; Accord national interprofessionnel du 26 novembre 2020 ; Convention collective Syntec (IDCC 1486).
+
+======================================================================
+PRÉAMBULE
+======================================================================
+
+Le télétravail s'est imposé comme une modalité d'organisation du travail durablement installée chez ValyFictif. La présente politique a pour objet de fixer un cadre commun et équitable, applicable à compter du 15 janvier 2024, qui concilie l'autonomie des collaborateurs, la qualité du service rendu aux clients et la cohésion des équipes.
+
+Le télétravail repose sur le volontariat et la confiance mutuelle. Il ne constitue ni un droit acquis, ni une obligation, à l'exception des circonstances exceptionnelles (épidémie, force majeure) prévues par la loi.
+
+======================================================================
+ARTICLE 1 — DÉFINITION ET CHAMP D'APPLICATION
+======================================================================
+
+1.1 Le télétravail désigne toute forme d'organisation du travail dans laquelle un travail qui aurait pu être exécuté dans les locaux de ValyFictif est effectué par le salarié hors de ces locaux, de façon volontaire, en utilisant les technologies de l'information.
+
+1.2 La présente politique s'applique à l'ensemble des salariés en CDI et en CDD de ValyFictif SAS, rattachés aux sites de Lyon et de Paris.
+
+1.3 Les salariés dont le contrat prévoit un télétravail complet (« full remote ») relèvent de leur avenant individuel et ne sont pas concernés par les articles 3 et 4.
+
+======================================================================
+ARTICLE 2 — CONDITIONS D'ÉLIGIBILITÉ
+======================================================================
+
+Pour être éligible au télétravail régulier, le salarié doit :
+  a) justifier d'au moins 6 mois d'ancienneté dans l'entreprise ;
+  b) occuper un poste compatible avec le travail à distance (les postes d'accueil et certaines fonctions des services généraux en sont exclus) ;
+  c) disposer à son domicile d'un espace de travail adapté, d'une connexion internet haut débit et d'une installation électrique conforme (attestation sur l'honneur) ;
+  d) disposer d'une attestation d'assurance habitation couvrant l'activité de télétravail.
+
+Les alternants peuvent télétravailler au maximum 1 jour par semaine, avec l'accord de leur tuteur.
+
+======================================================================
+ARTICLE 3 — RYTHME DU TÉLÉTRAVAIL
+======================================================================
+
+3.1 Le nombre de jours de télétravail est limité à 2 jours par semaine maximum, non reportables d'une semaine sur l'autre.
+
+3.2 Les jours télétravaillés sont fixés d'un commun accord entre le salarié et son manager. Le manager veille à ce que chaque équipe soit présente sur site au moins un jour commun par semaine, choisi par l'équipe.
+
+3.3 Le télétravail par demi-journée n'est pas autorisé.
+
+3.4 Le manager peut, pour des nécessités de service (réunion client, séminaire, formation), demander au salarié de venir sur site un jour habituellement télétravaillé, en respectant un délai de prévenance de 48 heures.
+
+3.5 Télétravail occasionnel : en dehors du rythme régulier, un salarié peut demander jusqu'à 5 jours de télétravail occasionnel par an (grève des transports, intempéries, rendez-vous personnel), avec l'accord de son manager.
+
+======================================================================
+ARTICLE 4 — PROCÉDURE DE DEMANDE
+======================================================================
+
+4.1 La demande est formulée par le salarié dans le SIRH ValyRH (formulaire « Demande de télétravail »), en indiquant les jours souhaités.
+4.2 Le manager dispose de 15 jours pour répondre. Tout refus est motivé par écrit.
+4.3 L'accord fait l'objet d'un avenant ou d'une confirmation écrite dans ValyRH, comportant une période d'adaptation de 2 mois pendant laquelle chacune des parties peut mettre fin au télétravail avec un délai de prévenance de 15 jours.
+4.4 Au-delà de la période d'adaptation, la réversibilité reste possible à l'initiative de chacune des parties moyennant un délai de prévenance d'1 mois.
+
+======================================================================
+ARTICLE 5 — INDEMNITÉ DE TÉLÉTRAVAIL
+======================================================================
+
+5.1 Pour couvrir les frais engagés à domicile (électricité, chauffage, connexion internet), ValyFictif verse une indemnité forfaitaire de télétravail de 30 € par mois aux salariés bénéficiant d'un télétravail régulier.
+
+5.2 L'indemnité est versée mensuellement avec le salaire, y compris pendant les mois de congés, dès lors que l'avenant de télétravail est actif. Elle est exonérée de cotisations sociales dans les limites fixées par l'URSSAF.
+
+5.3 Aucune indemnité n'est versée au titre du télétravail occasionnel.
+
+======================================================================
+ARTICLE 6 — ÉQUIPEMENT
+======================================================================
+
+6.1 ValyFictif fournit l'ordinateur portable, un casque audio et, sur demande, un écran supplémentaire. Ce matériel reste la propriété de l'entreprise.
+
+6.2 Le mobilier (bureau, siège) reste à la charge du salarié. Les services généraux peuvent prêter un siège ergonomique sur prescription du médecin du travail.
+
+6.3 En cas de panne, le salarié ouvre un ticket ValyDesk. Si la panne ne peut être résolue à distance, il revient travailler sur site.
+
+======================================================================
+ARTICLE 7 — SÉCURITÉ ET PROTECTION DES DONNÉES
+======================================================================
+
+7.1 La connexion au système d'information se fait exclusivement via le VPN ValyVPN.
+7.2 Le salarié veille à la confidentialité des données : écran non visible par des tiers, poste verrouillé en cas d'absence, aucun document confidentiel imprimé à domicile.
+7.3 Le télétravail depuis un lieu public (café, espace de coworking non référencé) n'est pas autorisé pour les activités traitant des données clients.
+7.4 Tout incident de sécurité est signalé sans délai au RSSI (securite@valyfictif.example).
+
+======================================================================
+ARTICLE 8 — TEMPS DE TRAVAIL ET DÉCONNEXION
+======================================================================
+
+Le salarié en télétravail est soumis aux mêmes règles de durée du travail que sur site : respect des plages fixes de 10h à 12h et de 14h à 16h, durées maximales et repos minimaux. Le droit à la déconnexion s'applique pleinement.
+
+======================================================================
+ARTICLE 9 — LIEU DU TÉLÉTRAVAIL
+======================================================================
+
+Le télétravail s'exerce au domicile déclaré du salarié. Tout autre lieu (résidence secondaire, domicile d'un proche en France métropolitaine) doit être déclaré au préalable au manager et à l'équipe RH. Le télétravail depuis l'étranger n'est pas autorisé.
+
+======================================================================
+ARTICLE 10 — ACCIDENT
+======================================================================
+
+Un accident survenu sur le lieu du télétravail pendant les heures de travail est présumé être un accident du travail. Il doit être déclaré à l'équipe RH dans les 24 heures.
+
+======================================================================
+FAQ
+======================================================================
+
+Q : Combien de jours puis-je télétravailler par semaine ?
+R : 2 jours maximum par semaine, en jours entiers.
+
+Q : Quel est le montant de l'indemnité ?
+R : 30 € par mois, versés avec le salaire.
+
+Q : À partir de quand puis-je demander le télétravail ?
+R : Après 6 mois d'ancienneté.
+
+Q : Mon employeur me fournit-il un bureau ou un siège ?
+R : Non, seuls l'ordinateur, le casque et éventuellement un écran sont fournis.
+
+Contact : rh@valyfictif.example

@@ -1,0 +1,187 @@
+ValyFictif SAS — Politique de sécurité des systèmes d'information (PSSI)
+Référence : VF-POL-02 | Version : 4.1 | Date : 1er septembre 2026 | Propriétaire : DSI — Pierre Gauthier, DSI & RSSI
+Classification : Interne
+Validée par : Julien Morel, Directeur Général Délégué & CTO
+
+----------------------------------------------------------------
+1. OBJET ET PÉRIMÈTRE
+----------------------------------------------------------------
+
+La présente politique fixe les règles de sécurité applicables à tout utilisateur du système d'information (SI) de ValyFictif SAS : collaborateurs, alternants, stagiaires, prestataires disposant d'un compte. Elle couvre les postes de travail, smartphones, comptes Microsoft 365 / Teams, la plateforme ValyFlow (environnements de développement, recette et production), ainsi que les outils internes ValyRH, ValyNotes, ValyDesk, ValyPass, ValyNet et ValyVPN.
+
+Elle s'appuie sur les recommandations de l'ANSSI (guide d'hygiène informatique), la norme ISO/IEC 27001 (certification visée pour 2027) et l'article 32 du RGPD.
+
+Contacts :
+   RSSI ............................ Pierre Gauthier — securite@valyfictif.example
+   Ingénieur sécurité .............. Samuel Nguyen (full remote, Grenoble) — poste 3016
+   Support IT ...................... ValyDesk ou support@valyfictif.example — poste 1500
+   Astreinte sécurité (hors heures)  numéro affiché sur ValyNet > Sécurité > Astreinte
+
+----------------------------------------------------------------
+2. AUTHENTIFICATION ET MOTS DE PASSE
+----------------------------------------------------------------
+
+Art. 2.1 — Longueur minimale. Tout mot de passe doit comporter au moins 14 caractères. Les phrases de passe (ex. quatre mots sans lien + un chiffre) sont recommandées.
+
+Art. 2.2 — Unicité. Un mot de passe ne doit jamais être réutilisé entre deux services, ni entre un usage professionnel et personnel.
+
+Art. 2.3 — Pas de rotation forcée. Conformément aux recommandations actuelles, ValyFictif n'impose pas de changement périodique des mots de passe. Un changement immédiat est en revanche obligatoire en cas de compromission avérée ou suspectée (phishing, fuite publique, partage accidentel).
+
+Art. 2.4 — Gestionnaire de mots de passe. Le stockage des mots de passe professionnels se fait exclusivement dans ValyPass. Sont interdits : fichiers texte ou tableurs, post-it, enregistrement dans le navigateur, carnet papier. Le mot de passe maître de ValyPass doit être une phrase de passe d'au moins 20 caractères ; il n'est connu que de vous et ne peut pas être réinitialisé par le support sans vérification d'identité en visio.
+
+Art. 2.5 — Authentification multifacteur (MFA). La MFA est obligatoire pour tous les comptes : Microsoft 365, ValyVPN, ValyPass, ValyRH, ValyNotes, consoles d'administration cloud et accès production ValyFlow. Méthodes autorisées : application d'authentification (Microsoft Authenticator) ou clé de sécurité FIDO2 (obligatoire pour les administrateurs). Le SMS n'est accepté qu'en secours temporaire (7 jours maximum).
+
+Art. 2.6 — Partage. Les identifiants sont strictement personnels. Les comptes partagés (ex. compte de démonstration ValyFlow) sont stockés dans un coffre partagé ValyPass, jamais transmis par e-mail ou Teams.
+
+----------------------------------------------------------------
+3. POSTES DE TRAVAIL ET APPAREILS MOBILES
+----------------------------------------------------------------
+
+Art. 3.1 — Matériel. Seuls les ordinateurs fournis et gérés par la DSI peuvent accéder au SI. Ils sont chiffrés (BitLocker / FileVault), équipés de l'EDR de l'entreprise et mis à jour automatiquement. Il est interdit de désactiver ces protections.
+
+Art. 3.2 — Verrouillage. Le poste doit être verrouillé à chaque fois que vous le quittez, même brièvement (Windows + L / Ctrl + Cmd + Q). Un verrouillage automatique intervient après 5 minutes d'inactivité.
+
+Art. 3.3 — Droits d'administration. Les utilisateurs ne disposent pas des droits administrateur. L'installation d'un logiciel se demande via ValyDesk (catalogue de logiciels pré-approuvés disponible en libre-service).
+
+Art. 3.4 — Smartphones. L'accès à la messagerie et à Teams depuis un smartphone personnel (BYOD) est possible uniquement via l'application gérée (conteneur Intune), avec code de verrouillage de 6 chiffres minimum ou biométrie. La DSI peut effacer à distance le conteneur professionnel, jamais vos données personnelles.
+
+Art. 3.5 — Perte ou vol. Toute perte ou vol d'un appareil (ordinateur, smartphone, clé de sécurité, badge) est un incident de sécurité à signaler au RSSI dans l'heure (voir section 7). Un dépôt de plainte est ensuite requis pour un vol.
+
+Art. 3.6 — Déplacements. En train ou dans les lieux publics, utilisez le filtre de confidentialité fourni ; ne laissez jamais votre ordinateur sans surveillance (y compris dans le coffre d'une voiture visible).
+
+----------------------------------------------------------------
+4. ACCÈS DISTANT ET RÉSEAUX
+----------------------------------------------------------------
+
+Art. 4.1 — ValyVPN. Hors des locaux de Lyon et Paris (domicile, client, hôtel, train), la connexion au SI interne se fait obligatoirement via ValyVPN, activé avec MFA. Le VPN est configuré en mode « always-on » sur les postes gérés : ne le désactivez pas.
+
+Art. 4.2 — Wi-Fi publics. Autorisés uniquement avec ValyVPN actif. Le partage de connexion de votre smartphone professionnel est préférable.
+
+Art. 4.3 — Télétravail. En télétravail (jusqu'à 3 jours par semaine selon la politique télétravail v2 en vigueur depuis le 1er septembre 2026), le poste ne doit être utilisé que par vous ; le Wi-Fi domestique doit être protégé par WPA2 ou WPA3 et un mot de passe non trivial.
+
+Art. 4.4 — Réseau invité. Les visiteurs utilisent exclusivement le Wi-Fi « VF-Invités », isolé du réseau interne. Ne branchez jamais l'équipement d'un tiers sur le réseau filaire.
+
+----------------------------------------------------------------
+5. SUPPORTS AMOVIBLES (USB) ET ÉCHANGES DE FICHIERS
+----------------------------------------------------------------
+
+Art. 5.1 — Les ports USB de stockage sont bloqués par défaut sur les postes gérés. Claviers, souris, casques et clés FIDO2 restent fonctionnels.
+
+Art. 5.2 — Exception : une clé USB chiffrée fournie par la DSI peut être attribuée sur demande motivée via ValyDesk, validée par le manager et le RSSI. Elle est nominative et doit être restituée en fin de besoin.
+
+Art. 5.3 — Il est interdit de brancher une clé USB trouvée ou remise par un tiers (salon, client, courrier). Remettez-la au support IT.
+
+Art. 5.4 — Les échanges de fichiers avec l'extérieur se font via le partage SharePoint/OneDrive de l'entreprise (lien nominatif, expiration 30 jours maximum) ou l'espace d'échange prévu au contrat client. Les services de transfert grand public (WeTransfer, Google Drive personnel, etc.) sont interdits pour les données Interne, Confidentiel et Restreint.
+
+----------------------------------------------------------------
+6. CLASSIFICATION DE L'INFORMATION ET RÈGLES DE MANIPULATION
+----------------------------------------------------------------
+
+Chaque document doit porter sa classification dans son en-tête ou son pied de page. À défaut, il est considéré comme « Interne ». Le propriétaire du document (son auteur ou le responsable du service) choisit le niveau.
+
+Définitions :
+   Public : information destinée à être diffusée hors de l'entreprise (site web, plaquette, offres d'emploi publiées).
+   Interne : information destinée aux collaborateurs, dont la divulgation aurait un impact limité (procédures, organigramme, politiques internes).
+   Confidentiel : information dont la divulgation causerait un préjudice significatif (contrats et tarifs clients, code source, données personnelles RH, comptes non publiés).
+   Restreint : information hautement sensible réservée à une liste nominative (PV du Conseil d'administration, projets de réorganisation, salaires individuels, données de santé, enquêtes internes, secrets d'authentification de production).
+
+Règles de manipulation :
+
++-------------------+-------------+--------------------+------------------------+----------------------------+
+| Règle             | Public      | Interne            | Confidentiel           | Restreint                  |
++-------------------+-------------+--------------------+------------------------+----------------------------+
+| Destinataires     | Tous        | Collaborateurs et  | Personnes ayant besoin | Liste nominative définie   |
+|                   |             | prestataires sous  | d'en connaître (NDA    | par le propriétaire        |
+|                   |             | contrat            | pour les tiers)        |                            |
++-------------------+-------------+--------------------+------------------------+----------------------------+
+| Stockage          | Libre       | SharePoint / Teams | SharePoint, espace à   | Espace dédié chiffré,      |
+|                   |             | de l'entreprise    | accès restreint        | accès journalisé           |
++-------------------+-------------+--------------------+------------------------+----------------------------+
+| Envoi e-mail      | Libre       | Interne libre ;    | Lien SharePoint        | Lien nominatif + chiffre-  |
+| externe           |             | externe si besoin  | nominatif ; pas de     | ment ; accord du           |
+|                   |             |                    | pièce jointe en clair  | propriétaire requis        |
++-------------------+-------------+--------------------+------------------------+----------------------------+
+| Impression        | Libre       | Libre              | Impression sécurisée   | Impression déconseillée ;  |
+|                   |             |                    | (badge) ; ramasser     | sinon badge + destruction  |
+|                   |             |                    | immédiatement          | en broyeur                 |
++-------------------+-------------+--------------------+------------------------+----------------------------+
+| IA générative     | Tout outil  | ValyAssist         | ValyAssist uniquement  | Interdit (y compris        |
+|                   |             | recommandé         |                        | ValyAssist), sauf accord   |
+|                   |             |                    |                        | du RSSI                    |
++-------------------+-------------+--------------------+------------------------+----------------------------+
+| Destruction       | Libre       | Corbeille papier   | Bac de destruction     | Broyeur (niveau P-4 min.)  |
+|                   |             | recyclage          | sécurisée              | ou bac sécurisé scellé     |
++-------------------+-------------+--------------------+------------------------+----------------------------+
+
+----------------------------------------------------------------
+7. BUREAU PROPRE ET ÉCRAN VIDE (CLEAN DESK)
+----------------------------------------------------------------
+
+   - En fin de journée, aucun document Confidentiel ou Restreint ne doit rester sur le bureau ; utilisez les caissons fermant à clé.
+   - Les tableaux blancs et paperboards sont effacés après chaque réunion.
+   - Les documents imprimés sont récupérés immédiatement (impression sécurisée par badge à Lyon et Paris).
+   - Aucun mot de passe ne doit être affiché ou noté à proximité du poste.
+   - Les postes en flex office (Paris) sont libérés et nettoyés chaque soir.
+   - Des contrôles « clean desk » inopinés sont réalisés chaque trimestre par la DSI et les Services généraux ; les résultats agrégés (non nominatifs) sont publiés sur ValyNet.
+
+----------------------------------------------------------------
+8. SIGNALEMENT DES INCIDENTS DE SÉCURITÉ
+----------------------------------------------------------------
+
+Tout incident de sécurité, avéré ou suspecté, doit être signalé au RSSI dans un délai maximal d'1 HEURE après sa découverte.
+
+Exemples d'incidents : clic sur un lien de phishing ou saisie d'identifiants sur un faux site ; perte ou vol d'un appareil ; envoi d'un document à un mauvais destinataire ; comportement anormal du poste (rançongiciel, pop-ups, lenteurs soudaines) ; accès non autorisé constaté ; donnée client collée dans un outil d'IA public.
+
+Procédure pas à pas :
+   1. Ne paniquez pas et n'essayez pas de « réparer » vous-même. Ne supprimez rien.
+   2. Si un poste semble infecté : débranchez le câble réseau / coupez le Wi-Fi, mais n'éteignez pas l'ordinateur.
+   3. Signalez dans l'heure : e-mail à securite@valyfictif.example (depuis un autre appareil si besoin) ET ticket ValyDesk catégorie « Incident sécurité » ; en dehors des heures ouvrées, appelez l'astreinte sécurité.
+   4. Indiquez : date et heure, nature de l'incident, appareils et données concernés, actions déjà faites.
+   5. Le RSSI qualifie l'incident. S'il implique des données personnelles, il informe immédiatement la DPO (Élodie Marchand — dpo@valyfictif.example), qui apprécie la nécessité d'une notification à la CNIL sous 72 heures (voir VF-POL-03).
+   6. Suivez les instructions de l'équipe sécurité ; un retour d'expérience est réalisé pour tout incident significatif.
+
+Signaler rapidement une erreur n'est jamais sanctionné. Dissimuler un incident l'est.
+
+Phishing : utilisez le bouton « Signaler le phishing » dans Outlook. Des campagnes de simulation sont menées 4 fois par an.
+
+----------------------------------------------------------------
+9. JOURNALISATION ET CONTRÔLES
+----------------------------------------------------------------
+
+Les accès au SI sont journalisés à des fins de sécurité. Les journaux (logs) sont conservés 12 mois, conformément au registre des traitements. Leur consultation est réservée à la DSI dans le cadre défini par la charte VF-POL-07, après information du CSE.
+
+----------------------------------------------------------------
+10. ARRIVÉES, MOBILITÉS ET DÉPARTS
+----------------------------------------------------------------
+
+   - Arrivée : création des comptes à J-2 par la DSI sur demande RH dans ValyRH ; enrôlement MFA et ValyPass le premier jour avec le support IT.
+   - Mobilité : revue des droits sous 5 jours ouvrés par le nouveau manager.
+   - Départ : désactivation des comptes le dernier jour à 18h00 ; restitution du matériel aux Services généraux (Lyon : Patrick Michel ; Paris : Nathalie Bonnet).
+   - Revue des habilitations : semestrielle (avril et octobre) pour les accès production et données Restreintes.
+
+----------------------------------------------------------------
+11. SANCTIONS
+----------------------------------------------------------------
+
+Le non-respect de la présente politique peut entraîner : la suspension temporaire des accès par la DSI à titre conservatoire, et des sanctions disciplinaires prévues au règlement intérieur, proportionnées à la gravité (de l'avertissement au licenciement pour faute grave), sans préjudice d'éventuelles poursuites (articles 323-1 et suivants du Code pénal). Exemples de manquements graves : désactivation de l'EDR ou du VPN, partage de ses identifiants, exfiltration de données Confidentielles, dissimulation volontaire d'un incident.
+
+----------------------------------------------------------------
+12. FAQ
+----------------------------------------------------------------
+
+Q : Dois-je changer mon mot de passe tous les 90 jours ?
+R : Non. Il n'y a pas de rotation forcée. Vous ne le changez qu'en cas de compromission ou de suspicion.
+
+Q : Mon mot de passe de 12 caractères très complexe est-il conforme ?
+R : Non. Le minimum est de 14 caractères.
+
+Q : Je travaille depuis le café en bas du bureau de Paris. Ai-je besoin du VPN ?
+R : Oui. ValyVPN est obligatoire dès que vous êtes hors des locaux.
+
+Q : Un client me remet une clé USB avec ses spécifications.
+R : Ne la branchez pas. Demandez un dépôt sur l'espace d'échange sécurisé ou remettez la clé au support IT pour analyse.
+
+Q : J'ai envoyé par erreur un fichier de paie à un collègue non habilité il y a 30 minutes.
+R : C'est un incident de sécurité impliquant des données personnelles : signalez-le immédiatement au RSSI (securite@valyfictif.example), avant l'expiration du délai d'1 heure.
+
+Historique : 3.0 (janvier 2024) ; 4.0 (mars 2025, suppression de la rotation forcée, passage à 14 caractères) ; 4.1 (septembre 2026, alignement télétravail v2 et IA générative).

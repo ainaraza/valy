@@ -1,0 +1,121 @@
+ValyFictif SAS — Checklist de départ (offboarding) d'un collaborateur
+Référence : VF-RH-07 | Version : 1.5 | Date : 2026-04-14 | Propriétaire : Direction des Ressources Humaines (Thomas Girard) — validation DSI (Pierre Gauthier)
+Classification : Interne
+
+Usage : à ouvrir dans ValyRH (module « Départs ») dès que la date de départ est connue. Chaque tâche est assignée à son responsable. La checklist est clôturée par l'équipe RH après l'envoi du solde de tout compte.
+
+======================================================================
+1. TYPES DE DÉPART ET POINTS D'ATTENTION
+======================================================================
+
+1.1 Démission
+  - Lettre de démission remise en main propre contre décharge ou envoyée par LRAR (ou e-mail à rh@valyfictif.example avec accusé de réception RH).
+  - Préavis (convention Syntec) :
+      +----------------------------------------+-------------------+
+      | Catégorie                              | Préavis démission |
+      +----------------------------------------+-------------------+
+      | Non-cadres (ETAM) positions 1.1 à 2.3  | 1 mois            |
+      | Non-cadres (ETAM) positions 3.1 à 3.3  | 2 mois            |
+      | Cadres                                 | 3 mois            |
+      +----------------------------------------+-------------------+
+  - Dispense de préavis possible à la demande du salarié, sur accord écrit de la DRH (le préavis non effectué n'est alors pas rémunéré).
+  - Pendant le préavis, le salarié peut s'absenter 2 heures par jour pour rechercher un emploi (Syntec), dans la limite de 50 heures par mois.
+
+1.2 Rupture conventionnelle
+  - Au moins un entretien préalable (assistance possible par un salarié ou un élu du CSE).
+  - Signature de la convention, délai de rétractation de 15 jours calendaires, puis demande d'homologation à la DREETS (instruction 15 jours ouvrables).
+  - Indemnité au moins égale à l'indemnité légale ou conventionnelle de licenciement (la plus favorable).
+  - Interlocutrice : Nadia Benali (DRH).
+
+1.3 Licenciement
+  - Procédure conduite exclusivement par la DRH, avec la Direction Juridique (Élodie Marchand) : convocation à entretien préalable, entretien, notification (délais légaux).
+  - Préavis Syntec : 1 à 2 mois pour les ETAM selon ancienneté/position, 3 mois pour les cadres ; indemnité conventionnelle Syntec si plus de 8 mois d'ancienneté (hors faute grave ou lourde).
+  - Information strictement confidentielle : le manager ne communique pas avant la notification.
+
+1.4 Fin de période d'essai, fin de CDD, départ à la retraite
+  - Délais de prévenance légaux de fin de période d'essai ; fin de CDD : indemnité de précarité de 10 % sauf exceptions ; retraite : indemnité de départ selon Syntec.
+
+======================================================================
+2. CHECKLIST CHRONOLOGIQUE
+======================================================================
+
+DÈS L'ANNONCE DU DÉPART
+  [ ] Enregistrement du départ, du motif et de la date de fin de contrat dans ValyRH ... Thomas Girard
+  [ ] Confirmation écrite au salarié (date de fin, préavis, solde de congés) ......... Thomas Girard
+  [ ] Plan de passation (dossiers, clients, documentation, accès partagés) ............ Manager
+  [ ] Information de l'équipe et, si besoin, des clients (formulation validée RH) ..... Manager
+  [ ] Planification de l'entretien de départ (« exit interview ») .................... Léa Fontaine
+  [ ] Pose des congés restants pendant le préavis (accord manager) ou indemnisation .... Manager / Thomas Girard
+
+J-15
+  [ ] Ticket ValyDesk « Départ » ouvert avec la date et l'heure de fin ................ Manager
+  [ ] Revue des droits d'accès et des comptes partagés (transfert de propriété des
+      fichiers, canaux Teams, coffres ValyPass partagés) ............................. Yanis Bouzid
+  [ ] Liste du matériel à restituer éditée depuis l'inventaire DSI ..................... Chloé Mercier
+  [ ] Dernières notes de frais à saisir dans ValyNotes (au plus tard J-5) ............. Salarié
+
+DERNIER JOUR (J0)
+  [ ] Restitution du matériel : ordinateur portable, chargeur, écran, casque, téléphone
+      professionnel, clé de sécurité MFA, carte de stationnement le cas échéant ....... Chloé Mercier
+  [ ] Restitution du badge d'accès et des clés ......................................... Patrick Michel (Lyon) / Nathalie Bonnet (Paris)
+  [ ] Restitution de la carte carburant / carte de paiement d'entreprise s'il y a lieu Marc Lefèvre (DAF)
+  [ ] Révocation des accès à 18h00 au plus tard : compte Microsoft 365, ValyVPN,
+      ValyPass, ValyFlow (production et recette), ValyNotes, accès clients ........... Yanis Bouzid
+  [ ] Désactivation du badge dans le système de contrôle d'accès ...................... Patrick Michel / Nathalie Bonnet
+  [ ] Message d'absence automatique et redirection de la boîte mail vers le manager
+      (30 jours) ........................................................................ Yanis Bouzid
+  [ ] Rappel au salarié de ses obligations de confidentialité et, le cas échéant, de
+      la clause de non-sollicitation / non-concurrence (levée ou maintien notifié) .... Nadia Benali
+  [ ] Entretien de départ réalisé, synthèse anonymisée transmise à la DRH ............. Léa Fontaine
+
+APRÈS LE DÉPART
+  [ ] Solde de tout compte, certificat de travail et attestation France Travail remis
+      ou envoyés le dernier jour (ou au plus tard avec la dernière paie) .............. Thomas Girard
+  [ ] Calcul : salaire du mois, indemnité compensatrice de congés payés (CP, jours
+      d'ancienneté et RTT non pris selon les règles), indemnités de rupture,
+      prorata du variable si prévu, régularisation tickets restaurant .................. Thomas Girard
+  [ ] Information portabilité Mutuelle Fictiva / Prévoyance Fictiva (jusqu'à 12 mois) . Thomas Girard
+  [ ] Récapitulatif de l'épargne salariale (intéressement, participation, PEE) ........ Thomas Girard
+  [ ] BSPCE : notification des BSPCE acquis et du délai d'exercice de 90 jours ........ Nadia Benali
+  [ ] Mise à jour de l'organigramme et de l'annuaire ValyRH ............................ Hugo Petit
+  [ ] J+90 : suppression de la boîte mail (après archivage légal) ...................... Yanis Bouzid
+  [ ] Vérification qu'aucun accès résiduel n'existe (revue trimestrielle des comptes) . Samuel Nguyen
+
+Le salarié dispose de 6 mois à compter de la signature du reçu pour solde de tout compte pour le dénoncer.
+
+======================================================================
+3. MATÉRIEL NON RESTITUÉ
+======================================================================
+
+Tout matériel non restitué à J0 fait l'objet d'une relance écrite par la DSI. Après 15 jours, la DSI bloque le matériel à distance et en informe le RSSI. La perte ou le vol de matériel contenant des données doit être déclaré au RSSI sous 1 heure (securite@valyfictif.example) et peut constituer une violation de données à notifier par la DPO.
+
+======================================================================
+4. CONSERVATION DES DONNÉES (RGPD)
+======================================================================
+
+  +--------------------------------------------+---------------------------------------------+
+  | Donnée                                     | Durée de conservation                       |
+  +--------------------------------------------+---------------------------------------------+
+  | Dossier salarié (contrat, avenants,        | 5 ans après le départ, puis suppression     |
+  |   entretiens, documents administratifs)    |   ou anonymisation                          |
+  | Bulletins de paie (double employeur)       | 5 ans (archivage paie du prestataire)       |
+  | Logs de connexion et journaux techniques   | 12 mois                                     |
+  | Boîte mail                                 | Redirection 30 jours, suppression à J+90    |
+  | Synthèse d'entretien de départ             | Anonymisée, conservée à des fins            |
+  |                                            |   statistiques                              |
+  +--------------------------------------------+---------------------------------------------+
+
+L'ancien salarié peut exercer ses droits (accès, rectification, effacement dans les limites légales) auprès de la DPO, Élodie Marchand : dpo@valyfictif.example.
+
+======================================================================
+5. FAQ
+======================================================================
+
+Q : Mes RTT non pris sont-ils payés à mon départ ?
+R : Les RTT de l'année en cours non pris au départ sont indemnisés au prorata de la période travaillée ; les CP et jours d'ancienneté acquis non pris font l'objet d'une indemnité compensatrice.
+
+Q : Puis-je garder mon ordinateur portable ?
+R : Non. Le matériel doit être restitué. Un rachat peut être proposé pour du matériel amorti, après effacement sécurisé par la DSI et accord du DSI.
+
+Q : Mes accès sont-ils coupés dès l'annonce de ma démission ?
+R : Non, ils sont maintenus jusqu'au dernier jour, sauf décision contraire du RSSI (accès à des données sensibles, départ chez un concurrent). En cas de licenciement, la révocation peut être immédiate.

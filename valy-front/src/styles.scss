@@ -1,0 +1,37 @@
+// Global theme, shared by the shell, the presentation and the site.
+// Learn more at https://material.angular.dev/guide/theming
+@use '@angular/material' as mat;
+
+html {
+  height: 100%;
+  // Height of the shell's top bar (presentation toggle).
+  --shell-bar-height: 48px;
+  // Keep in-page anchors from scrolling under the fixed top bar.
+  scroll-padding-top: var(--shell-bar-height);
+
+  @include mat.theme(
+    (
+      color: (
+        primary: mat.$azure-palette,
+        tertiary: mat.$blue-palette,
+      ),
+      typography: Roboto,
+      density: 0,
+    )
+  );
+}
+
+body {
+  // `light`, `dark`, or `light dark` to follow the system setting.
+  color-scheme: light;
+  background-color: var(--mat-sys-surface);
+  color: var(--mat-sys-on-surface);
+  font: var(--mat-sys-body-medium);
+  margin: 0;
+  height: 100%;
+}
+
+// Detailed mode of a document: a dialog docked on the right of the page.
+.inspector-panel .mat-mdc-dialog-surface {
+  border-radius: 16px 0 0 16px;
+}

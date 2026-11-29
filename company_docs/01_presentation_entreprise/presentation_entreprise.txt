@@ -1,0 +1,227 @@
+ValyFictif SAS — Présentation de l'entreprise
+Référence : VF-PRE-01 | Version : 3.2 | Date : 15/11/2026 | Propriétaire : Direction Générale (Camille Durand) / Marketing (Céline Arnaud)
+Classification : Interne
+
+Document d'accueil destiné aux nouveaux collaborateurs et aux partenaires sous NDA. Il remplace la version 3.1
+du 2 février 2026. Les montants des contrats clients n'y figurent pas : ils relèvent de la Direction Commerciale.
+
+
+1. QUI SOMMES-NOUS ?
+====================
+
+ValyFictif SAS est un éditeur de logiciel B2B doublé d'une activité de conseil IT. Nous aidons les
+entreprises de taille intermédiaire, les grands groupes et les acteurs publics à automatiser et à fiabiliser
+leurs processus métiers : validation de commandes, gestion des sinistres, circuits d'approbation, onboarding
+de fournisseurs, conformité réglementaire, etc.
+
+Notre produit phare, ValyFlow, est une plateforme SaaS d'orchestration de workflows métiers. Autour de ce
+produit, notre équipe Conseil & Delivery accompagne les clients sur le cadrage, l'intégration avec leur
+système d'information, la conduite du changement et l'exploitation.
+
+Fiche d'identité
+  Raison sociale         : ValyFictif SAS
+  Date de création       : 12 mars 2014
+  Fondateurs             : Camille Durand (Présidente-Directrice Générale) et Julien Morel (Directeur Général Délégué & CTO)
+  SIREN (fictif)         : 000 123 456
+  Capital social         : 250 000 €
+  Siège social           : 27 rue des Exemples, 69002 Lyon
+  Bureau de Paris        : 9 avenue de l'Exemple, 75011 Paris (jusqu'au 31 décembre 2026)
+                           puis 3 rue du Nouvel-Exemple, 75010 Paris (à compter du 1er janvier 2027)
+  Convention collective  : Syntec (IDCC 1486)
+  Standard Lyon          : 04 00 00 10 00
+  Standard Paris         : 01 00 00 20 00
+  Site intranet          : ValyNet
+
+
+2. NOTRE MISSION
+================
+
+« Rendre les processus métiers simples, traçables et fiables, pour que les équipes se concentrent sur ce
+qui a de la valeur. »
+
+Concrètement, nous nous engageons à :
+  - livrer une plateforme utilisable par les équipes métier sans dépendre en permanence de l'IT ;
+  - garantir la traçabilité complète de chaque décision (journal d'audit, horodatage, versionnage) ;
+  - héberger les données de nos clients en France et respecter strictement le RGPD ;
+  - accompagner nos clients dans la durée plutôt que de vendre des licences « sur étagère ».
+
+
+3. NOS VALEURS : TEBA
+=====================
+
+Nos quatre valeurs ont été formalisées lors du séminaire d'Annecy en 2017 et réaffirmées en 2024. On les
+désigne en interne par l'acronyme TEBA.
+
+  T — Transparence : on partage l'information, y compris les mauvaises nouvelles, tôt et clairement.
+      Exemple : les résultats financiers trimestriels sont présentés à tous lors du « Valy Live ».
+  E — Exigence : on vise la qualité, on mesure, on s'améliore. Un ticket client critique est pris en
+      charge en moins de 2 heures ouvrées.
+  B — Bienveillance : on se respecte, on s'entraide, on donne du feedback constructif. Le droit à
+      l'erreur est réel ; la négligence répétée ne l'est pas.
+  A — Audace : on ose proposer, expérimenter et sortir du cadre. Chaque trimestre, un « Prix Audace »
+      récompense une initiative interne.
+
+Les valeurs TEBA sont l'un des critères de l'entretien annuel (janvier) et du point mi-année (juillet).
+
+
+4. HISTORIQUE (2014 → 2026)
+===========================
+
+| Année | Événement marquant                                                                         |
+|-------|---------------------------------------------------------------------------------------------|
+| 2014  | 12 mars : création de ValyFictif SAS à Lyon par Camille Durand et Julien Morel.             |
+|       | Premières missions de conseil en automatisation de processus.                               |
+| 2015  | Arrivée d'Aurélie Garnier (février) et d'Olivier Dumas (septembre). Début du développement  |
+|       | d'un moteur de workflows interne, futur ValyFlow.                                           |
+| 2016  | Structuration : arrivée de Marc Lefèvre (DAF), Stéphane Moulin (Directeur Commercial) et    |
+|       | Pierre Gauthier (DSI & RSSI). Ouverture d'un premier bureau partagé à Paris.                |
+| 2017  | Lancement commercial de ValyFlow 1.0 (version installée chez le client). Arrivée de Nadia   |
+|       | Benali, première DRH. Formalisation des valeurs TEBA.                                       |
+| 2018  | Signature du contrat avec le Groupe Hexalis Fictif, premier grand compte industriel.        |
+|       | Installation au 9 avenue de l'Exemple, 75011 Paris.                                         |
+| 2019  | ValyFlow 2.0 passe en mode SaaS. Création du service Juridique & Conformité (Élodie         |
+|       | Marchand, DPO). Création du service Marketing (Céline Arnaud).                              |
+| 2020  | Crise sanitaire : bascule en télétravail généralisé, maintien de l'activité. Premiers       |
+|       | collaborateurs en full remote.                                                              |
+| 2021  | Levée de fonds auprès d'Alpin Capital Fictif (entrée au capital à hauteur de 22 %).         |
+|       | Mise en place du pool BSPCE salariés (8 %).                                                 |
+| 2022  | Franchissement du cap des 40 collaborateurs. Lancement de ValyFlow 3.0 (éditeur visuel      |
+|       | no-code). Signature avec Banque Corvel Fictive.                                             |
+| 2023  | Obtention d'un audit de sécurité externe sans écart majeur. Nouveaux clients publics         |
+|       | (Ville de Sainte-Fictive).                                                                  |
+| 2024  | Première politique de télétravail formalisée (v1, aujourd'hui abrogée). Accord              |
+|       | d'intéressement 2024–2026. Lancement de l'assistant interne ValyAssist.                     |
+| 2025  | Élection du CSE en mars (mandat de 4 ans). Chiffre d'affaires de 9,8 M€, résultat net de    |
+|       | 0,62 M€. ValyFlow 4.0 avec connecteurs IA.                                                  |
+| 2026  | 1er janvier : budget formation porté à 1 500 € par collaborateur. 1er septembre : entrée en |
+|       | vigueur de la politique de télétravail v2. 24 septembre : le Conseil d'administration       |
+|       | approuve le déménagement du bureau parisien au 1er janvier 2027. Effectif de 54 personnes   |
+|       | au 1er novembre 2026.                                                                       |
+
+Perspectives 2027 (communiquées en interne) : emménagement dans les nouveaux locaux parisiens
+(3 rue du Nouvel-Exemple, 75010 Paris) au 1er janvier 2027 et poursuite de la croissance avec un objectif
+budgétaire de chiffre d'affaires de 12,1 M€.
+
+
+5. GOUVERNANCE ET ACTIONNARIAT
+==============================
+
+Actionnariat :
+  - Camille Durand ................ 38 %
+  - Julien Morel .................. 32 %
+  - Alpin Capital Fictif .......... 22 %
+  - Pool BSPCE salariés ...........  8 %
+
+Conseil d'administration :
+  - Camille Durand, présidente
+  - Julien Morel
+  - Bertrand Vasseur (représentant d'Alpin Capital Fictif)
+  - Hélène Corbin (administratrice indépendante)
+  Marc Lefèvre (DAF) assiste aux séances en qualité de secrétaire de séance.
+
+Le Conseil se réunit au minimum une fois par trimestre. Le Comité de direction (CODIR) se réunit chaque
+lundi à 9h30 (Lyon, avec visioconférence vers Paris).
+
+
+6. NOS SITES
+============
+
+6.1 Lyon — siège social
+  Adresse      : 27 rue des Exemples, 69002 Lyon
+  Effectif     : 30 collaborateurs
+  Standard     : 04 00 00 10 00
+  Services     : Direction Générale, RH, Finance, DSI, la majorité de l'Ingénierie, Conseil (équipe Lyon),
+                 une partie du Commercial, Services généraux.
+  Accès        : badge nominatif, ouverture 7h30–20h00.
+
+6.2 Paris
+  Adresse actuelle : 9 avenue de l'Exemple, 75011 Paris
+  Nouvelle adresse : 3 rue du Nouvel-Exemple, 75010 Paris, à compter du 1er janvier 2027
+  Effectif         : 21 collaborateurs
+  Standard         : 01 00 00 20 00
+  Services         : Juridique & Conformité, Commercial (majorité), Marketing (majorité), Conseil (équipe
+                     Paris), Ingénierie frontend et UX, recrutement.
+  Office manager   : Nathalie Bonnet
+
+6.3 Full remote
+  3 collaborateurs (Grenoble, Nantes, Annecy), rattachés administrativement au siège de Lyon.
+
+
+7. CHIFFRES CLÉS
+================
+
+| Indicateur                                  | Valeur                       |
+|---------------------------------------------|------------------------------|
+| Effectif au 1er novembre 2026               | 54 collaborateurs            |
+| Répartition par site                        | Lyon 30 / Paris 21 / remote 3 |
+| Chiffre d'affaires 2025                     | 9,8 M€                       |
+| Résultat net 2025                           | 0,62 M€                      |
+| Prévision de chiffre d'affaires 2026        | 11,0 M€                      |
+| Objectif de chiffre d'affaires 2027 (budget)| 12,1 M€                      |
+| Capital social                              | 250 000 €                    |
+| Part du CA réalisée par ValyFlow (SaaS)     | environ 60 %                 |
+| Part du CA réalisée par le Conseil          | environ 40 %                 |
+| Nombre d'organisations utilisatrices        | environ 45                   |
+| Ancienneté moyenne                          | 4,9 ans                      |
+
+Attention : ne pas confondre la prévision 2026 (11,0 M€) avec l'objectif budgétaire 2027 (12,1 M€).
+
+
+8. LE PRODUIT VALYFLOW
+======================
+
+ValyFlow est une plateforme SaaS d'orchestration de workflows métiers. Version courante : ValyFlow 4.2
+(octobre 2026). Product Owner : Clara Vidal. Direction de l'Ingénierie : Aurélie Garnier.
+
+Principaux modules :
+  - Studio : éditeur visuel no-code de processus (glisser-déposer, conditions, délais, escalades).
+  - Engine : moteur d'exécution des workflows, haute disponibilité, journal d'audit horodaté.
+  - Connect : connecteurs vers ERP, CRM, GED, messagerie et API REST.
+  - Insight : tableaux de bord et indicateurs de performance des processus.
+  - Assist : suggestions de routage et extraction de données de documents par IA (option).
+
+Caractéristiques :
+  - Hébergement en France, chez un hébergeur cloud certifié (voir prestataires).
+  - Authentification unique (SSO) et MFA.
+  - Disponibilité contractuelle : 99,9 %.
+  - Cycle de publication : une version mineure toutes les 6 semaines.
+
+Feuille de route 2027 (indicative) : module de simulation de processus, renforcement des fonctions
+d'analyse de données (en lien avec le futur pôle Data), marketplace de modèles de workflows.
+
+
+9. NOS CLIENTS
+==============
+
+Nous servons environ 45 organisations, principalement en France. Les secteurs représentés :
+
+  - Industrie : par exemple le Groupe Hexalis Fictif, notre premier grand compte (depuis 2018).
+  - Pharmaceutique : Pharmalpes Fictif.
+  - Banque : Banque Corvel Fictive.
+  - Logistique et transport : TransRhône Logistique Fictive.
+  - Assurance / mutuelles : Mutuelle Arvenis Fictive.
+  - Secteur public : Ville de Sainte-Fictive.
+
+Chaque grand compte dispose d'un interlocuteur commercial (Key Account Manager) et d'un chef de projet ou
+manager conseil référent. Les montants contractuels et les dates de renouvellement sont suivis par la
+Direction Commerciale (Stéphane Moulin) et ne sont pas diffusés dans ce document.
+
+
+10. FAQ — NOUVEAUX ARRIVANTS
+============================
+
+Q : Qui a fondé ValyFictif ?
+R : Camille Durand et Julien Morel, le 12 mars 2014, à Lyon.
+
+Q : Que signifie TEBA ?
+R : Transparence, Exigence, Bienveillance, Audace — nos quatre valeurs.
+
+Q : Le bureau de Paris déménage-t-il ?
+R : Oui. À compter du 1er janvier 2027, le bureau parisien sera situé 3 rue du Nouvel-Exemple, 75010 Paris.
+    Jusqu'au 31 décembre 2026, l'adresse reste le 9 avenue de l'Exemple, 75011 Paris.
+
+Q : Combien sommes-nous ?
+R : 54 collaborateurs au 1er novembre 2026 : 30 à Lyon, 21 à Paris et 3 en full remote.
+
+Q : Où trouver l'organigramme et l'annuaire ?
+R : Sur ValyNet, rubrique « Entreprise » (documents VF-ORG-01 et VF-ANN-01).

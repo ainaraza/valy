@@ -1,0 +1,212 @@
+<header class="header">
+  <div class="heading">
+    <span class="eyebrow">Detailed mode · document</span>
+    <h2>{{ pipeline.document()?.filename ?? 'Document' }}</h2>
+  </div>
+  <button mat-icon-button mat-dialog-close type="button" aria-label="Close">
+    <mat-icon>close</mat-icon>
+  </button>
+</header>
+
+<div class="content">
+  @if (pipeline.loading()) {
+    <mat-progress-bar mode="indeterminate" />
+  } @else if (pipeline.loadError()) {
+    <p class="error">{{ pipeline.loadError() }}</p>
+    <button mat-stroked-button type="button" (click)="pipeline.load()">Retry</button>
+  } @else {
+    @if (
+      pipeline.document()?.status === 'pending' || pipeline.document()?.status === 'processing'
+    ) {
+      <p class="notice">
+        <mat-icon>info</mat-icon>
+        This document is being processed automatically: the steps can be run once it is done.
+      </p>
+    }
+
+    <site-pipeline-steps
+      [steps]="pipeline.steps()"
+      [busy]="pipeline.busy()"
+      [viewer]="viewer"
+      [(selected)]="selectedStep"
+      (run)="run($event)"
+      (runRemaining)="runRemaining()"
+    />
+  }
+</div>
+
+<ng-template #viewer let-key>
+  @switch (key) {
+    @case ('upload') {
+      @if (pipeline.document(); as doc) {
+        <dl class="facts">
+          <dt>File</dt>
+          <dd>{{ doc.filename }}</dd>
+          <dt>Type</dt>
+          <dd>{{ doc.content_type }}</dd>
+          <dt>Size</dt>
+          <dd>{{ formatBytes(doc.size_bytes) }}</dd>
+          <dt>Uploaded</dt>
+          <dd>{{ doc.created_at | date: 'medium' }}</dd>
+          <dt>Status</dt>
+          <dd>{{ doc.status }}</dd>
+          <dt>Id</dt>
+          <dd>
+            <code>{{ doc.id }}</code>
+          </dd>
+        </dl>
+      }
+    }
+
+    @case ('convert') {
+      @if (pipeline.convert(); as convert) {
+        <div class="viewer-toolbar">
+          <mat-button-toggle-group
+            hideSingleSelectionIndicator
+            [value]="markdownView()"
+            (change)="markdownView.set($event.value)"
+            aria-label="Markdown view"
+          >
+            <mat-button-toggle value="rendered">Rendered</mat-button-toggle>
+            <mat-button-toggle value="raw">Raw Markdown</mat-button-toggle>
+          </mat-button-toggle-group>
+        </div>
+        @if (markdownView() === 'raw') {
+          <pre class="scroll raw">{{ convert.markdown }}</pre>
+        } @else {
+          <div class="scroll markdown" [innerHTML]="convert.markdown | markdown"></div>
+        }
+      }
+    }
+
+    @case ('chunk') {
+      @if (pipeline.chunk(); as chunk) {
+        <div class="split">
+          <ol class="item-list" aria-label="Chunks">
+            @for (item of chunk.chunks; track item.chunk_index) {
+              <li>
+                <button
+                  type="button"
+                  [class.active]="chunkIndex() === item.chunk_index"
+                  (click)="chunkIndex.set(item.chunk_index)"
+                >
+                  <span class="item-index">#{{ item.chunk_index }}</span>
+                  <span class="item-title">{{ item.heading_path || '(no heading)' }}</span>
+                  <span class="item-meta">{{ item.token_count }} tok</span>
+                  <span class="token-bar">
+                    <span [style.width.%]="tokenRatio(item.token_count, chunk.chunk_size)"></span>
+                  </span>
+                </button>
+              </li>
+            }
+          </ol>
+
+          @if (chunk.chunks[chunkIndex()]; as selected) {
+            <div class="detail">
+              <h3>Chunk #{{ selected.chunk_index }}</h3>
+              <p class="meta">
+                {{ selected.token_count }} / {{ chunk.chunk_size }} tokens
+                @if (selected.heading_path) {
+                  · {{ selected.heading_path }}
+                }
+              </p>
+              <pre class="scroll raw">{{ selected.content }}</pre>
+            </div>
+          }
+        </div>
+      }
+    }
+
+    @case ('embed') {
+      @if (pipeline.embed(); as embed) {
+        <p class="meta">
+          Model <strong>{{ embed.model }}</strong> · {{ embed.dimensions }} dimensions. Select a
+          chunk to see its full vector.
+        </p>
+        <div class="split">
+          <ol class="item-list" aria-label="Vectors">
+            @for (item of embed.vectors; track item.chunk_index) {
+              <li>
+                <button
+                  type="button"
+                  [class.active]="vectorIndex() === item.chunk_index"
+                  (click)="selectVector(item.chunk_index)"
+                >
+                  <span class="item-index">#{{ item.chunk_index }}</span>
+                  <code class="item-title">[{{ formatValues(item.preview) }}, …]</code>
+                  <span class="item-meta">‖v‖ {{ item.norm | number: '1.3-3' }}</span>
+                </button>
+              </li>
+            }
+          </ol>
+
+          <div class="detail">
+            @if (vectorLoading()) {
+              <mat-spinner diameter="24" />
+            } @else if (vectorError()) {
+              <p class="error">{{ vectorError() }}</p>
+            } @else if (vector(); as v) {
+              <h3>Vector of chunk #{{ v.chunk_index }}</h3>
+              <p class="meta">
+                {{ v.dimensions }} dimensions · norm {{ v.norm | number: '1.4-4' }}
+                (OpenAI vectors are normalised: cosine = dot product)
+              </p>
+              <site-vector-heatmap [values]="v.values" />
+              <div class="values">
+                <code
+                  >[{{ formatValues(showAllValues() ? v.values : v.values.slice(0, 24))
+                  }}{{ showAllValues() ? '' : ', …' }}]</code
+                >
+                <button mat-button type="button" (click)="showAllValues.set(!showAllValues())">
+                  {{ showAllValues() ? 'Show less' : 'Show the ' + v.dimensions + ' values' }}
+                </button>
+              </div>
+              <details>
+                <summary>Text that was embedded (headings + content)</summary>
+                <pre class="scroll raw">{{ v.embedded_text }}</pre>
+              </details>
+            } @else {
+              <p class="meta">No vector selected.</p>
+            }
+          </div>
+        </div>
+      }
+    }
+
+    @case ('store') {
+      @if (pipeline.store(); as store) {
+        <h3>SQL (abbreviated)</h3>
+        <pre class="raw sql">{{ store.sql }}</pre>
+        <h3>Rows of "{{ store.table }}"</h3>
+        <div class="table-scroll">
+          <table>
+            <thead>
+              <tr>
+                <th>id</th>
+                <th>chunk_index</th>
+                <th>heading_path</th>
+                <th>token_count</th>
+                <th>embedding</th>
+              </tr>
+            </thead>
+            <tbody>
+              @for (row of store.rows; track row.id) {
+                <tr>
+                  <td>
+                    <code [title]="row.id">{{ row.id.slice(0, 8) }}…</code>
+                  </td>
+                  <td>{{ row.chunk_index }}</td>
+                  <td>{{ row.heading_path }}</td>
+                  <td>{{ row.token_count }}</td>
+                  <td>
+                    <code>[{{ formatValues(row.embedding_preview) }}, …]</code>
+                  </td>
+                </tr>
+              }
+            </tbody>
+          </table>
+        </div>
+      }
+    }
+  }
+</ng-template>

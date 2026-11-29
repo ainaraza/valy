@@ -1,0 +1,75 @@
+ValyFictif SAS — Fiche collaborateur : Camille DURAND (VF-001)
+Référence : VF-FIC-001 | Version : 2.0 | Date : 15/01/2026 | Propriétaire : Direction des Ressources Humaines
+Classification : Interne
+
+ATTENTION HOMONYMIE : cette fiche concerne Camille DURAND, Présidente-Directrice Générale.
+Ne pas confondre avec Camille NOËL (VF-034), consultante à Paris.
+
+1. IDENTIFICATION PROFESSIONNELLE
+---------------------------------
+ID               : VF-001
+Nom              : DURAND
+Prénom           : Camille
+Poste            : Présidente-Directrice Générale (CEO)
+Service          : Direction Générale
+Site             : Lyon (siège)
+Grade            : G7
+Date d'entrée    : 12/03/2014 (cofondatrice)
+Rattachement     : Conseil d'administration (dont elle assure la présidence)
+E-mail           : camille.durand@valyfictif.example
+Poste tél.       : 1001
+Assistante       : Sophie Lambert (VF-003), poste 1003
+
+2. PARCOURS
+-----------
+Camille Durand a cofondé ValyFictif avec Julien Morel le 12 mars 2014 à Lyon. Avant la création de
+l'entreprise, elle a exercé douze ans dans le conseil en organisation (fictif : cabinet Orgaconseil
+Fictif), où elle dirigeait une practice « transformation des processus » pour l'industrie et la banque.
+Diplômée d'une école de commerce lyonnaise et titulaire d'un master en systèmes d'information.
+
+Chez ValyFictif, elle a porté successivement :
+  - 2014–2016 : la direction commerciale et le conseil, en direct auprès des premiers clients ;
+  - 2017–2020 : la structuration de l'entreprise (création des fonctions RH, finance, juridique) ;
+  - 2021 : la levée de fonds auprès d'Alpin Capital Fictif ;
+  - depuis 2022 : la stratégie de croissance et la gouvernance.
+
+3. PÉRIMÈTRE ET RESPONSABILITÉS
+-------------------------------
+- Présidence du Conseil d'administration et du CODIR (lundi 9h30).
+- Managers en rattachement direct : Julien Morel, Nadia Benali, Marc Lefèvre, Élodie Marchand,
+  Olivier Dumas, Stéphane Moulin, Céline Arnaud, ainsi que Sophie Lambert.
+- Relation avec les actionnaires et les partenaires financiers.
+- Sponsor exécutif des grands comptes stratégiques (notamment Groupe Hexalis Fictif, avec Valérie Giraud).
+- Sponsor du projet de déménagement du bureau de Paris (1er janvier 2027).
+
+4. COMPÉTENCES CLÉS
+-------------------
+| Domaine                          | Niveau (1–5) |
+|----------------------------------|--------------|
+| Stratégie et pilotage            |      5       |
+| Négociation grands comptes       |      5       |
+| Finance d'entreprise             |      4       |
+| Conduite du changement           |      5       |
+| Connaissance produit ValyFlow    |      4       |
+
+5. LANGUES
+----------
+Français (langue maternelle), anglais (courant, C1), italien (intermédiaire, B1).
+
+6. CERTIFICATIONS ET FORMATIONS
+-------------------------------
+- Programme « Administrateur de sociétés » (organisme fictif Institut Gouvernance Fictif), 2022.
+- Formation « Leadership et égalité professionnelle », 2024.
+- Formation « Prévention du harcèlement — rôle du dirigeant », novembre 2025.
+
+7. OBJECTIFS 2026
+-----------------
+1. Atteindre la prévision de chiffre d'affaires 2026 de 11,0 M€.
+2. Réussir le déménagement du bureau parisien au 1er janvier 2027 sans interruption de service.
+3. Préparer le budget 2027 (objectif de CA : 12,1 M€) et le présenter au Conseil d'administration.
+4. Déployer la politique de télétravail v2 et en mesurer l'adoption (enquête interne en décembre 2026).
+
+8. BACK-UP / REMPLAÇANT
+-----------------------
+En cas d'absence : Julien Morel (VF-002), Directeur Général Délégué, dispose d'une délégation de pouvoirs
+générale. Pour les validations RH (congés des N-1), Julien Morel valide en tant que suppléant.

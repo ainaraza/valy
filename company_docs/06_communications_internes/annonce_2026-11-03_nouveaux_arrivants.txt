@@ -1,0 +1,45 @@
+ValyFictif SAS — Annonce : bienvenue à nos nouveaux arrivants
+Référence : VF-COM-ANN-2026-07 | Version : 1.0 | Date : 2026-11-03 | Propriétaire : Ressources Humaines (Léa Fontaine, Chargée de recrutement)
+Classification : Interne
+
+À : l'ensemble des collaborateurs
+Objet : bienvenue à Bastien et Yasmine !
+
+Bonjour à toutes et à tous,
+
+L'équipe ValyFictif s'agrandit ! Avec ces deux arrivées, nous sommes désormais 54 collaborateurs
+(Lyon 30, Paris 21, Full remote 3). Merci de leur réserver le meilleur accueil.
+
+---------------------------------------------------------------
+Bastien Leclerc — Développeur Backend
+---------------------------------------------------------------
+  Arrivée          : 5 octobre 2026
+  Service          : Ingénierie
+  Site             : Lyon
+  Manager          : Maxime Chevalier, Lead Développeur Backend
+  E-mail           : bastien.leclerc@valyfictif.example — poste 1053
+  En quelques mots : Bastien nous rejoint après une première expérience dans une ESN lyonnaise. Il travaillera
+                     sur le moteur d'orchestration de ValyFlow (API et connecteurs). Passionné d'escalade,
+                     il sera ravi d'échanger sur les meilleures falaises de la région.
+
+---------------------------------------------------------------
+Yasmine Cherif — Consultante
+---------------------------------------------------------------
+  Arrivée          : 2 novembre 2026
+  Service          : Conseil & Delivery
+  Site             : Paris
+  Manager          : Laura Picard, Manager Conseil (équipe Paris)
+  E-mail           : yasmine.cherif@valyfictif.example — poste 2054
+  En quelques mots : Yasmine a trois ans d'expérience en conseil en transformation digitale. Elle interviendra
+                     sur des projets de déploiement ValyFlow dans le secteur banque/assurance. Elle pratique
+                     le théâtre d'improvisation.
+
+PARCOURS D'INTÉGRATION
+  - Journée d'intégration ValyFictif (présentation de l'entreprise, des valeurs TEBA et des outils ValyRH,
+    ValyNotes, ValyDesk, ValyPass, ValyNet) ;
+  - formation obligatoire sécurité des données & IA (usage de ValyAssist) dans le premier mois ;
+  - un "buddy" pour chacun : Inès Faure pour Bastien, Camille Noël pour Yasmine.
+
+N'hésitez pas à passer les saluer, et rendez-vous au prochain mardi d'équipe !
+
+L'équipe RH — rh@valyfictif.example

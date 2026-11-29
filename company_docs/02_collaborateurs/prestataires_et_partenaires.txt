@@ -1,0 +1,211 @@
+ValyFictif SAS — Registre des prestataires et partenaires
+Référence : VF-PRS-01 | Version : 2.2 | Date : 02/11/2026 | Propriétaire : Direction Administrative et Financière (Marc Lefèvre)
+Classification : Interne
+
+Ce registre liste les principaux prestataires, fournisseurs, freelances et partenaires de ValyFictif.
+Il est tenu par la DAF, avec le concours de chaque « propriétaire interne » (la personne responsable de la
+relation et de la validation des factures). Les montants indiqués sont des montants annuels HT estimés
+(budget 2026). Toutes les données sont fictives.
+
+Règles générales :
+  - Tout nouveau prestataire manipulant des données personnelles doit faire l'objet d'une revue par la DPO
+    (Élodie Marchand) et d'une clause RGPD / accord de sous-traitance (DPA).
+  - Tout prestataire ayant un accès au SI doit être validé par le RSSI (Pierre Gauthier) ; les accès sont
+    nominatifs, protégés par MFA et révoqués à la fin du contrat.
+  - Les factures sont validées par le propriétaire interne puis transmises à la comptabilité
+    (Isabelle Roux) ; paiement à 45 jours fin de mois.
+
+
+1. TABLEAU DE SYNTHÈSE
+======================
+
+| N°  | Prestataire                    | Catégorie                  | Propriétaire interne        | Début      | Fin / échéance | Montant annuel HT |
+|-----|--------------------------------|----------------------------|-----------------------------|------------|----------------|-------------------|
+| P01 | Cabinet Comptalys Fictif       | Expertise comptable        | Marc Lefèvre (VF-008)       | 01/01/2017 | 31/12/2027     |   38 000 €        |
+| P02 | Audit & Associés Fictifs       | Commissariat aux comptes   | Marc Lefèvre (VF-008)       | 01/01/2022 | exercice 2027  |   24 000 €        |
+| P03 | Lexsocial Avocats Fictifs      | Avocats droit social       | Nadia Benali (VF-004)       | 15/03/2019 | tacite         |   18 000 €        |
+| P04 | NuageFrance Hébergement Fictif | Hébergement cloud (France) | Pierre Gauthier (VF-013)    | 01/06/2019 | 31/05/2028     |  312 000 €        |
+| P05 | TalentRhône Recrutement Fictif | Cabinet de recrutement     | Léa Fontaine (VF-006)       | 01/02/2023 | 31/01/2027     |   45 000 €        |
+| P06 | ProprEclat Services Fictifs    | Nettoyage des locaux       | Patrick Michel (VF-051)     | 01/09/2021 | 31/08/2027     |   41 000 €        |
+| P07 | InfoMatos Distribution Fictive | Matériel informatique      | Pierre Gauthier (VF-013)    | 01/01/2024 | 31/12/2026     |   96 000 €        |
+| P08 | FormaPlus Fictif               | Organisme de formation     | Nadia Benali (VF-004)       | 01/01/2025 | 31/12/2026     |   52 000 €        |
+| P09 | Lucie Garnaud (freelance)      | Développement frontend     | Romain Blanc (VF-022)       | 01/03/2026 | 28/02/2027     |   88 000 €        |
+| P10 | Thibault Remond (freelance)    | Développement / data       | Mehdi Saidi (VF-028)        | 01/09/2026 | 28/02/2027     |   46 000 €        |
+| P11 | Securix Audit Fictif           | Tests d'intrusion          | Samuel Nguyen (VF-016)      | 01/01/2025 | 31/12/2026     |   28 000 €        |
+| P12 | DemenaPro Fictif               | Déménagement bureau Paris  | Nathalie Bonnet (VF-052)    | 15/09/2026 | 31/01/2027     |   34 000 € (ponctuel) |
+| P13 | Atelier Pixel Fictif           | Agence de communication    | Céline Arnaud (VF-048)      | 01/04/2024 | 31/03/2027     |   30 000 €        |
+
+Total des engagements annuels listés : 852 000 € HT (dont 34 000 € de prestation ponctuelle).
+
+
+2. FICHES DÉTAILLÉES
+====================
+
+P01 — Cabinet Comptalys Fictif (expert-comptable)
+  Objet              : tenue comptable déléguée partielle, établissement des comptes annuels, liasse fiscale,
+                       déclarations de TVA.
+  Contact            : Mme Sylvie Rambert, expert-comptable associée
+  E-mail             : s.rambert@comptalys.example
+  Téléphone          : 04 00 00 51 10
+  Adresse            : 14 quai des Exemples, 69005 Lyon
+  Contrat            : lettre de mission du 01/01/2017, renouvelée jusqu'au 31/12/2027
+  Propriétaire       : Marc Lefèvre (DAF) ; interlocutrice opérationnelle : Isabelle Roux (comptable)
+  Montant annuel     : 38 000 € HT
+  Remarque           : clôture de l'exercice au 31 décembre ; arrêté des comptes 2026 prévu en mars 2027.
+
+P02 — Audit & Associés Fictifs (commissaire aux comptes)
+  Objet              : certification des comptes annuels.
+  Contact            : M. Hervé Lenoir, commissaire aux comptes
+  E-mail             : h.lenoir@audit-associes.example
+  Téléphone          : 01 00 00 52 20
+  Mandat             : 6 exercices (2022–2027)
+  Propriétaire       : Marc Lefèvre (VF-008)
+  Montant annuel     : 24 000 € HT
+
+P03 — Lexsocial Avocats Fictifs (cabinet d'avocats en droit social)
+  Objet              : conseil en droit du travail, rédaction des accords collectifs (intéressement 2024–2026,
+                       télétravail v2), assistance contentieux prud'homal, appui sur le plan de
+                       réorganisation.
+  Contact            : Me Juliette Ferrand, avocate associée
+  E-mail             : j.ferrand@lexsocial.example
+  Téléphone          : 04 00 00 53 30
+  Contrat            : convention d'honoraires du 15/03/2019, tacite reconduction annuelle, forfait annuel
+                       + honoraires au temps passé (250 € HT/heure au-delà du forfait).
+  Propriétaire       : Nadia Benali (DRH) ; co-contact juridique : Élodie Marchand
+  Montant annuel     : 18 000 € HT (forfait)
+
+P04 — NuageFrance Hébergement Fictif (hébergeur cloud)
+  Objet              : hébergement de la plateforme ValyFlow et des environnements de recette, en France
+                       (deux centres de données, Paris et Lyon). Hébergeur certifié ISO 27001 et HDS.
+  Contact            : M. Arnaud Kessler, responsable de compte
+  E-mail             : a.kessler@nuagefrance.example
+  Téléphone          : 01 00 00 54 40 — support 24/7 : 01 00 00 54 99
+  Contrat            : du 01/06/2019 au 31/05/2028 (renouvelé en 2025 pour 3 ans)
+  Propriétaire       : Pierre Gauthier (DSI & RSSI) ; contact technique : Sarah Boyer (DevOps)
+  Montant annuel     : 312 000 € HT
+  Engagement         : disponibilité 99,95 % ; notification de tout incident de sécurité sous 24 h.
+  DPA                : signé, revu par la DPO en 2025.
+
+P05 — TalentRhône Recrutement Fictif (cabinet de recrutement)
+  Objet              : chasse de profils techniques et commerciaux seniors.
+  Contact            : Mme Clémence Vial, consultante en recrutement
+  E-mail             : c.vial@talentrhone.example
+  Téléphone          : 04 00 00 55 50
+  Contrat            : accord-cadre du 01/02/2023 au 31/01/2027 ; honoraires de 18 % de la rémunération
+                       annuelle brute du candidat recruté, garantie de remplacement de 3 mois.
+  Propriétaire       : Léa Fontaine (VF-006), chargée de recrutement ; validation : Nadia Benali
+  Montant annuel     : 45 000 € HT (estimation 2026)
+  Remarque           : à mobiliser pour les recrutements du projet d'extension prévu en 2027 ; la
+                       cooptation interne reste à privilégier.
+
+P06 — ProprEclat Services Fictifs (nettoyage)
+  Objet              : nettoyage quotidien des locaux de Lyon et de Paris, vitrerie trimestrielle.
+  Contact            : M. Rachid Benamar, responsable d'agence
+  E-mail             : r.benamar@propreclat.example
+  Téléphone          : 04 00 00 56 60
+  Contrat            : 01/09/2021 – 31/08/2027
+  Propriétaire       : Patrick Michel (VF-051) ; relais Paris : Nathalie Bonnet (VF-052)
+  Montant annuel     : 41 000 € HT
+  Remarque           : avenant en cours pour les nouveaux locaux parisiens (3 rue du Nouvel-Exemple,
+                       75010 Paris) à compter du 1er janvier 2027.
+
+P07 — InfoMatos Distribution Fictive (fournisseur de matériel IT)
+  Objet              : fourniture et location de postes de travail, écrans, accessoires ; préparation
+                       (masterisation) des postes des nouveaux arrivants.
+  Contact            : Mme Agathe Poulain, chargée de clientèle
+  E-mail             : a.poulain@infomatos.example
+  Téléphone          : 04 00 00 57 70
+  Contrat            : 01/01/2024 – 31/12/2026 (appel d'offres de renouvellement en cours, décision
+                       attendue mi-décembre 2026)
+  Propriétaire       : Pierre Gauthier (VF-013) ; commandes : Chloé Mercier (VF-015)
+  Montant annuel     : 96 000 € HT
+  Délai de livraison : 5 jours ouvrés pour un poste standard.
+
+P08 — FormaPlus Fictif (organisme de formation)
+  Objet              : catalogue de formations inter et intra-entreprise (management, bureautique,
+                       sécurité, langues, SST).
+  Contact            : M. Olivier Tessier, conseiller formation
+  E-mail             : o.tessier@formaplus.example
+  Téléphone          : 04 00 00 58 80
+  Contrat            : 01/01/2025 – 31/12/2026, reconduction 2027 en cours de négociation
+  Propriétaire       : Nadia Benali (VF-004) ; gestion administrative : Thomas Girard (VF-005)
+  Montant annuel     : 52 000 € HT
+  Remarque           : les demandes individuelles passent par ValyRH au moins 30 jours avant la session,
+                       dans la limite du budget de 1 500 € par collaborateur et par an.
+
+P09 — Lucie Garnaud (développeuse frontend freelance)
+  Objet              : renfort de l'équipe frontend sur l'interface de ValyFlow Studio.
+  Statut             : entrepreneuse individuelle
+  E-mail             : lucie.garnaud@lgdev.example
+  Téléphone          : 06 00 00 59 90
+  Contrat            : 01/03/2026 – 28/02/2027, 4 jours/semaine, TJM 550 € HT
+  Propriétaire       : Romain Blanc (VF-022), Lead Développeur Frontend
+  Montant annuel     : 88 000 € HT
+  Accès SI           : compte nominatif « ext-lucie.garnaud », MFA, accès limité aux dépôts frontend.
+
+P10 — Thibault Remond (freelance développement / data)
+  Objet              : industrialisation des flux de données et des tableaux de bord du module Insight.
+  Statut             : société unipersonnelle TR Data Fictive
+  E-mail             : thibault@trdata.example
+  Téléphone          : 06 00 00 60 10
+  Contrat            : 01/09/2026 – 28/02/2027, 3 jours/semaine, TJM 600 € HT
+  Propriétaire       : Mehdi Saidi (VF-028), Data Engineer
+  Montant annuel     : 46 000 € HT (sur la durée du contrat)
+
+P11 — Securix Audit Fictif (tests d'intrusion)
+  Objet              : test d'intrusion annuel de ValyFlow et audit de configuration.
+  Contact            : Mme Inès Royer, responsable des audits
+  E-mail             : i.royer@securix.example
+  Téléphone          : 01 00 00 61 20
+  Contrat            : 01/01/2025 – 31/12/2026
+  Propriétaire       : Samuel Nguyen (VF-016) ; validation : Pierre Gauthier (VF-013)
+  Montant annuel     : 28 000 € HT
+  Dernier test       : septembre 2026 — aucune vulnérabilité critique, 3 vulnérabilités moyennes
+                       corrigées en octobre 2026.
+
+P12 — DemenaPro Fictif (déménagement)
+  Objet              : déménagement du bureau de Paris du 9 avenue de l'Exemple (75011) au 3 rue du
+                       Nouvel-Exemple (75010), réalisé entre le 21 décembre 2026 et le 1er janvier 2027 (premier jour ouvré
+                       dans les nouveaux locaux : 4 janvier 2027 ; télétravail généralisé à Paris pendant la période).
+  Contact            : M. Franck Delorme, chef de projet déménagement
+  E-mail             : f.delorme@demenapro.example
+  Téléphone          : 01 00 00 62 30
+  Contrat            : 15/09/2026 – 31/01/2027
+  Propriétaire       : Nathalie Bonnet (VF-052) ; validation budgétaire : Marc Lefèvre (VF-008)
+  Montant            : 34 000 € HT (prestation ponctuelle)
+
+P13 — Atelier Pixel Fictif (agence de communication)
+  Objet              : identité visuelle, site web, supports salons, campagnes digitales.
+  Contact            : M. Bruno Castel, directeur de clientèle
+  E-mail             : b.castel@atelierpixel.example
+  Téléphone          : 01 00 00 63 40
+  Contrat            : 01/04/2024 – 31/03/2027
+  Propriétaire       : Céline Arnaud (VF-048) ; suivi opérationnel : Quentin Roche (VF-049)
+  Montant annuel     : 30 000 € HT
+
+
+3. ÉCHÉANCES À SURVEILLER (horizon 6 mois)
+==========================================
+
+| Échéance   | Prestataire                    | Action attendue                                  | Responsable       |
+|------------|--------------------------------|--------------------------------------------------|-------------------|
+| 31/12/2026 | InfoMatos Distribution Fictive | Clôturer l'appel d'offres matériel IT            | Pierre Gauthier   |
+| 31/12/2026 | FormaPlus Fictif               | Signer la reconduction 2027                      | Nadia Benali      |
+| 31/12/2026 | Securix Audit Fictif           | Renouveler ou consulter un autre prestataire     | Samuel Nguyen     |
+| 31/01/2027 | TalentRhône Recrutement Fictif | Décider du renouvellement de l'accord-cadre      | Léa Fontaine      |
+| 31/01/2027 | DemenaPro Fictif               | Réception finale et levée des réserves           | Nathalie Bonnet   |
+| 28/02/2027 | Lucie Garnaud / Thibault Remond| Décider de la prolongation des missions freelance| Romain Blanc / Mehdi Saidi |
+
+
+4. FAQ
+======
+
+Q : Qui est l'interlocuteur pour l'hébergement de ValyFlow ?
+R : NuageFrance Hébergement Fictif, contact M. Arnaud Kessler ; propriétaire interne Pierre Gauthier.
+
+Q : Je veux faire appel à un freelance, quelle est la procédure ?
+R : Demande validée par votre directeur et par la DAF, puis contrat type rédigé par le Juridique
+    (Antoine Leroy). Si le freelance accède au SI : validation préalable du RSSI.
+
+Q : À qui transmettre une facture fournisseur reçue par erreur ?
+R : À la comptabilité (Isabelle Roux), en indiquant le propriétaire interne du contrat.

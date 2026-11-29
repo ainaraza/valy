@@ -1,0 +1,129 @@
+ValyFictif SAS — Checklist d'intégration (onboarding) d'un nouveau collaborateur
+Référence : VF-RH-03 | Version : 2.2 | Date : 2026-09-15 | Propriétaire : Direction des Ressources Humaines (Léa Fontaine, Thomas Girard)
+Classification : Interne
+
+Usage : cette checklist est dupliquée dans ValyRH pour chaque nouvel arrivant (module « Onboarding »). Chaque tâche est assignée à un responsable et cochée une fois réalisée. L'équipe RH suit l'avancement et relance les responsables en retard.
+
+RESPONSABLES DE RÉFÉRENCE
+  RH — administration & paie ........ Thomas Girard (Chargé RH & Paie)
+  RH — recrutement & intégration .... Léa Fontaine (Chargée de recrutement) ; appui : Hugo Petit (Alternant RH)
+  DSI — matériel & comptes .......... Chloé Mercier (Technicienne support IT) ; Yanis Bouzid (Administrateur systèmes) pour les droits d'accès
+  DSI — sécurité .................... Pierre Gauthier (DSI & RSSI) ; Samuel Nguyen (Ingénieur sécurité) pour la session de sensibilisation
+  Services généraux Lyon ............ Patrick Michel (Responsable Services généraux)
+  Services généraux Paris ........... Nathalie Bonnet (Office manager Paris)
+  Manager ........................... manager direct (N+1) du nouvel arrivant
+  Parrain / marraine ................ collègue désigné par le manager (hors ligne hiérarchique)
+
+======================================================================
+PHASE 1 — AVANT L'ARRIVÉE
+======================================================================
+
+J-15 (au plus tard 15 jours calendaires avant l'arrivée)
+  [ ] Promesse d'embauche / contrat signé reçu et archivé dans ValyRH ......... Léa Fontaine
+  [ ] Création du dossier salarié dans ValyRH (ID VF-xxx attribué) ............. Thomas Girard
+  [ ] Collecte des pièces : pièce d'identité, RIB, carte Vitale, justificatif
+      de domicile, diplômes, attestation mutuelle si dispense ................. Thomas Girard
+  [ ] Ticket ValyDesk « Nouvel arrivant » ouvert (profil, logiciels, droits) .. Manager
+  [ ] Choix du parrain / de la marraine ....................................... Manager
+  [ ] Préparation du plan d'intégration des 3 premiers mois (objectifs,
+      rencontres, formations) ................................................. Manager
+
+J-10
+  [ ] Commande ou préparation de l'ordinateur portable, du casque et de
+      l'écran ; téléphone professionnel si prévu .............................. Chloé Mercier
+  [ ] Création du compte Microsoft 365 / Teams (prenom.nom@valyfictif.example,
+      sans accents) et du compte ValyPass ..................................... Yanis Bouzid
+  [ ] Préparation des droits applicatifs (ValyFlow, outils de l'équipe) ....... Yanis Bouzid
+
+J-7
+  [ ] DPAE (déclaration préalable à l'embauche) transmise à l'URSSAF .......... Thomas Girard
+  [ ] Affiliation Mutuelle Fictiva et Prévoyance Fictiva préparée ............. Thomas Girard
+  [ ] Badge nominatif commandé ; poste de travail attribué .................... Patrick Michel (Lyon) / Nathalie Bonnet (Paris)
+  [ ] Envoi du mail de bienvenue avec : programme du J1, adresse, horaires,
+      nom du parrain, livret d'accueil (VF-RH-01) ............................. Léa Fontaine
+
+J-2
+  [ ] Message d'annonce à l'équipe (Teams) .................................... Manager
+  [ ] Vérification finale du matériel et des comptes (test de connexion
+      ValyVPN, MFA prêt à être activé) ........................................ Chloé Mercier
+
+======================================================================
+PHASE 2 — PREMIER JOUR (J1)
+======================================================================
+
+  [ ] Accueil à 9h30 sur site (jamais en télétravail le premier jour) ......... Manager / services généraux
+  [ ] Remise du badge, visite des locaux, consignes de sécurité incendie,
+      présentation des SST ................................................... Patrick Michel / Nathalie Bonnet
+  [ ] Remise du matériel informatique ; activation du MFA ; installation
+      de ValyPass ; rappel : mot de passe ≥ 14 caractères ..................... Chloé Mercier
+  [ ] Signature de la charte informatique et du règlement intérieur
+      (ValyRH) ................................................................ Thomas Girard
+  [ ] Présentation des outils : ValyRH, ValyNotes, ValyDesk, ValyNet, Teams,
+      ValyAssist .............................................................. Hugo Petit
+  [ ] Déjeuner d'accueil avec l'équipe ......................................... Manager
+  [ ] Rencontre avec le parrain / la marraine .................................. Parrain / marraine
+
+======================================================================
+PHASE 3 — PREMIÈRE SEMAINE (J2 à J5)
+======================================================================
+
+  [ ] Entretien de cadrage : rôle, attentes, objectifs de la période d'essai .. Manager
+  [ ] Session de sensibilisation à la sécurité (1 h ; phishing, signalement
+      des incidents sous 1 heure à securite@valyfictif.example) ................ Samuel Nguyen
+  [ ] Module e-learning RGPD (30 min) ........................................ Collaborateur (suivi : Élodie Marchand, DPO)
+  [ ] Présentation de ValyFlow (démo produit, 1 h) ............................ Clara Vidal (Product Owner) ou délégué
+  [ ] Ouverture de la carte Swile et explication des avantages ................ Thomas Girard
+  [ ] Rencontres individuelles avec les interlocuteurs clés (liste du plan) .. Collaborateur
+
+======================================================================
+PHASE 4 — PREMIER MOIS (M+1)
+======================================================================
+
+  [ ] Participation au petit-déjeuner d'accueil (premier lundi du mois) ....... Collaborateur
+  [ ] Rapport d'étonnement (formulaire ValyRH) et échange avec le manager .... Manager
+  [ ] Visite d'information et de prévention planifiée (médecine du travail,
+      sous 3 mois) ............................................................ Thomas Girard
+  [ ] Vérification du premier bulletin de paie, tickets restaurant, mutuelle .. Thomas Girard
+  [ ] Point « vis ma vie » d'une demi-journée dans une autre équipe ........... Léa Fontaine
+
+======================================================================
+PHASE 5 — DEUXIÈME ET TROISIÈME MOIS (M+2 à M+3)
+======================================================================
+
+  [ ] Point mi-parcours de la période d'essai (manager + RH) .................. Manager / Léa Fontaine
+  [ ] Premier besoin de formation identifié ; demande ValyRH si nécessaire
+      (budget 1 500 €/an, demande ≥ 30 jours avant) ............................ Manager
+  [ ] Questionnaire « vos 90 jours chez ValyFictif » ......................... Hugo Petit
+  [ ] Entretien de fin de période d'essai (non-cadres : avant la fin du
+      2e mois ; cadres : avant la fin du 4e mois — au plus tard 15 jours
+      avant le terme) ......................................................... Manager
+  [ ] Confirmation écrite de fin de période d'essai ; ouverture des droits
+      au télétravail régulier (politique VF-RH-04 v2.0) ....................... Thomas Girard
+  [ ] Si recrutement par cooptation : déclenchement de la prime de 1 500 €
+      brut au coopteur après validation de la période d'essai ................. Léa Fontaine
+
+======================================================================
+SUIVI — EXEMPLES EN COURS (novembre 2026)
+======================================================================
+
+  +-------------------+--------------+----------------------+-------------------+-----------------------+
+  | Nouvel arrivant   | Arrivée      | Manager              | Site              | Fin période d'essai   |
+  |                   |              |                      |                   | initiale (cadre 4 m.) |
+  +-------------------+--------------+----------------------+-------------------+-----------------------+
+  | Bastien Leclerc   | 2026-10-05   | Maxime Chevalier     | Lyon              | 2027-02-04            |
+  | Yasmine Cherif    | 2026-11-02   | Laura Picard         | Paris             | 2027-03-01            |
+  +-------------------+--------------+----------------------+-------------------+-----------------------+
+  Services généraux : Patrick Michel pour Bastien Leclerc (Lyon) ; Nathalie Bonnet pour Yasmine Cherif (Paris).
+
+======================================================================
+FAQ
+======================================================================
+
+Q : Le matériel n'est pas prêt le J1, que faire ?
+R : Le manager ouvre un ticket ValyDesk prioritaire ; Chloé Mercier fournit un poste de prêt dans la journée.
+
+Q : Le nouvel arrivant est en télétravail complet. Comment se passe le J1 ?
+R : Le J1 a lieu sur site (Lyon de préférence) ; les frais de déplacement sont pris en charge selon la politique de frais. Le matériel peut ensuite être expédié pour les remplacements.
+
+Q : Qui choisit le parrain ?
+R : Le manager, parmi les collaborateurs volontaires ayant au moins 1 an d'ancienneté et n'appartenant pas à la ligne hiérarchique du nouvel arrivant.

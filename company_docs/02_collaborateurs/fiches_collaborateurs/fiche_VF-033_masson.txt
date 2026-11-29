@@ -1,0 +1,69 @@
+ValyFictif SAS — Fiche collaborateur : Adrien MASSON (VF-033)
+Référence : VF-FIC-033 | Version : 1.3 | Date : 05/02/2026 | Propriétaire : Direction des Ressources Humaines
+Classification : Interne
+
+1. IDENTIFICATION PROFESSIONNELLE
+---------------------------------
+ID              : VF-033
+Nom / Prénom    : MASSON Adrien
+Poste           : Consultant senior
+Service         : Conseil & Delivery
+Site            : Paris
+Grade           : G4
+Date d'entrée   : 02/09/2019
+Manager         : Laura Picard (VF-032), Manager Conseil (équipe Paris)
+N+2             : Olivier Dumas (VF-031), Directeur Conseil
+E-mail          : adrien.masson@valyfictif.example
+Poste tél.      : 2033
+
+2. PARCOURS
+-----------
+Diplômé d'une école d'ingénieurs (génie industriel), Adrien a travaillé quatre ans en cabinet de conseil
+en organisation sur des sujets d'amélioration continue (Lean) dans la banque et l'assurance. Il rejoint
+ValyFictif en septembre 2019 comme consultant, et est promu consultant senior en février 2023 (comité de
+promotion).
+
+3. COMPÉTENCES
+--------------
+- Modélisation de processus (BPMN 2.0), paramétrage avancé de ValyFlow Studio.
+- Cadrage et animation d'ateliers métiers.
+- Conduite du changement, formation des utilisateurs clés.
+- Connaissance sectorielle : banque, assurance, mutuelles.
+
+4. CERTIFICATIONS
+-----------------
+- Lean Six Sigma Green Belt (2017).
+- Certification interne « Expert ValyFlow Studio » (niveau 3/3), 2022.
+- Certification BPMN 2.0 (organisme fictif), 2024.
+
+5. LANGUES
+----------
+Français (maternelle), anglais (courant, C1).
+
+6. MISSIONS ET CLIENTS ASSIGNÉS (2026)
+--------------------------------------
+| Client                       | Rôle                          | Période                 | Charge  |
+|------------------------------|-------------------------------|-------------------------|---------|
+| Banque Corvel Fictive        | Consultant référent           | janv. 2026 – mars 2027  | 60 %    |
+| Mutuelle Arvenis Fictive     | Expert processus sinistres    | avril 2026 – déc. 2026  | 30 %    |
+| Interne (formation)          | Formateur ValyFlow Studio     | toute l'année           | 10 %    |
+
+Sur Banque Corvel Fictive, Adrien travaille avec Camille Noël (VF-034), consultante, qu'il accompagne dans
+sa montée en compétences.
+
+7. FORMATIONS SUIVIES
+---------------------
+- 2025 : « Animer des ateliers à distance » (1 jour).
+- 2026 : « Initiation au management » (2 jours, septembre 2026).
+
+8. OBJECTIFS 2026
+-----------------
+1. Taux de satisfaction client ≥ 4/5 sur la mission Banque Corvel Fictive.
+2. Former 20 utilisateurs clés chez les clients et 3 nouveaux consultants en interne
+   (dont Yasmine Cherif, arrivée le 2 novembre 2026).
+3. Préparer une candidature au poste de manager conseil (comité de promotion de février 2027).
+
+9. BACK-UP / REMPLAÇANT
+-----------------------
+Sur Banque Corvel Fictive : Camille Noël (VF-034). Sur Mutuelle Arvenis Fictive : Florian Robin (VF-035).
+Escalade : Laura Picard (VF-032).

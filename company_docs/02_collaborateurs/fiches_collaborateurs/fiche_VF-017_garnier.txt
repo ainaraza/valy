@@ -1,0 +1,71 @@
+ValyFictif SAS — Fiche collaborateur : Aurélie GARNIER (VF-017)
+Référence : VF-FIC-017 | Version : 1.6 | Date : 22/01/2026 | Propriétaire : Direction des Ressources Humaines
+Classification : Interne
+
+1. IDENTIFICATION PROFESSIONNELLE
+---------------------------------
+ID              : VF-017
+Nom / Prénom    : GARNIER Aurélie
+Poste           : Directrice Ingénierie
+Service         : Ingénierie
+Site            : Lyon
+Grade           : G6
+Date d'entrée   : 02/02/2015
+Manager         : Julien Morel (VF-002), Directeur Général Délégué & CTO
+E-mail          : aurelie.garnier@valyfictif.example
+Poste tél.      : 1017
+Membre du CODIR : oui
+
+2. PARCOURS
+-----------
+Première salariée non fondatrice de ValyFictif (février 2015), Aurélie a d'abord été développeuse
+principale du moteur de workflows aux côtés de Julien Morel. Elle a ensuite créé l'équipe QA (2017), puis
+pris la tête de l'Ingénierie en 2019 lors du passage de ValyFlow en SaaS. Auparavant : six ans de
+développement Java chez un intégrateur fictif, et un diplôme d'ingénieure (INSA, informatique).
+
+3. ORGANISATION DE L'INGÉNIERIE (15 personnes)
+----------------------------------------------
+| Pôle                 | Responsable                     | Membres                                              |
+|----------------------|---------------------------------|------------------------------------------------------|
+| Backend              | Maxime Chevalier (VF-018)       | Inès Faure, Lucas Bernard, Emma Rousseau, Bastien Leclerc |
+| Frontend             | Romain Blanc (VF-022), Paris    | Manon Guerin, Kevin Muller                           |
+| QA                   | Julie Henry (VF-025)            | Nicolas Perrin                                       |
+| Produit / UX         | Clara Vidal (VF-029)            | Benoît Colin                                         |
+| DevOps               | (rattachement direct)           | Sarah Boyer (full remote, Annecy)                    |
+| Data                 | (rattachement direct)           | Mehdi Saidi                                          |
+
+4. COMPÉTENCES
+--------------
+- Management d'équipes techniques multisites (Lyon, Paris, remote).
+- Méthodes agiles (Scrum, Kanban), pilotage de feuille de route.
+- Architecture logicielle, Java, Python, qualité logicielle.
+- Recrutement technique.
+
+5. LANGUES
+----------
+Français (maternelle), anglais (courant, C1), espagnol (B2).
+
+6. CERTIFICATIONS / FORMATIONS
+------------------------------
+- Professional Scrum Master I (2018).
+- Parcours « Manager de managers » (organisme de formation partenaire, 2023, 6 jours).
+- « Recruter sans discriminer » (2025).
+- « Piloter une équipe hybride » (avril 2026), en lien avec la politique de télétravail v2.
+
+7. PROJETS 2026
+---------------
+- Livraison de ValyFlow 4.2 (octobre 2026) et préparation de ValyFlow 4.3.
+- Intégration de Bastien Leclerc (arrivé le 5 octobre 2026) dans l'équipe backend.
+- Réduction de la dette technique du module Engine (objectif : -30 % de tickets « dette »).
+
+8. OBJECTIFS 2026
+-----------------
+1. Cadence d'une version mineure de ValyFlow toutes les 6 semaines tenue sur l'année.
+2. Taux de régression en production < 2 % des livraisons.
+3. Plan de développement individuel pour 100 % des membres de l'équipe.
+4. Organiser le « mardi d'équipe » Ingénierie (rituels communs Lyon / Paris / remote).
+
+9. BACK-UP / REMPLAÇANT
+-----------------------
+Pour les validations courantes (congés, notes de frais de l'équipe) : Maxime Chevalier (VF-018).
+Pour les arbitrages produit : Clara Vidal (VF-029). Escalade : Julien Morel (VF-002).

@@ -1,0 +1,199 @@
+@let p = pipeline();
+
+<p class="meta scope">
+  @if (p.documentIds.length) {
+    Searched {{ p.documentIds.length }} selected document(s).
+  } @else {
+    Searched all ready documents.
+  }
+  Open a step to see what it produced.
+</p>
+
+<site-pipeline-steps
+  [steps]="p.steps()"
+  [busy]="p.running() !== null"
+  [viewer]="viewer"
+  [readonly]="true"
+  [(selected)]="selectedStep"
+/>
+
+<ng-template #viewer let-key>
+  @switch (key) {
+    @case ('reformulate') {
+      @if (p.reformulation(); as r) {
+        <div class="compare">
+          <div>
+            <h3>Question as asked</h3>
+            <p class="quote">{{ r.original }}</p>
+          </div>
+          <div>
+            <h3>Search text</h3>
+            <p class="quote">{{ p.searchText() }}</p>
+          </div>
+        </div>
+        <details>
+          <summary>Prompt sent to {{ r.model }}</summary>
+          <h3>Instructions</h3>
+          <pre class="raw">{{ r.instructions }}</pre>
+          <h3>Input</h3>
+          <pre class="raw">{{ r.input }}</pre>
+        </details>
+      }
+    }
+
+    @case ('embed') {
+      @if (p.vector(); as v) {
+        <p class="meta">
+          “{{ v.text }}” → <strong>{{ v.model }}</strong> · {{ v.dimensions }} dimensions · norm
+          {{ v.norm | number: '1.4-4' }}
+        </p>
+        <site-vector-heatmap [values]="v.values" />
+        <div class="values">
+          <code
+            >[{{ formatValues(showAllValues() ? v.values : v.values.slice(0, 24))
+            }}{{ showAllValues() ? '' : ', …' }}]</code
+          >
+          <button mat-button type="button" (click)="showAllValues.set(!showAllValues())">
+            {{ showAllValues() ? 'Show less' : 'Show the ' + v.dimensions + ' values' }}
+          </button>
+        </div>
+      }
+    }
+
+    @case ('similarity') {
+      @if (p.similarity(); as s) {
+        <p class="meta">
+          {{ s.metric }} similarity with {{ s.total_count }} chunk(s)
+          @if (s.shown_count < s.total_count) {
+            · the {{ s.shown_count }} best are shown
+          }
+        </p>
+        @if (s.points.length === 0) {
+          <p>No chunk to compare with: upload and process a document first.</p>
+        } @else {
+          <div class="similarity">
+            <site-similarity-graph
+              [points]="s.points"
+              [selectedIds]="p.selectedIds()"
+              [minScore]="p.ranking()?.min_score ?? s.min_score"
+              [activeId]="activeChunkId()"
+              (pick)="activeChunkId.set($event)"
+            />
+            <ol class="item-list" aria-label="Chunks by score">
+              @for (point of s.points; track point.chunk_id; let i = $index) {
+                <li>
+                  <button
+                    type="button"
+                    [class.active]="activeChunkId() === point.chunk_id"
+                    (click)="activeChunkId.set(point.chunk_id)"
+                  >
+                    <span class="item-index">{{ i + 1 }}</span>
+                    <span class="item-title"
+                      >{{ point.filename }} #{{ point.chunk_index }}
+                      @if (point.heading_path) {
+                        › {{ point.heading_path }}
+                      }
+                    </span>
+                    <span class="item-meta">{{ percent(point.score) }}</span>
+                    <span class="score-bar"
+                      ><span [style.width.%]="barWidth(point.score)"></span
+                    ></span>
+                  </button>
+                </li>
+              }
+            </ol>
+          </div>
+          @if (activePoint(); as point) {
+            <h3>{{ point.filename }} #{{ point.chunk_index }} · {{ percent(point.score) }}</h3>
+            @if (point.heading_path) {
+              <p class="meta">{{ point.heading_path }}</p>
+            }
+            <pre class="raw scroll small">{{ point.content }}</pre>
+          }
+        }
+      }
+    }
+
+    @case ('rank') {
+      @if (p.ranking(); as ranking) {
+        <p class="meta">
+          Top {{ ranking.top_k }} kept, with a score of at least {{ ranking.min_score }}:
+          {{ ranking.selected_count }} chunk(s) selected.
+        </p>
+        <div class="table-scroll">
+          <table>
+            <thead>
+              <tr>
+                <th>Rank</th>
+                <th>Score</th>
+                <th>Chunk</th>
+                <th>Decision</th>
+              </tr>
+            </thead>
+            <tbody>
+              @for (row of ranking.ranked; track row.chunk_id) {
+                @let point = p.pointsById().get(row.chunk_id);
+                <tr
+                  [class.dimmed]="!row.selected"
+                  [class.active]="activeChunkId() === row.chunk_id"
+                  (click)="activeChunkId.set(row.chunk_id)"
+                >
+                  <td>{{ row.rank }}</td>
+                  <td>{{ percent(row.score) }}</td>
+                  <td>
+                    {{ point?.filename }} #{{ point?.chunk_index }}
+                    @if (point?.heading_path) {
+                      <span class="meta">› {{ point?.heading_path }}</span>
+                    }
+                  </td>
+                  <td>
+                    <span class="chip" [class]="row.reason">{{ reasonLabels[row.reason] }}</span>
+                  </td>
+                </tr>
+              }
+            </tbody>
+          </table>
+        </div>
+      }
+    }
+
+    @case ('prompt') {
+      @if (p.prompt(); as prompt) {
+        <p class="meta">
+          ≈ {{ prompt.token_count | number }} tokens (estimate) · for {{ prompt.model }}
+        </p>
+        <h3>Instructions (system)</h3>
+        <pre class="raw scroll">{{ p.instructions() }}</pre>
+        <h3>Input (excerpts + question)</h3>
+        <pre class="raw scroll">{{ p.input() }}</pre>
+      }
+    }
+
+    @case ('answer') {
+      @if (p.answer(); as answer) {
+        <p class="meta">
+          {{ answer.model }} · {{ answer.input_tokens ?? '?' }} input tokens ·
+          {{ answer.output_tokens ?? '?' }} output tokens
+        </p>
+        <h3>Sources given to the model</h3>
+        <ul class="sources">
+          @for (item of answerSources(); track item.source.index) {
+            <li [class.cited]="item.cited">
+              <span class="source-index">{{ item.source.index }}</span>
+              {{ item.source.filename }}
+              @if (item.source.heading_path) {
+                <span class="meta">› {{ item.source.heading_path }}</span>
+              }
+              <span class="meta">{{ percent(item.source.score) }}</span>
+              @if (item.cited) {
+                <span class="chip selected">cited</span>
+              }
+            </li>
+          } @empty {
+            <li class="meta">No excerpt: the model was told nothing relevant was found.</li>
+          }
+        </ul>
+      }
+    }
+  }
+</ng-template>

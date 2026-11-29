@@ -1,0 +1,203 @@
+ValyFictif SAS — Code de conduite et d'éthique des affaires
+Référence : VF-POL-01 | Version : 3.0 | Date : 2 février 2026 | Propriétaire : Juridique & Conformité (Élodie Marchand)
+Classification : Interne
+Approbation : Camille Durand, Présidente-Directrice Générale — Avis du CSE recueilli le 20 janvier 2026
+
+================================================================
+PRÉAMBULE — LE MOT DE LA PRÉSIDENTE
+================================================================
+
+Depuis sa création à Lyon le 12 mars 2014, ValyFictif s'est construite sur la confiance : celle de nos clients, qui nous confient leurs processus métiers via ValyFlow, celle de nos partenaires, et celle que nous nous accordons entre collègues. Ce code de conduite n'est pas un catalogue d'interdits ; il décrit la manière dont nous voulons travailler ensemble. En cas de doute, posez-vous une question simple : « Serais-je à l'aise si cette décision était publiée demain sur ValyNet ou dans la presse ? » Si la réponse est non, parlez-en.
+
+— Camille Durand, Présidente-Directrice Générale
+
+================================================================
+ARTICLE 1 — CHAMP D'APPLICATION
+================================================================
+
+1.1 Le présent code s'applique à l'ensemble des collaborateurs de ValyFictif SAS, quel que soit leur contrat (CDI, CDD, alternance, stage), leur site (Lyon, Paris, full remote) et leur niveau hiérarchique, ainsi qu'aux mandataires sociaux et membres du Conseil d'administration.
+1.2 Les prestataires, intérimaires et sous-traitants intervenant pour notre compte s'engagent à en respecter les principes ; une clause de renvoi figure dans nos contrats fournisseurs.
+1.3 Le code est annexé au règlement intérieur. Son non-respect peut entraîner les sanctions disciplinaires prévues par ce dernier (article 12).
+1.4 Le code complète, sans les remplacer, les politiques spécifiques suivantes :
+   - Politique de sécurité informatique (VF-POL-02)
+   - Politique de protection des données personnelles (VF-POL-03)
+   - Politique déplacements et frais professionnels (VF-POL-04)
+   - Procédure de prévention du harcèlement et de recueil des alertes (VF-POL-05)
+   - Politique santé et sécurité au travail (VF-POL-06)
+   - Charte d'utilisation du SI et de l'IA (VF-POL-07)
+
+================================================================
+ARTICLE 2 — NOS VALEURS « TEBA » AU QUOTIDIEN
+================================================================
+
+Nos quatre valeurs sont Transparence, Exigence, Bienveillance et Audace (« TEBA »). Le tableau ci-dessous les traduit en comportements attendus.
+
++-----------------+-------------------------------------------+--------------------------------------------+
+| Valeur          | Ce que nous faisons                       | Ce que nous évitons                        |
++-----------------+-------------------------------------------+--------------------------------------------+
+| Transparence    | Annoncer tôt un retard ou une erreur ;    | Masquer un incident ; promettre à un       |
+|                 | documenter nos décisions ; déclarer nos   | client ce que nous savons impossible ;     |
+|                 | conflits d'intérêts.                      | « arranger » un reporting.                 |
++-----------------+-------------------------------------------+--------------------------------------------+
+| Exigence        | Livrer un travail relu et testé ;         | Contourner un contrôle qualité ou sécurité |
+|                 | respecter les procédures, même pressés.   | « pour gagner du temps ».                  |
++-----------------+-------------------------------------------+--------------------------------------------+
+| Bienveillance   | Écouter, donner un feedback factuel et    | Moqueries, propos sexistes ou              |
+|                 | respectueux ; respecter le droit à la     | discriminatoires ; sollicitations hors     |
+|                 | déconnexion.                              | plages fixes sans urgence réelle.          |
++-----------------+-------------------------------------------+--------------------------------------------+
+| Audace          | Proposer des idées, expérimenter dans un  | Prendre des risques juridiques, de         |
+|                 | cadre maîtrisé, oser dire « je ne suis    | sécurité ou éthiques au nom de             |
+|                 | pas d'accord ».                           | l'innovation.                              |
++-----------------+-------------------------------------------+--------------------------------------------+
+
+Exemple : un consultant constate en recette qu'un livrable pour un client comporte une anomalie bloquante, alors que la mise en production est prévue le lendemain. La Transparence impose d'en informer immédiatement son chef de projet et le client ; l'Exigence impose de ne pas livrer en l'état ; l'Audace peut consister à proposer un contournement temporaire documenté.
+
+================================================================
+ARTICLE 3 — CONFLITS D'INTÉRÊTS
+================================================================
+
+3.1 Définition. Il y a conflit d'intérêts lorsqu'un intérêt personnel (financier, familial, amical, associatif, politique) est susceptible d'influencer, ou de paraître influencer, l'exercice impartial de vos fonctions.
+
+3.2 Situations typiques à déclarer :
+   - un proche (conjoint, parent, enfant, frère ou sœur) travaille chez un client, un fournisseur ou un concurrent avec lequel vous êtes en relation ;
+   - vous détenez plus de 1 % du capital d'un fournisseur, client ou concurrent ;
+   - vous exercez une activité secondaire (freelance, mandat associatif rémunéré) dans le domaine du logiciel ou du conseil IT ;
+   - vous participez au recrutement ou à l'évaluation d'un proche ;
+   - vous êtes sollicité pour un poste chez un client pendant une mission en cours.
+
+3.3 Procédure de déclaration (pas à pas) :
+   Étape 1 — Remplir le formulaire « Déclaration de conflit d'intérêts » sur ValyNet (rubrique Conformité).
+   Étape 2 — Le formulaire est transmis automatiquement à votre manager direct (N+1) et au service Juridique & Conformité.
+   Étape 3 — Le Juridique rend un avis sous 10 jours ouvrés : situation acceptable, mesures d'encadrement (ex. retrait d'un processus d'achat) ou situation incompatible.
+   Étape 4 — La déclaration est mise à jour à chaque changement de situation, et confirmée chaque année lors de l'entretien annuel de janvier.
+
+3.4 Une déclaration n'est jamais une faute. L'absence de déclaration d'un conflit connu, en revanche, en est une.
+
+================================================================
+ARTICLE 4 — CADEAUX, INVITATIONS ET AVANTAGES
+================================================================
+
+4.1 Principe. Les cadeaux et invitations peuvent entretenir de bonnes relations commerciales, mais ne doivent jamais influencer, ni sembler influencer, une décision. Aucun cadeau ne peut être sollicité.
+
+4.2 Seuils (reçus ou offerts) :
+
+   Cadeau d'une valeur ≤ 50 € TTC ........... autorisé, sans formalité
+   Cadeau de 50 € à 150 € TTC ............... autorisé, déclaration obligatoire au registre des cadeaux (ValyNet) sous 5 jours ouvrés
+   Cadeau > 150 € TTC ....................... interdit sauf accord écrit préalable du Juridique ; à défaut, restitution polie ou remise aux Services généraux pour une tombola au profit d'une association
+   Cumul annuel par tiers ................... 150 € TTC maximum par collaborateur et par tiers sur l'année civile
+   Repas d'affaires (invitation reçue) ...... autorisé si raisonnable (≤ 80 € par personne) et en présence de l'hôte
+   Voyage, hébergement, séjour offert ....... toujours interdit, sauf accord écrit de la Direction Générale
+   Espèces, cartes cadeaux, bons d'achat .... toujours interdits, quel que soit le montant
+
+4.3 Périodes sensibles. Pendant un appel d'offres ou une négociation de renouvellement (par exemple Pharmalpes Fictif avant le 31/12/2026, ou Banque Corvel Fictive avant le 31/03/2027), aucun cadeau ni invitation ne peut être échangé avec les interlocuteurs concernés, quel qu'en soit le montant.
+
+4.4 Secteur public. Avec des agents publics (par exemple la Ville de Sainte-Fictive), seuls les objets promotionnels de faible valeur (≤ 20 €, type goodies ValyFlow) sont autorisés. Aucun repas ne peut être offert sans accord du Juridique.
+
+4.5 Cadeaux offerts par ValyFictif : ils suivent les mêmes seuils et sont imputés via ValyNotes avec le nom du bénéficiaire et de sa société.
+
+================================================================
+ARTICLE 5 — LUTTE CONTRE LA CORRUPTION (LOI SAPIN II)
+================================================================
+
+5.1 ValyFictif applique une tolérance zéro à l'égard de toute forme de corruption, active ou passive, publique ou privée, et de trafic d'influence (articles 433-1 et suivants, 445-1 et suivants du Code pénal).
+
+5.2 Bien que l'entreprise soit en dessous des seuils de l'article 17 de la loi n° 2016-1691 du 9 décembre 2016 (« Sapin II »), elle a fait le choix volontaire d'en appliquer les principaux piliers : code de conduite, dispositif d'alerte interne, cartographie des risques (mise à jour annuelle par le Juridique), évaluation des tiers, contrôles comptables, formation et régime disciplinaire.
+
+5.3 Sont notamment interdits :
+   - les paiements de facilitation, même de faible montant ;
+   - les commissions versées à des intermédiaires sans contrat écrit, prestation réelle et rémunération proportionnée ;
+   - les dons à des partis politiques au nom de l'entreprise ;
+   - le mécénat ou le sponsoring destiné à obtenir une contrepartie commerciale.
+
+5.4 Évaluation des tiers. Tout nouvel intermédiaire, apporteur d'affaires ou fournisseur de plus de 20 000 € HT annuels fait l'objet d'une évaluation d'intégrité par le Juridique avant signature.
+
+5.5 Formation. Un module e-learning anticorruption (45 minutes) est obligatoire à l'embauche et tous les deux ans. Il est renforcé chaque année pour les équipes Commercial, Finance et les managers Conseil.
+
+================================================================
+ARTICLE 6 — CONFIDENTIALITÉ ET PROTECTION DES INFORMATIONS
+================================================================
+
+6.1 Toute information non publique relative à ValyFictif, à ses clients, partenaires ou collaborateurs est confidentielle par défaut. Les niveaux de classification (Public, Interne, Confidentiel, Restreint) et les règles de manipulation sont détaillés dans la Politique de sécurité informatique (VF-POL-02).
+
+6.2 Exemples d'informations Confidentielles ou Restreintes : contrats et tarifs clients, code source de ValyFlow, feuille de route produit, données RH et salariales, comptes non publiés, projets de réorganisation, procès-verbaux du Conseil d'administration.
+
+6.3 L'obligation de confidentialité perdure après la fin du contrat de travail.
+
+6.4 Il est interdit de discuter d'informations confidentielles dans les lieux publics (train, restaurant, salon d'aéroport) et d'utiliser des outils d'IA générative publics pour traiter des données clients ou confidentielles. Seul l'assistant interne ValyAssist est autorisé pour ces usages (voir VF-POL-07).
+
+6.5 Information privilégiée. ValyFictif n'est pas cotée, mais certains clients le sont. Il est interdit d'acheter ou de vendre des titres d'un client sur la base d'informations obtenues dans le cadre d'une mission.
+
+================================================================
+ARTICLE 7 — RÉSEAUX SOCIAUX ET PRISE DE PAROLE PUBLIQUE
+================================================================
+
+7.1 Chacun est libre de s'exprimer à titre personnel. Lorsque vous mentionnez ValyFictif (LinkedIn, X, blogs, forums techniques), précisez que vous vous exprimez en votre nom propre.
+
+7.2 Il est interdit de publier : le nom d'un client sans son accord écrit (la liste des références publiques est tenue par le Marketing — Céline Arnaud), des captures d'écran d'outils internes ou de ValyFlow en environnement client, des informations financières non publiées, des informations sur des projets internes non annoncés.
+
+7.3 Seules la Présidente, le Directeur Général Délégué et les personnes désignées par le Marketing peuvent s'exprimer au nom de l'entreprise auprès des médias. Toute sollicitation de journaliste doit être transmise à la Chargée de communication (Anaïs Gaillard).
+
+7.4 Les annonces officielles (par exemple le déménagement du bureau de Paris au 1er janvier 2027) ne peuvent être relayées qu'après leur publication officielle par l'entreprise.
+
+7.5 Les propos dénigrants, injurieux ou discriminatoires envers des collègues, clients ou concurrents sont interdits, y compris sur des comptes personnels.
+
+================================================================
+ARTICLE 8 — RESPECT DES PERSONNES ET NON-DISCRIMINATION
+================================================================
+
+ValyFictif proscrit toute discrimination fondée sur l'un des critères de l'article L1132-1 du Code du travail (origine, sexe, mœurs, orientation sexuelle, identité de genre, âge, situation de famille, grossesse, état de santé, handicap, opinions politiques, activités syndicales, convictions religieuses, apparence physique, lieu de résidence, etc.). Le harcèlement moral et sexuel ainsi que les agissements sexistes sont traités dans la procédure VF-POL-05.
+
+================================================================
+ARTICLE 9 — CONCURRENCE LOYALE
+================================================================
+
+Il est interdit d'échanger avec un concurrent des informations sur les prix, marges, stratégies commerciales ou réponses à appels d'offres, et de se procurer des informations concurrentielles par des moyens déloyaux (ex. demander à un nouvel embauché de partager des documents de son ancien employeur).
+
+================================================================
+ARTICLE 10 — PROTECTION DES ACTIFS DE L'ENTREPRISE
+================================================================
+
+Le matériel, les logiciels, les licences et le temps de travail sont mis à disposition pour un usage professionnel. Un usage personnel raisonnable est toléré dans les conditions de la charte VF-POL-07. Les dépenses engagées pour le compte de l'entreprise respectent la politique de frais (VF-POL-04) ; toute note de frais falsifiée est constitutive d'une faute grave.
+
+================================================================
+ARTICLE 11 — SIGNALER UNE PRÉOCCUPATION
+================================================================
+
+Canaux à votre disposition :
+   - votre manager direct ou votre N+2 ;
+   - la Direction des Ressources Humaines (Nadia Benali — rh@valyfictif.example) ;
+   - le Juridique & Conformité (Élodie Marchand) ;
+   - le dispositif d'alerte éthique : ethique@valyfictif.example (référente lanceur d'alerte : Élodie Marchand) ;
+   - les élus du CSE (secrétaire : Isabelle Roux).
+Aucune mesure de représailles ne sera tolérée à l'encontre d'une personne ayant signalé de bonne foi. La procédure complète figure dans VF-POL-05.
+
+================================================================
+ARTICLE 12 — SANCTIONS
+================================================================
+
+Tout manquement peut donner lieu, selon sa gravité, à l'une des sanctions prévues au règlement intérieur : observation écrite, avertissement, mise à pied disciplinaire (5 jours ouvrés maximum), mutation, rétrogradation, licenciement pour faute (simple, grave ou lourde), dans le respect de la procédure des articles L1332-1 et suivants du Code du travail. Des poursuites pénales peuvent en outre être engagées.
+
+================================================================
+FAQ
+================================================================
+
+Q : Un fournisseur m'offre une bouteille de vin d'une valeur de 35 € pour les fêtes. Puis-je l'accepter ?
+R : Oui, le cadeau est inférieur à 50 € TTC ; aucune formalité n'est requise, sauf si vous êtes impliqué dans un appel d'offres en cours avec ce fournisseur.
+
+Q : Un client m'offre deux places pour un match d'une valeur totale de 180 €.
+R : Au-delà de 150 € TTC, le cadeau est interdit sans accord écrit préalable du Juridique. Faites une demande via ValyNet avant toute acceptation.
+
+Q : Mon conjoint vient d'être recruté chez Groupe Hexalis Fictif, notre principal client. Que dois-je faire ?
+R : Déclarez la situation via le formulaire de conflit d'intérêts sur ValyNet. Le Juridique vous indiquera sous 10 jours ouvrés si des mesures sont nécessaires (par exemple ne pas participer aux négociations tarifaires).
+
+Q : Puis-je publier sur LinkedIn une capture de l'interface ValyFlow configurée pour TransRhône Logistique Fictive ?
+R : Non. Les captures en environnement client sont interdites sans accord écrit du client et validation du Marketing.
+
+Q : Un intermédiaire propose de nous « ouvrir des portes » dans une collectivité contre une commission de 5 % en espèces.
+R : C'est interdit (risque de corruption et de trafic d'influence). Refusez et signalez la situation au Juridique ou via ethique@valyfictif.example.
+
+Historique des versions :
+   1.0 — 15/09/2018 — Création
+   2.0 — 01/03/2022 — Ajout volet Sapin II et réseaux sociaux ; seuil cadeaux à 100 €
+   3.0 — 02/02/2026 — Nouveaux seuils cadeaux (50 € / 150 €), renvoi à la charte IA, mise à jour des référents

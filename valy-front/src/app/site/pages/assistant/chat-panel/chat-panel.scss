@@ -1,0 +1,224 @@
+:host {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  min-height: 0;
+}
+
+.panel-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  min-height: 40px;
+
+  h2 {
+    flex: 1;
+    margin: 0;
+    font: var(--mat-sys-title-medium);
+  }
+}
+
+.thread {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 12px;
+  min-height: 0;
+  padding: 4px;
+  overflow-y: auto;
+}
+
+// The question bubble, with its explain button under it.
+.question {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 2px;
+  max-width: min(85%, 760px);
+  align-self: flex-end;
+
+  .bubble {
+    max-width: 100%;
+  }
+}
+
+.explain {
+  --mat-button-text-container-height: 28px;
+  --mat-button-text-horizontal-padding: 8px;
+  font: var(--mat-sys-label-medium);
+  color: var(--mat-sys-on-surface-variant);
+
+  &.active {
+    background: var(--mat-sys-secondary-container);
+    color: var(--mat-sys-on-secondary-container);
+  }
+}
+
+.progress {
+  display: block;
+  font: var(--mat-sys-label-medium);
+  color: var(--mat-sys-on-surface-variant);
+}
+
+.bubble {
+  max-width: min(85%, 760px);
+  padding: 10px 14px;
+  border-radius: 16px;
+  overflow-wrap: anywhere;
+
+  &.user {
+    align-self: flex-end;
+    border-bottom-right-radius: 4px;
+    background: var(--mat-sys-primary);
+    color: var(--mat-sys-on-primary);
+    white-space: pre-wrap;
+  }
+
+  &.assistant {
+    align-self: flex-start;
+    border-bottom-left-radius: 4px;
+    background: var(--mat-sys-surface-container);
+  }
+
+  &.error,
+  &.thinking {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  &.error {
+    background: var(--mat-sys-error-container);
+    color: var(--mat-sys-on-error-container);
+  }
+}
+
+.markdown {
+  :first-child {
+    margin-top: 0;
+  }
+
+  :last-child {
+    margin-bottom: 0;
+  }
+
+  // The rendered answer is not part of this component's template.
+  ::ng-deep {
+    .cite {
+      margin: 0 1px;
+      padding: 0 4px;
+      border-radius: 4px;
+      background: var(--mat-sys-primary-container);
+      color: var(--mat-sys-on-primary-container);
+      font-weight: 500;
+    }
+
+    pre {
+      padding: 8px;
+      overflow-x: auto;
+      border-radius: 8px;
+      background: var(--mat-sys-surface-container-highest);
+    }
+
+    table {
+      border-collapse: collapse;
+    }
+
+    th,
+    td {
+      padding: 4px 8px;
+      border: 1px solid var(--mat-sys-outline-variant);
+    }
+  }
+}
+
+.sources {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin-top: 12px;
+  padding-top: 8px;
+  border-top: 1px solid var(--mat-sys-outline-variant);
+}
+
+.sources-title,
+.source-section,
+.source-score {
+  font: var(--mat-sys-label-medium);
+  color: var(--mat-sys-on-surface-variant);
+}
+
+.source {
+  border-radius: 8px;
+  opacity: 0.7;
+
+  &.cited {
+    opacity: 1;
+  }
+
+  summary {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 4px;
+    cursor: pointer;
+  }
+}
+
+.source-index {
+  min-width: 20px;
+  border-radius: 4px;
+  background: var(--mat-sys-primary-container);
+  color: var(--mat-sys-on-primary-container);
+  text-align: center;
+  font: var(--mat-sys-label-medium);
+}
+
+.source-name {
+  flex: 1;
+  min-width: 0;
+  font: var(--mat-sys-body-small);
+}
+
+.source-content {
+  max-height: 220px;
+  margin: 0 0 8px 28px;
+  padding: 8px;
+  overflow-y: auto;
+  border-radius: 8px;
+  background: var(--mat-sys-surface);
+  font: var(--mat-sys-body-small);
+  white-space: pre-wrap;
+}
+
+.welcome {
+  margin: auto;
+  max-width: 520px;
+  text-align: center;
+  color: var(--mat-sys-on-surface-variant);
+
+  mat-icon {
+    width: 40px;
+    height: 40px;
+    font-size: 40px;
+    color: var(--mat-sys-primary);
+  }
+}
+
+.suggestions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+}
+
+.composer {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+
+  mat-form-field {
+    flex: 1;
+  }
+}

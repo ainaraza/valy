@@ -1,0 +1,181 @@
+ValyFictif SAS — Organigramme et référents
+Référence : VF-ORG-01 | Version : 5.1 | Date : 03/11/2026 | Propriétaire : Direction des Ressources Humaines (Nadia Benali)
+Classification : Interne
+
+Organisation en vigueur au 3 novembre 2026 (54 collaborateurs). Cet organigramme reflète la structure
+actuelle ; toute évolution d'organisation fait l'objet d'une communication officielle de la Direction
+Générale et d'une nouvelle version de ce document.
+
+
+1. GOUVERNANCE
+==============
+
+Conseil d'administration
+  - Camille Durand — présidente
+  - Julien Morel — administrateur
+  - Bertrand Vasseur — administrateur (Alpin Capital Fictif)
+  - Hélène Corbin — administratrice indépendante
+  - Marc Lefèvre (DAF) — secrétaire de séance (sans voix délibérative)
+
+Comité de direction (CODIR) — réunion hebdomadaire le lundi à 9h30
+  - Camille Durand, Présidente-Directrice Générale (CEO)
+  - Julien Morel, Directeur Général Délégué & CTO
+  - Nadia Benali, Directrice des Ressources Humaines
+  - Marc Lefèvre, Directeur Administratif et Financier
+  - Olivier Dumas, Directeur Conseil
+  - Stéphane Moulin, Directeur Commercial
+  - Aurélie Garnier, Directrice Ingénierie
+  - Pierre Gauthier, DSI & RSSI
+  - Invités permanents : Élodie Marchand (Juridique & DPO), Céline Arnaud (Marketing)
+
+
+2. ARBORESCENCE HIÉRARCHIQUE
+============================
+
+Conseil d'administration
+└── Camille Durand (VF-001) — Présidente-Directrice Générale
+    ├── Sophie Lambert (VF-003) — Assistante de direction
+    ├── Julien Morel (VF-002) — Directeur Général Délégué & CTO
+    │   ├── Pierre Gauthier (VF-013) — DSI & RSSI
+    │   │   ├── Yanis Bouzid (VF-014) — Administrateur systèmes
+    │   │   ├── Chloé Mercier (VF-015) — Technicienne support IT
+    │   │   └── Samuel Nguyen (VF-016) — Ingénieur sécurité [full remote, Grenoble]
+    │   └── Aurélie Garnier (VF-017) — Directrice Ingénierie
+    │       ├── Maxime Chevalier (VF-018) — Lead Développeur Backend
+    │       │   ├── Inès Faure (VF-019) — Développeuse Backend
+    │       │   ├── Lucas Bernard (VF-020) — Développeur Backend [full remote, Nantes]
+    │       │   ├── Emma Rousseau (VF-021) — Développeuse Backend junior
+    │       │   └── Bastien Leclerc (VF-053) — Développeur Backend
+    │       ├── Romain Blanc (VF-022) — Lead Développeur Frontend [Paris]
+    │       │   ├── Manon Guerin (VF-023) — Développeuse Frontend [Paris]
+    │       │   └── Kevin Muller (VF-024) — Développeur Frontend [Paris]
+    │       ├── Julie Henry (VF-025) — Responsable QA
+    │       │   └── Nicolas Perrin (VF-026) — Ingénieur QA
+    │       ├── Sarah Boyer (VF-027) — Ingénieure DevOps [full remote, Annecy]
+    │       ├── Mehdi Saidi (VF-028) — Data Engineer
+    │       └── Clara Vidal (VF-029) — Product Owner ValyFlow
+    │           └── Benoît Colin (VF-030) — UX Designer [Paris]
+    ├── Nadia Benali (VF-004) — Directrice des Ressources Humaines
+    │   ├── Thomas Girard (VF-005) — Chargé RH & Paie
+    │   │   └── Hugo Petit (VF-007) — Alternant RH
+    │   └── Léa Fontaine (VF-006) — Chargée de recrutement [Paris]
+    ├── Marc Lefèvre (VF-008) — Directeur Administratif et Financier
+    │   ├── Isabelle Roux (VF-009) — Comptable
+    │   ├── Karim Haddad (VF-010) — Contrôleur de gestion
+    │   └── Patrick Michel (VF-051) — Responsable Services généraux
+    │       └── Nathalie Bonnet (VF-052) — Office manager Paris [Paris]
+    ├── Élodie Marchand (VF-011) — Responsable Juridique & DPO [Paris]
+    │   └── Antoine Leroy (VF-012) — Juriste [Paris]
+    ├── Olivier Dumas (VF-031) — Directeur Conseil [Paris]
+    │   ├── Laura Picard (VF-032) — Manager Conseil, équipe Paris [Paris]
+    │   │   ├── Adrien Masson (VF-033) — Consultant senior [Paris]
+    │   │   ├── Camille Noël (VF-034) — Consultante [Paris]
+    │   │   ├── Florian Robin (VF-035) — Consultant [Paris]
+    │   │   └── Yasmine Cherif (VF-054) — Consultante [Paris]
+    │   ├── Pauline Lemaire (VF-036) — Manager Conseil, équipe Lyon
+    │   │   ├── Damien Caron (VF-037) — Consultant senior
+    │   │   ├── Sabrina Aubert (VF-038) — Consultante
+    │   │   └── Théo Renaud (VF-039) — Consultant junior
+    │   ├── Fatou Diallo (VF-040) — Cheffe de projet
+    │   └── Guillaume Brun (VF-041) — Chef de projet [Paris]
+    ├── Stéphane Moulin (VF-042) — Directeur Commercial [Paris]
+    │   ├── Valérie Giraud (VF-043) — Key Account Manager [Paris]
+    │   ├── Alexandre Fabre (VF-044) — Business Developer
+    │   ├── Marion Schmitt (VF-045) — Business Developer [Paris]
+    │   ├── Jérôme Barbier (VF-046) — Ingénieur avant-vente
+    │   └── Océane Lucas (VF-047) — Assistante commerciale [Paris]
+    └── Céline Arnaud (VF-048) — Responsable Marketing [Paris]
+        ├── Quentin Roche (VF-049) — Chargé de marketing digital [Paris]
+        └── Anaïs Gaillard (VF-050) — Chargée de communication
+
+Légende : sans mention, le collaborateur est basé à Lyon (siège).
+Remarque : le service Services généraux est rattaché à la Direction Administrative et Financière
+(Patrick Michel rend compte à Marc Lefèvre).
+
+
+3. TABLEAU DES SERVICES
+=======================
+
+| Service                 | Responsable              | Rattachement          | Effectif | Sites principaux        |
+|-------------------------|--------------------------|-----------------------|----------|-------------------------|
+| Direction Générale      | Camille Durand (VF-001)  | Conseil d'adm.        |    3     | Lyon                    |
+| Ressources Humaines     | Nadia Benali (VF-004)    | CEO                   |    4     | Lyon, Paris             |
+| Finance                 | Marc Lefèvre (VF-008)    | CEO                   |    3     | Lyon                    |
+| Juridique & Conformité  | Élodie Marchand (VF-011) | CEO                   |    2     | Paris                   |
+| DSI                     | Pierre Gauthier (VF-013) | DG Délégué & CTO      |    4     | Lyon, remote            |
+| Ingénierie              | Aurélie Garnier (VF-017) | DG Délégué & CTO      |   15     | Lyon, Paris, remote     |
+| Conseil & Delivery      | Olivier Dumas (VF-031)   | CEO                   |   12     | Paris, Lyon             |
+| Commercial              | Stéphane Moulin (VF-042) | CEO                   |    6     | Paris, Lyon             |
+| Marketing               | Céline Arnaud (VF-048)   | CEO                   |    3     | Paris, Lyon             |
+| Services généraux       | Patrick Michel (VF-051)  | DAF                   |    2     | Lyon, Paris             |
+|-------------------------|--------------------------|-----------------------|----------|-------------------------|
+| TOTAL                   |                          |                       |   54     |                         |
+
+
+4. RÉFÉRENTS ET INTERLOCUTEURS CLÉS
+===================================
+
+4.1 Protection des données et conformité
+  DPO (Délégué à la protection des données) : Élodie Marchand — dpo@valyfictif.example — poste 2011
+  Référent lanceur d'alerte                 : Élodie Marchand — ethique@valyfictif.example
+  Juriste (suppléant conformité)            : Antoine Leroy — poste 2012
+
+4.2 Sécurité des systèmes d'information
+  RSSI : Pierre Gauthier — securite@valyfictif.example — poste 1013
+  Règle : tout incident de sécurité (phishing cliqué, perte de matériel, fuite suspectée) doit être
+          signalé au RSSI dans un délai de 1 heure.
+  Ingénieur sécurité (back-up du RSSI) : Samuel Nguyen — poste 3016
+
+4.3 Support informatique
+  Support IT : ticket ValyDesk, support@valyfictif.example ou poste 1500
+  Interlocuteurs : Chloé Mercier (support), Yanis Bouzid (systèmes)
+
+4.4 Ressources humaines
+  Boîte générique RH : rh@valyfictif.example
+  Paie, absences, mutuelle : Thomas Girard — poste 1005
+  Recrutement et cooptation : Léa Fontaine — poste 2006
+
+4.5 Harcèlement et agissements sexistes
+  Référente côté employeur : Nadia Benali (DRH) — poste 1004
+  Référente désignée par le CSE : Isabelle Roux — poste 1009
+
+4.6 CSE (Comité social et économique)
+  Élu en mars 2025 pour un mandat de 4 ans (jusqu'en mars 2029).
+  | Rôle                 | Nom            | Service              | Site  |
+  |----------------------|----------------|----------------------|-------|
+  | Secrétaire           | Isabelle Roux  | Finance              | Lyon  |
+  | Membre titulaire     | Damien Caron   | Conseil & Delivery   | Lyon  |
+  | Membre titulaire     | Manon Guerin   | Ingénierie           | Paris |
+  | Membre suppléant     | Kevin Muller   | Ingénierie           | Paris |
+  Contact : les élus sont joignables directement ou via l'espace CSE de ValyNet.
+
+4.7 Sauveteurs secouristes du travail (SST)
+  | Site  | SST              | Poste |
+  |-------|------------------|-------|
+  | Lyon  | Patrick Michel   | 1051  |
+  | Lyon  | Chloé Mercier    | 1015  |
+  | Lyon  | Fatou Diallo     | 1040  |
+  | Paris | Nathalie Bonnet  | 2052  |
+  Les trousses de secours et le défibrillateur sont situés à l'accueil de chaque site.
+
+4.8 Services généraux et locaux
+  Lyon  : Patrick Michel — poste 1051
+  Paris : Nathalie Bonnet — poste 2052 (pilote opérationnelle du déménagement parisien du 1er janvier 2027)
+
+
+5. FAQ
+======
+
+Q : À qui est rattachée la DSI ?
+R : À Julien Morel, Directeur Général Délégué & CTO, comme l'Ingénierie.
+
+Q : Qui est mon N+2 ?
+R : Le manager de votre manager. Exemple : pour Inès Faure, le N+1 est Maxime Chevalier et le N+2 est
+    Aurélie Garnier.
+
+Q : Il y a deux Camille, qui est qui ?
+R : Camille Durand (VF-001) est la Présidente-Directrice Générale, basée à Lyon. Camille Noël (VF-034) est
+    consultante dans l'équipe Conseil de Paris, managée par Laura Picard.
+
+Q : Qui contacter en cas de doute sur l'utilisation de données personnelles ?
+R : La DPO, Élodie Marchand (dpo@valyfictif.example).

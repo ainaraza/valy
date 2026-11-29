@@ -1,0 +1,47 @@
+ValyFictif SAS — Mémo : déménagement du bureau de Paris au 1er janvier 2027
+Référence : VF-COM-MEMO-2026-19 | Version : 1.0 | Date : 2026-10-12 | Propriétaire : Services généraux (Patrick Michel / Nathalie Bonnet)
+Classification : Interne
+
+À : l'ensemble des collaborateurs (en particulier l'équipe parisienne)
+De : Camille Durand, Présidente-Directrice Générale, et Patrick Michel, Responsable Services généraux
+Objet : nos nouveaux locaux parisiens
+
+Bonjour à toutes et à tous,
+
+Notre équipe parisienne a bien grandi et nos locaux actuels du 9 avenue de l'Exemple (75011) sont devenus trop
+petits. Nous avons le plaisir de vous annoncer que le bureau de Paris déménagera le 1er janvier 2027 au :
+
+    3 rue du Nouvel-Exemple, 75010 Paris
+
+INFORMATIONS PRATIQUES
+  Surface               : 620 m² sur 2 niveaux (3e et 4e étages), 48 postes de travail, 6 salles de réunion,
+                          2 cabines téléphoniques, une cuisine/espace détente
+  Accès                 : métro ligne 4 / 5 / 7 (Gare de l'Est, 5 min à pied), RER E Magenta
+  Vélos                 : local sécurisé de 15 places au rez-de-chaussée
+  Accessibilité         : bâtiment accessible PMR
+  Standard              : inchangé (01 00 00 20 00), postes 2xxx inchangés
+
+CALENDRIER
+  - 10 décembre 2026     : visite des nouveaux locaux (inscription auprès de Nathalie Bonnet)
+  - 14 au 18 décembre    : distribution des cartons et étiquettes ; tri et archivage
+  - 18 décembre 2026     : dernier jour au 9 avenue de l'Exemple ; cartons fermés et étiquetés avant 17h
+  - 21 décembre au 1er janvier : déménagement et installation (télétravail pour l'équipe Paris ; ValyVPN)
+  - 4 janvier 2027       : premier jour ouvré au 3 rue du Nouvel-Exemple
+  (Le bail prend effet le 1er janvier 2027 ; le 1er janvier étant férié, l'accueil se fera le lundi 4 janvier.)
+
+À FAIRE PAR CHAQUE COLLABORATEUR
+  - Étiqueter son matériel informatique (étiquettes fournies par la DSI, Chloé Mercier).
+  - Vider son caisson ; les documents confidentiels vont dans les bacs de destruction sécurisée.
+  - Mettre à jour son adresse de rattachement dans la signature e-mail à partir du 4 janvier.
+  - Récupérer son nouveau badge d'accès le 4 janvier à l'accueil (les anciens badges seront désactivés).
+
+Le mardi d'équipe du 5 janvier 2027 sera l'occasion d'une pendaison de crémaillère !
+
+CONTACT
+  Nathalie Bonnet, Office manager Paris — nathalie.bonnet@valyfictif.example — poste 2052
+  Pour les questions informatiques : ValyDesk ou support@valyfictif.example (poste 1500)
+
+Merci à toutes et à tous pour votre aide dans cette belle étape.
+
+Camille Durand                       Patrick Michel
+Présidente-Directrice Générale       Responsable Services généraux

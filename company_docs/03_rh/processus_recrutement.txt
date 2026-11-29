@@ -1,0 +1,142 @@
+ValyFictif SAS — Processus de recrutement
+Référence : VF-RH-10 | Version : 2.1 | Date : 2026-02-09 | Propriétaire : Direction des Ressources Humaines (Léa Fontaine, sous la responsabilité de Nadia Benali)
+Classification : Interne
+
+======================================================================
+1. PRINCIPES
+======================================================================
+
+  - Non-discrimination : les décisions reposent exclusivement sur les compétences, l'expérience et l'adéquation au poste. Les grilles d'évaluation sont identiques pour tous les candidats d'un même poste.
+  - Expérience candidat : chaque candidat reçoit une réponse, positive ou négative, dans un délai maximum de 5 jours ouvrés après chaque étape.
+  - Transparence : la fourchette de salaire (grille G1–G7) est indiquée dans chaque offre publiée.
+  - Confidentialité : les données des candidats sont traitées conformément au RGPD (voir section 8).
+  - Aucun outil d'IA générative public n'est utilisé pour analyser des CV ; le tri peut être assisté par ValyAssist, sous contrôle humain.
+
+======================================================================
+2. RÔLES
+======================================================================
+
+  +-----------------------------+---------------------------------------------------------------+
+  | Acteur                      | Rôle                                                          |
+  +-----------------------------+---------------------------------------------------------------+
+  | Manager recruteur           | Exprime le besoin, rédige la fiche de poste, mène l'entretien |
+  |                             | métier, participe à la décision                               |
+  | Léa Fontaine (Chargée de    | Pilote le processus : diffusion, sourcing, préqualification,  |
+  |   recrutement)              | coordination, proposition d'offre, suivi cooptation           |
+  | Nadia Benali (DRH)          | Valide l'ouverture du poste, participe à l'entretien final    |
+  |                             | pour les grades G5 à G7, arbitre la rémunération              |
+  | Marc Lefèvre (DAF)          | Valide le budget des postes hors plan de recrutement annuel   |
+  | Directeur de la direction   | Entretien final (grades G3 et plus)                           |
+  | Binôme technique / pair     | Test technique ou étude de cas, entretien « pair »            |
+  | Camille Durand (PDG)        | Entretien final pour les postes G6 et G7                      |
+  | Thomas Girard (RH & Paie)   | Contrat de travail, DPAE, dossier administratif               |
+  +-----------------------------+---------------------------------------------------------------+
+
+======================================================================
+3. ÉTAPES DU PROCESSUS
+======================================================================
+
+Étape 1 — Expression et validation du besoin
+  Le manager complète la demande d'ouverture de poste dans ValyRH : intitulé, grade (G1 à G7), fourchette, justification, date d'arrivée souhaitée. Validation par le directeur, puis par la DRH ; validation supplémentaire de la DAF si le poste n'est pas inscrit au plan de recrutement annuel. Délai cible : 5 jours ouvrés.
+
+Étape 2 — Rédaction et diffusion de l'offre
+  Léa Fontaine rédige l'annonce avec le manager. Diffusion interne d'abord (ValyNet, 7 jours de priorité aux candidatures internes), puis externe (site carrières, job boards, réseaux professionnels, écoles partenaires). Lancement simultané de la cooptation.
+
+Étape 3 — Tri et préqualification
+  Tri des candidatures sous 5 jours ouvrés après réception. Entretien téléphonique ou visio de 30 minutes mené par Léa Fontaine : motivation, disponibilité, prétentions salariales, mobilité, compréhension du poste.
+
+Étape 4 — Entretien manager (1 h)
+  Expérience, compétences métier, mises en situation. Évaluation sur la grille de la section 4.
+
+Étape 5 — Test technique ou étude de cas
+  - Ingénierie : exercice de code (2 h maximum, en temps limité, jamais de travail « gratuit » réutilisable) puis restitution avec un binôme technique.
+  - Conseil : étude de cas client présentée devant un manager conseil et un consultant senior.
+  - Commercial : jeu de rôle de rendez-vous client.
+
+Étape 6 — Entretien final
+  Avec le directeur de la direction (et la DRH pour les postes G5 à G7 ; la PDG pour les postes G6 et G7). Inclut un échange sur les valeurs TEBA.
+
+Étape 7 — Prise de références
+  Deux références au minimum, uniquement avec l'accord écrit du candidat, menées par Léa Fontaine ou le manager.
+
+Étape 8 — Décision et proposition
+  Décision collégiale (manager, Léa Fontaine, directeur). Proposition orale puis promesse d'embauche écrite envoyée sous 48 heures, valable 7 jours. Le positionnement salarial suit la grille (en principe dans la première moitié de la fourchette).
+
+Étape 9 — Préparation de l'arrivée
+  Transmission à Thomas Girard et lancement de la checklist d'onboarding (VF-RH-03) au plus tard à J-15.
+
+======================================================================
+4. DÉLAIS CIBLES
+======================================================================
+
+  Validation du besoin ............................. 5 jours ouvrés
+  Réponse au candidat après chaque étape ........... 5 jours ouvrés maximum
+  Durée totale (ouverture → promesse signée) ....... 45 jours calendaires (objectif)
+  Durée moyenne constatée en 2025 .................. 52 jours
+  Délai de validité de la promesse d'embauche ...... 7 jours
+
+======================================================================
+5. GRILLE D'ENTRETIEN
+======================================================================
+
+Chaque critère est noté de 1 (insuffisant) à 4 (excellent). Une note de 1 sur un critère éliminatoire (*) entraîne un avis défavorable.
+
+  +-------------------------------------------+-------+----------------------------------------------+
+  | Critère                                   | Poids | Exemples de questions / indicateurs          |
+  +-------------------------------------------+-------+----------------------------------------------+
+  | Compétences techniques / métier *         | 30 %  | « Décrivez l'architecture d'un projet récent »|
+  | Résolution de problèmes                   | 20 %  | Mise en situation, test technique            |
+  | Communication et pédagogie                | 15 %  | Clarté de l'explication, écoute              |
+  | Orientation client                        | 10 %  | « Un client conteste un livrable : que       |
+  |                                           |       |   faites-vous ? »                            |
+  | Adéquation aux valeurs TEBA *             | 15 %  | Exemples concrets de transparence, d'audace  |
+  | Motivation et projet                      | 10 %  | Pourquoi ValyFictif ? Pourquoi ce poste ?    |
+  +-------------------------------------------+-------+----------------------------------------------+
+  Score pondéré cible pour une proposition : ≥ 3,0 / 4.
+
+Questions interdites (discriminatoires) : situation familiale, projet de grossesse, religion, opinions politiques, appartenance syndicale, état de santé, origine, orientation sexuelle, lieu de naissance, etc.
+
+======================================================================
+6. COOPTATION
+======================================================================
+
+6.1 Tout salarié peut recommander un candidat via le module « Cooptation » de ValyRH ou par e-mail à Léa Fontaine.
+6.2 Si le candidat coopté est recruté en CDI, le coopteur perçoit une prime de cooptation de 1 500 € brut, versée avec la paie du mois suivant la validation de la période d'essai du candidat coopté.
+6.3 Exclusions : membres de l'équipe RH, membres du comité de direction, manager direct du poste à pourvoir et toute personne ayant participé au jury de recrutement ; candidats déjà présents dans la base de candidats depuis moins de 6 mois ; recrutement d'alternants et de stagiaires.
+6.4 Si plusieurs salariés recommandent le même candidat, la prime revient au premier coopteur enregistré dans ValyRH.
+6.5 Exemple : Kevin Muller coopte un développeur frontend recruté au 1er février (cadre, période d'essai de 4 mois). La période d'essai est validée le 31 mai ; la prime de 1 500 € brut est versée avec la paie de juin.
+
+======================================================================
+7. RECRUTEMENTS INTERNES ET MOBILITÉ
+======================================================================
+
+Les postes sont publiés en interne 7 jours avant leur diffusion externe. Un collaborateur peut postuler après 12 mois dans son poste actuel, en informant son manager. Il suit le même processus (sans préqualification) et bénéficie d'une réponse motivée.
+
+======================================================================
+8. RGPD — DONNÉES DES CANDIDATS
+======================================================================
+
+  - Base légale : mesures précontractuelles (et consentement pour la conservation au-delà du processus).
+  - Accès limité à l'équipe RH, au manager recruteur et aux membres du jury.
+  - Candidatures non retenues : conservation 2 ans à compter du dernier contact, avec information du candidat, puis suppression automatique dans ValyRH. Le candidat peut demander la suppression anticipée.
+  - Candidats recrutés : les pièces sont transférées dans le dossier salarié (conservé 5 ans après le départ).
+  - Les notes d'entretien sont factuelles et professionnelles : le candidat peut en demander communication.
+  - Droits d'accès, de rectification et d'effacement : dpo@valyfictif.example (Élodie Marchand, DPO).
+
+======================================================================
+9. FAQ
+======================================================================
+
+Q : Combien de temps garde-t-on un CV non retenu ?
+R : 2 ans à compter du dernier contact.
+
+Q : Quand est versée la prime de cooptation ?
+R : Après la validation de la période d'essai du candidat coopté, avec la paie du mois suivant. Montant : 1 500 € brut.
+
+Q : Un manager peut-il recevoir une prime de cooptation pour un candidat recruté dans sa propre équipe ?
+R : Non, le manager direct du poste à pourvoir est exclu.
+
+Q : Qui conduit l'entretien final pour un poste de directeur (G6) ?
+R : Le directeur concerné ou la Direction Générale, avec la DRH et la PDG, Camille Durand.
+
+Contact : Léa Fontaine — lea.fontaine@valyfictif.example — poste 2006.

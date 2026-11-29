@@ -1,0 +1,258 @@
+ValyFictif SAS — Glossaire et acronymes
+Référence : VF-GLO-01 | Version : 2.4 | Date : 02/10/2026 | Propriétaire : Marketing (Anaïs Gaillard) avec la DRH
+Classification : Public
+
+Ce glossaire rassemble les termes, acronymes et noms d'outils utilisés couramment chez ValyFictif.
+Les entrées sont classées par ordre alphabétique. Les définitions renvoient aux politiques internes
+lorsque c'est utile.
+
+
+A
+-
+
+Alternant
+  Collaborateur en contrat d'apprentissage ou de professionnalisation, alternant périodes en entreprise et
+  en école. Les alternants sont hors grille de salaires (grade G1 indicatif).
+
+Alpin Capital Fictif
+  Fonds d'investissement actionnaire de ValyFictif à hauteur de 22 % depuis 2021, représenté au Conseil
+  d'administration par Bertrand Vasseur.
+
+Avant-vente
+  Activité de démonstration et de conception de solution réalisée avant la signature d'un contrat, assurée
+  par l'ingénieur avant-vente au sein de la Direction Commerciale.
+
+
+B
+-
+
+Backlog
+  Liste priorisée des évolutions à réaliser sur ValyFlow, tenue par le Product Owner.
+
+BSPCE
+  Bons de souscription de parts de créateur d'entreprise. Mécanisme permettant aux salariés d'acquérir des
+  actions à un prix fixé à l'avance. Le pool BSPCE salariés représente 8 % du capital.
+
+
+C
+-
+
+CA
+  Selon le contexte : « Chiffre d'affaires » (ex. CA 2025 = 9,8 M€) ou « Conseil d'administration ».
+  Vérifiez toujours le contexte.
+
+Cadre au forfait jours
+  Voir « Forfait jours ».
+
+CODIR
+  Comité de direction. Réunion hebdomadaire des directeurs le lundi à 9h30.
+
+Cooptation
+  Recommandation d'un candidat par un collaborateur. Une prime de 1 500 € brut est versée au coopteur après
+  validation de la période d'essai du candidat recruté.
+
+CP
+  Congés payés : 25 jours ouvrés par an, auxquels s'ajoutent les congés d'ancienneté (+1 jour après 5 ans,
+  +2 jours après 10 ans).
+
+CSE
+  Comité social et économique. Instance représentative du personnel, élue en mars 2025 pour 4 ans.
+  Secrétaire : Isabelle Roux.
+
+
+D
+-
+
+DAF
+  Directeur administratif et financier (Marc Lefèvre).
+
+DPO
+  Data Protection Officer, ou délégué à la protection des données. Garant de la conformité RGPD.
+  Chez ValyFictif : Élodie Marchand (dpo@valyfictif.example).
+
+DRH
+  Directrice des ressources humaines (Nadia Benali).
+
+DSI
+  Direction des systèmes d'information, dirigée par Pierre Gauthier, également RSSI.
+
+
+E
+-
+
+Entretien annuel
+  Entretien d'évaluation mené en janvier, complété par un point mi-année en juillet. Échelle de notation de
+  1 (insuffisant) à 5 (exceptionnel).
+
+
+F
+-
+
+Forfait jours
+  Modalité d'organisation du temps de travail des cadres autonomes : 218 jours travaillés par an, sans
+  décompte horaire. Ouvre droit à des jours de RTT (10 jours en 2026).
+
+Full remote
+  Collaborateur travaillant à 100 % à distance (3 personnes au 1er novembre 2026), rattaché
+  administrativement au siège de Lyon. Postes téléphoniques en 3xxx.
+
+
+G
+-
+
+Grade (G1 à G7)
+  Niveau de classification interne déterminant la fourchette de salaire et la part variable, de G1
+  (junior / alternant) à G7 (direction générale).
+
+
+I
+-
+
+IDCC 1486
+  Identifiant de la convention collective Syntec.
+
+Intéressement
+  Dispositif d'épargne salariale lié aux performances. Accord en vigueur : 2024–2026.
+
+
+K
+-
+
+KAM
+  Key Account Manager. Responsable commercial d'un ou plusieurs grands comptes (ex. Valérie Giraud pour le
+  Groupe Hexalis Fictif).
+
+KPI
+  Key Performance Indicator, indicateur clé de performance.
+
+
+M
+-
+
+Mardi d'équipe
+  Jour de présence obligatoire au bureau, chaque mardi, instauré par la politique de télétravail v2
+  (1er septembre 2026). Les collaborateurs full remote y participent à distance.
+
+MFA
+  Multi-Factor Authentication, authentification multifacteur. Obligatoire sur tous les comptes ValyFictif.
+
+Mutuelle Fictiva
+  Organisme de complémentaire santé de l'entreprise, prise en charge à 60 % par l'employeur.
+
+
+P
+-
+
+Période d'essai
+  4 mois renouvelable une fois pour les cadres ; 2 mois renouvelable une fois pour les non-cadres.
+
+Plages fixes
+  Créneaux pendant lesquels chacun doit être joignable : 10h–12h et 14h–16h.
+
+PO
+  Product Owner. Responsable de la vision produit et du backlog. PO de ValyFlow : Clara Vidal.
+
+Prévoyance Fictiva
+  Organisme de prévoyance (incapacité, invalidité, décès) de l'entreprise.
+
+
+R
+-
+
+RGPD
+  Règlement général sur la protection des données. Durées de conservation internes : dossier salarié
+  5 ans après le départ, candidatures non retenues 2 ans, logs 12 mois.
+
+RSSI
+  Responsable de la sécurité des systèmes d'information (Pierre Gauthier, securite@valyfictif.example).
+  Tout incident de sécurité doit lui être signalé sous 1 heure.
+
+RTT
+  Réduction du temps de travail. Jours de repos accordés aux cadres au forfait jours : 10 jours en 2026.
+
+
+S
+-
+
+SaaS
+  Software as a Service : logiciel accessible en ligne sur abonnement. ValyFlow est proposé en SaaS
+  depuis 2019.
+
+SIRH
+  Système d'information des ressources humaines. Chez ValyFictif : ValyRH.
+
+SSO
+  Single Sign-On, authentification unique pour accéder à l'ensemble des outils internes.
+
+SST
+  Sauveteur secouriste du travail. Collaborateur formé aux premiers secours : Patrick Michel, Chloé Mercier
+  et Fatou Diallo à Lyon ; Nathalie Bonnet à Paris.
+
+Swile
+  Carte de titres-restaurant : 10 € par jour travaillé, part employeur 60 %.
+
+Syntec
+  Convention collective nationale des bureaux d'études techniques, cabinets d'ingénieurs-conseils et
+  sociétés de conseil (IDCC 1486), applicable à ValyFictif.
+
+
+T
+-
+
+TEBA
+  Acronyme des valeurs de l'entreprise : Transparence, Exigence, Bienveillance, Audace.
+
+Teams
+  Microsoft Teams, messagerie instantanée et outil de visioconférence de l'entreprise.
+
+Télétravail v2
+  Politique en vigueur depuis le 1er septembre 2026 : jusqu'à 3 jours par semaine, indemnité de 50 €/mois,
+  forfait équipement unique de 300 €, présence obligatoire le mardi. Remplace la v1 (2024, abrogée :
+  2 jours/semaine, 30 €/mois).
+
+
+V
+-
+
+ValyAssist
+  Assistant d'IA générative interne, seul outil d'IA autorisé pour traiter des données clients ou
+  confidentielles. Les outils d'IA publics sont interdits pour ces données.
+
+ValyDesk
+  Outil de ticketing du support IT. Alternatives : support@valyfictif.example ou poste 1500.
+
+ValyFlow
+  Produit phare de ValyFictif : plateforme SaaS d'orchestration de workflows métiers.
+
+Valy Live
+  Réunion plénière trimestrielle de toute l'entreprise (Lyon et Paris en duplex), où sont présentés les
+  résultats et les projets.
+
+ValyNet
+  Intranet de l'entreprise : actualités, documents de référence, annuaire, espace CSE.
+
+ValyNotes
+  Outil de saisie des notes de frais. Délai de soumission : 30 jours ; remboursement avec la paie du mois
+  suivant.
+
+ValyPass
+  Gestionnaire de mots de passe de l'entreprise. Les mots de passe doivent comporter au moins
+  14 caractères.
+
+ValyRH
+  SIRH de l'entreprise : demandes de congés, demandes de formation, dossier administratif, entretiens
+  annuels.
+
+ValyVPN
+  Réseau privé virtuel obligatoire pour accéder aux ressources internes hors des locaux.
+
+
+FAQ
+---
+
+Q : Quelle différence entre ValyNet et ValyNotes ?
+R : ValyNet est l'intranet ; ValyNotes sert uniquement aux notes de frais.
+
+Q : « CA » désigne-t-il le Conseil d'administration ou le chiffre d'affaires ?
+R : Les deux usages coexistent. Dans les procès-verbaux, « CA du 24 septembre 2026 » désigne une séance du
+    Conseil d'administration ; dans les documents financiers, « CA 2025 » désigne le chiffre d'affaires.

@@ -1,0 +1,104 @@
+<header class="panel-header">
+  <h2>Documents</h2>
+  <mat-slide-toggle
+    class="detailed-toggle"
+    [checked]="store.detailedUpload()"
+    (change)="store.detailedUpload.set($event.checked)"
+    matTooltip="Run the processing of the next uploads step by step"
+  >
+    Detailed
+  </mat-slide-toggle>
+  <button
+    mat-icon-button
+    type="button"
+    (click)="store.refreshDocuments()"
+    matTooltip="Refresh"
+    aria-label="Refresh the documents"
+  >
+    <mat-icon>refresh</mat-icon>
+  </button>
+</header>
+
+<label
+  class="dropzone"
+  [class.dragging]="dragging()"
+  (dragover)="onDragOver($event)"
+  (dragleave)="dragging.set(false)"
+  (drop)="onDrop($event)"
+>
+  <input #fileInput type="file" multiple [accept]="accept" (change)="onFilesPicked(fileInput)" />
+  <mat-icon>upload_file</mat-icon>
+  <span class="dropzone-title">Drop files here or <u>browse</u></span>
+  <span class="dropzone-hint">PDF, DOCX, PPTX, XLSX, HTML, TXT, MD</span>
+  @if (store.detailedUpload()) {
+    <span class="dropzone-mode">Detailed mode: you will run each processing step</span>
+  }
+</label>
+
+@if (store.uploadingCount() > 0 || store.loadingDocuments()) {
+  <mat-progress-bar mode="indeterminate" />
+}
+
+<div class="scope">
+  @if (store.scopeIds().length === 0) {
+    <span>Questions search <strong>all ready documents</strong>.</span>
+  } @else {
+    <span
+      >Questions search <strong>{{ store.scopeIds().length }} selected</strong> document(s).</span
+    >
+    <button mat-button type="button" (click)="store.clearSelection()">Use all</button>
+  }
+</div>
+
+<ul class="documents" aria-label="Uploaded documents">
+  @for (doc of store.documents(); track doc.id) {
+    <li class="document" [class.failed]="doc.status === 'failed'">
+      <mat-checkbox
+        [checked]="store.selectedIds().has(doc.id)"
+        [disabled]="doc.status !== 'ready'"
+        (change)="store.toggleSelection(doc.id)"
+        [aria-label]="'Search only in ' + doc.filename"
+      />
+      <div class="document-body">
+        <span class="filename" [title]="doc.filename">{{ doc.filename }}</span>
+        <span class="meta">
+          <span class="status" [attr.data-status]="doc.status" [class.paused]="isPaused(doc)">{{
+            statusLabels[doc.status]
+          }}</span>
+          {{ doc.size_bytes / 1024 | number: '1.0-0' }} KB
+          @if (doc.status === 'ready') {
+            · {{ doc.chunk_count }} chunks
+          }
+          · {{ doc.created_at | date: 'short' }}
+        </span>
+        @if (doc.error) {
+          <span class="error">{{ doc.error }}</span>
+        }
+      </div>
+      @if (canInspect(doc)) {
+        <button
+          mat-icon-button
+          type="button"
+          (click)="inspect(doc)"
+          [matTooltip]="isPaused(doc) ? 'Continue the steps' : 'Inspect the steps'"
+          [attr.aria-label]="'Inspect the steps of ' + doc.filename"
+        >
+          <mat-icon>{{ isPaused(doc) ? 'play_circle' : 'account_tree' }}</mat-icon>
+        </button>
+      }
+      <button
+        mat-icon-button
+        type="button"
+        (click)="remove(doc)"
+        matTooltip="Delete"
+        [attr.aria-label]="'Delete ' + doc.filename"
+      >
+        <mat-icon>delete_outline</mat-icon>
+      </button>
+    </li>
+  } @empty {
+    @if (!store.loadingDocuments()) {
+      <li class="empty">No document yet. Upload one to start asking questions.</li>
+    }
+  }
+</ul>
