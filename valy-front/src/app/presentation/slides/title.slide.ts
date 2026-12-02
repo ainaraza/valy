@@ -4,8 +4,8 @@ import { ChangeDetectionStrategy, Component } from '@angular/core';
   selector: 'pres-title-slide',
   template: `
     <p class="eyebrow">Retrieval-Augmented Generation</p>
-    <h1>Valy</h1>
-    <p class="subtitle">Interroger les documents de l'entreprise… et ses limites</p>
+    <h1>RAG</h1>
+    <p class="subtitle">LLM augmenté avec les données d'entreprise</p>
   `,
   styles: `
     :host {

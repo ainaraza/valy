@@ -36,7 +36,7 @@ interface Trap {
   styles: `
     .traps {
       display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
+      grid-template-columns: repeat(3, minmax(0, 1fr));
       gap: 16px;
     }
 
@@ -105,12 +105,6 @@ export class OtherTrapsSlide {
       question: 'Quelle est l’adresse e-mail de Camille ?',
       failure: 'Il y a deux Camille. Il en choisit une sans le dire.',
       live: true,
-    },
-    {
-      icon: 'event',
-      title: 'Piège temporel',
-      question: 'Quelle sera l’adresse du bureau parisien en février 2027 ?',
-      failure: 'Il ne connaît pas la date du jour : il peut donner l’adresse qui ne sera plus valable.',
     },
     {
       icon: 'functions',

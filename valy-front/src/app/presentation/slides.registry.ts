@@ -5,7 +5,6 @@ import { ConfidentialSlide } from './slides/confidential.slide';
 import { DemoEmptySlide } from './slides/demo-empty.slide';
 import { DemoWithDocsSlide } from './slides/demo-with-docs.slide';
 import { EvaluationSlide } from './slides/evaluation.slide';
-import { InferenceLeakSlide } from './slides/inference-leak.slide';
 import { OtherTrapsSlide } from './slides/other-traps.slide';
 import { PersonalDataSlide } from './slides/personal-data.slide';
 import { ProblemSlide } from './slides/problem.slide';
@@ -14,6 +13,7 @@ import { ReliabilitySlide } from './slides/reliability.slide';
 import { ThanksSlide } from './slides/thanks.slide';
 import { TitleSlide } from './slides/title.slide';
 import { UploadSlide } from './slides/upload.slide';
+import { UseCasesSlide } from './slides/use-cases.slide';
 import { ValyInternalsSlide } from './slides/valy-internals.slide';
 
 /**
@@ -33,12 +33,13 @@ export const SLIDES: readonly SlideDef[] = [
   { title: 'Démo 2 : avec documents', component: DemoWithDocsSlide },
   // 3 · Les défis
   { title: 'Défi : données confidentielles', component: ConfidentialSlide },
-  { title: 'Défi : fuite par déduction', component: InferenceLeakSlide },
   { title: 'Les autres pièges', component: OtherTrapsSlide },
   // 4 · Les solutions
   { title: 'Contrôle d’accès', component: AccessControlSlide },
   { title: 'Données personnelles', component: PersonalDataSlide },
   { title: 'Fiabiliser les réponses', component: ReliabilitySlide },
   { title: 'Mesurer', component: EvaluationSlide },
+  // Conclusion
+  { title: 'Où utilise-t-on le RAG ?', component: UseCasesSlide },
   { title: 'Merci', component: ThanksSlide },
 ];

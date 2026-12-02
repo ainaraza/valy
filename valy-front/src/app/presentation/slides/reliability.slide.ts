@@ -7,7 +7,7 @@ import { Slide } from '../slide';
   imports: [Slide, PointGrid],
   template: `
     <pres-slide kicker="4 · Les solutions" heading="Fiabiliser les réponses">
-      <pres-point-grid [points]="points" />
+      <pres-point-grid [points]="points" [columns]="3" />
     </pres-slide>
   `,
   changeDetection: ChangeDetectionStrategy.OnPush,
@@ -21,12 +21,6 @@ export class ReliabilitySlide {
       tone: 'ok',
     },
     {
-      icon: 'event',
-      title: 'Dates',
-      text: 'Donner la date du jour au LLM et lui demander de tenir compte des dates d’effet.',
-      tone: 'ok',
-    },
-    {
       icon: 'contact_support',
       title: 'Ambiguïté',
       text: 'Lui permettre de demander une précision : « Camille Durand ou Camille Noël ? »',
@@ -34,7 +28,7 @@ export class ReliabilitySlide {
     },
     {
       icon: 'functions',
-      title: 'Comptages, plusieurs étapes',
+      title: 'Comptages',
       text: 'Décomposer la question, ou interroger des données structurées (l’annuaire en table).',
       tone: 'ok',
     },
